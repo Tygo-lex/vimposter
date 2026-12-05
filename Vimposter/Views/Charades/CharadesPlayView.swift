@@ -57,6 +57,7 @@ struct CharadesPlayView: View {
         }
         detector.start()
         SoundPlayer.shared.activate(recording: cameraEnabled)
+        SoundPlayer.shared.mixTarget = cameraEnabled ? recorder : nil
         guard cameraEnabled else { return }
         recorder.onStateChange = { state in
             cameraState = state
@@ -315,10 +316,11 @@ struct CharadesPlayView: View {
             if game.remaining == 0 {
                 game.flash = nil
                 game.phase = .finished
-                recorder.stop()
                 newBest = game.saveBest()
                 Haptics.warning()
                 SoundPlayer.shared.play(.end)
+                // Even doorfilmen zodat het eindsignaal nog in het filmpje komt.
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { recorder.stop() }
             }
         default:
             break

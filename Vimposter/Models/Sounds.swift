@@ -35,6 +35,9 @@ enum Sound: CaseIterable {
 final class SoundPlayer {
     static let shared = SoundPlayer()
     private var players: [Sound: AVAudioPlayer] = [:]
+    private var urls: [Sound: URL] = [:]
+    /// Ontvangt elk afgespeeld geluid, zodat het in het filmpje gemixt kan worden.
+    weak var mixTarget: CameraRecorder?
 
     private init() {
         let folder = URL(fileURLWithPath: "/System/Library/Audio/UISounds")
@@ -44,6 +47,7 @@ final class SoundPlayer {
                 if FileManager.default.fileExists(atPath: url.path), let player = try? AVAudioPlayer(contentsOf: url) {
                     player.prepareToPlay()
                     players[sound] = player
+                    urls[sound] = url
                     break
                 }
             }
@@ -62,7 +66,10 @@ final class SoundPlayer {
         try? session.setActive(true)
     }
 
+    func url(for sound: Sound) -> URL? { urls[sound] }
+
     func play(_ sound: Sound) {
+        mixTarget?.mix(sound)
         if let player = players[sound] {
             player.currentTime = 0
             player.play()

@@ -30,6 +30,10 @@ final class CameraRecorder: NSObject, AVCaptureVideoDataOutputSampleBufferDelega
     private var overlayCategory = ""
     private var overlayImage: CIImage?
     private var overlayDirty = true
+    /// Spelgeluiden die nog in het geluidsspoor gemixt worden.
+    private var voices: [(sound: Sound, position: Int)] = []
+    private var soundSamples: [Sound: [Float]] = [:]
+    private var soundRate: Double = 0
     private lazy var ciContext = CIContext(options: [.cacheIntermediates: false])
 
     /// Wordt op de main thread aangeroepen.
@@ -118,7 +122,7 @@ final class CameraRecorder: NSObject, AVCaptureVideoDataOutputSampleBufferDelega
                 if connection.isVideoRotationAngleSupported(angle) { connection.videoRotationAngle = angle }
                 if connection.isVideoMirroringSupported {
                     connection.automaticallyAdjustsVideoMirroring = false
-                    connection.isVideoMirrored = false
+                    connection.isVideoMirrored = true
                 }
             }
             self.captureQueue.async {
@@ -143,10 +147,22 @@ final class CameraRecorder: NSObject, AVCaptureVideoDataOutputSampleBufferDelega
         }
     }
 
+    /// Mixt een spelgeluid in het geluidsspoor. Via dezelfde wachtrijen als start(),
+    /// zodat het startgeluid niet wegvalt.
+    func mix(_ sound: Sound) {
+        queue.async { [weak self] in
+            self?.captureQueue.async {
+                guard let self, self.wantsRecording else { return }
+                self.voices.append((sound, 0))
+            }
+        }
+    }
+
     func stop() {
         captureQueue.async { [weak self] in
             guard let self, self.wantsRecording else { return }
             self.wantsRecording = false
+            self.voices = []
             guard let writer = self.writer, writer.status == .writing, let url = self.outputURL else {
                 self.resetWriter()
                 self.publish(.failed("Er is niets opgenomen."))
@@ -208,8 +224,117 @@ final class CameraRecorder: NSObject, AVCaptureVideoDataOutputSampleBufferDelega
             adaptor.append(target, withPresentationTime: time)
         } else if output === audioOutput {
             guard writer?.status == .writing, let writerAudio, writerAudio.isReadyForMoreMediaData else { return }
-            writerAudio.append(sampleBuffer)
+            writerAudio.append(mixed(sampleBuffer))
         }
+    }
+
+    // MARK: Geluid mixen
+
+    /// Telt de spelgeluiden op bij het microfoongeluid. Geeft het origineel terug als dat niet lukt.
+    private func mixed(_ buffer: CMSampleBuffer) -> CMSampleBuffer {
+        guard !voices.isEmpty,
+              let format = CMSampleBufferGetFormatDescription(buffer),
+              let asbd = CMAudioFormatDescriptionGetStreamBasicDescription(format)?.pointee,
+              asbd.mFormatID == kAudioFormatLinearPCM else { return buffer }
+        let isFloat = asbd.mFormatFlags & kAudioFormatFlagIsFloat != 0
+        let nonInterleaved = asbd.mFormatFlags & kAudioFormatFlagIsNonInterleaved != 0
+        let channels = Int(asbd.mChannelsPerFrame)
+        guard channels >= 1, !nonInterleaved || channels == 1,
+              (isFloat && asbd.mBitsPerChannel == 32) || (!isFloat && asbd.mBitsPerChannel == 16) else { return buffer }
+
+        if soundRate != asbd.mSampleRate {
+            soundRate = asbd.mSampleRate
+            soundSamples = [:]
+        }
+        let frames = CMSampleBufferGetNumSamples(buffer)
+        guard frames > 0 else { return buffer }
+
+        // Op te tellen geluid voor deze buffer
+        var add = [Float](repeating: 0, count: frames)
+        var remaining: [(sound: Sound, position: Int)] = []
+        for voice in voices {
+            guard let samples = samples(for: voice.sound) else { continue }
+            let count = min(frames, samples.count - voice.position)
+            if count > 0 {
+                for i in 0..<count { add[i] += samples[voice.position + i] * 0.8 }
+            }
+            if voice.position + frames < samples.count { remaining.append((voice.sound, voice.position + frames)) }
+        }
+        voices = remaining
+
+        var list = AudioBufferList()
+        var block: CMBlockBuffer?
+        guard CMSampleBufferGetAudioBufferListWithRetainedBlockBuffer(
+            buffer, bufferListSizeNeededOut: nil, bufferListOut: &list,
+            bufferListSize: MemoryLayout<AudioBufferList>.size, blockBufferAllocator: nil,
+            blockBufferMemoryAllocator: nil, flags: kCMSampleBufferFlag_AudioBufferList_Assure16ByteAlignment,
+            blockBufferOut: &block) == noErr,
+              let source = list.mBuffers.mData else { return buffer }
+        let byteCount = Int(list.mBuffers.mDataByteSize)
+        var data = Data(bytes: source, count: byteCount)
+
+        var timing = CMSampleTimingInfo(duration: CMTime(value: 1, timescale: CMTimeScale(asbd.mSampleRate)),
+                                        presentationTimeStamp: CMSampleBufferGetPresentationTimeStamp(buffer),
+                                        decodeTimeStamp: .invalid)
+        var output: CMSampleBuffer?
+        guard CMSampleBufferCreate(allocator: kCFAllocatorDefault, dataBuffer: nil, dataReady: false,
+                                   makeDataReadyCallback: nil, refcon: nil, formatDescription: format,
+                                   sampleCount: frames, sampleTimingEntryCount: 1, sampleTimingArray: &timing,
+                                   sampleSizeEntryCount: 0, sampleSizeArray: nil, sampleBufferOut: &output) == noErr,
+              let output else { return buffer }
+
+        let ok: Bool = data.withUnsafeMutableBytes { raw in
+            guard let base = raw.baseAddress else { return false }
+            if isFloat {
+                let values = base.assumingMemoryBound(to: Float.self)
+                let total = min(frames * channels, byteCount / 4)
+                for i in 0..<total {
+                    values[i] = max(-1, min(1, values[i] + add[i / channels]))
+                }
+            } else {
+                let values = base.assumingMemoryBound(to: Int16.self)
+                let total = min(frames * channels, byteCount / 2)
+                for i in 0..<total {
+                    let value = Float(values[i]) + add[i / channels] * 32767
+                    values[i] = Int16(max(-32768, min(32767, value)))
+                }
+            }
+            var outList = AudioBufferList(mNumberBuffers: 1, mBuffers: AudioBuffer(
+                mNumberChannels: list.mBuffers.mNumberChannels, mDataByteSize: UInt32(byteCount), mData: base))
+            return CMSampleBufferSetDataBufferFromAudioBufferList(
+                output, blockBufferAllocator: kCFAllocatorDefault, blockBufferMemoryAllocator: kCFAllocatorDefault,
+                flags: 0, bufferList: &outList) == noErr
+        }
+        return ok ? output : buffer
+    }
+
+    /// Geluidsbestand omgezet naar mono samples op de samplerate van de microfoon.
+    private func samples(for sound: Sound) -> [Float]? {
+        if let cached = soundSamples[sound] { return cached }
+        guard let url = SoundPlayer.shared.url(for: sound),
+              let file = try? AVAudioFile(forReading: url),
+              let input = AVAudioPCMBuffer(pcmFormat: file.processingFormat, frameCapacity: AVAudioFrameCount(file.length)),
+              (try? file.read(into: input)) != nil,
+              let target = AVAudioFormat(commonFormat: .pcmFormatFloat32, sampleRate: soundRate, channels: 1, interleaved: false),
+              let converter = AVAudioConverter(from: file.processingFormat, to: target) else { return nil }
+        converter.downmix = true
+        let capacity = AVAudioFrameCount(Double(input.frameLength) * soundRate / file.processingFormat.sampleRate) + 4096
+        guard let output = AVAudioPCMBuffer(pcmFormat: target, frameCapacity: capacity) else { return nil }
+        var delivered = false
+        var error: NSError?
+        converter.convert(to: output, error: &error) { _, status in
+            if delivered {
+                status.pointee = .endOfStream
+                return nil
+            }
+            delivered = true
+            status.pointee = .haveData
+            return input
+        }
+        guard error == nil, let channel = output.floatChannelData else { return nil }
+        let result = Array(UnsafeBufferPointer(start: channel[0], count: Int(output.frameLength)))
+        soundSamples[sound] = result
+        return result
     }
 
     private func startWriter(width: Int, height: Int, at time: CMTime) {
@@ -278,7 +403,7 @@ final class CameraRecorder: NSObject, AVCaptureVideoDataOutputSampleBufferDelega
     }
 }
 
-/// Tekent de overlay (woord bovenin, goed/pas eronder, pakketnaam onderin) als doorzichtige afbeelding.
+/// Tekent de overlay: het woord bovenin, met goed of pas ernaast.
 enum OverlayRenderer {
     static func image(size: CGSize, word: String?, result: Bool?, category: String) -> CIImage? {
         guard size.width > 0, size.height > 0 else { return nil }
@@ -287,25 +412,29 @@ enum OverlayRenderer {
         format.opaque = false
         let h = size.height
         let w = size.width
+        let top = h * 0.06
+        let gap = h * 0.025
         let rendered = UIGraphicsImageRenderer(size: size, format: format).image { _ in
-            var y = h * 0.06
-            if let word, !word.isEmpty {
-                let rect = drawBox(text: word, fontSize: h * 0.1, weight: .heavy,
-                                   color: UIColor(red: 0.49, green: 0.18, blue: 0.88, alpha: 0.9),
-                                   maxWidth: w * 0.9, centerX: w / 2, top: y)
-                y = rect.maxY + h * 0.03
+            let badge = result.map { result in
+                Box(text: result ? "✓ GOED!" : "↺ PAS", fontSize: h * 0.08, weight: .heavy,
+                    color: result ? UIColor(red: 0.13, green: 0.77, blue: 0.37, alpha: 0.95)
+                                  : UIColor(red: 0.96, green: 0.62, blue: 0.04, alpha: 0.95),
+                    maxWidth: w * 0.3)
             }
-            if let result {
-                _ = drawBox(text: result ? "✓ GOED!" : "↺ PAS", fontSize: h * 0.08, weight: .heavy,
-                            color: result ? UIColor(red: 0.13, green: 0.77, blue: 0.37, alpha: 0.95)
-                                          : UIColor(red: 0.96, green: 0.62, blue: 0.04, alpha: 0.95),
-                            maxWidth: w * 0.6, centerX: w / 2, top: y)
+            let reserved = badge.map { $0.size.width + gap } ?? 0
+            let wordBox = word.flatMap { word in
+                word.isEmpty ? nil : Box(text: word, fontSize: h * 0.1, weight: .heavy,
+                                         color: UIColor(red: 0.49, green: 0.18, blue: 0.88, alpha: 0.9),
+                                         maxWidth: w * 0.92 - reserved)
             }
-            let tagSize = h * 0.04
-            let tagHeight = tagSize * 1.9
-            _ = drawBox(text: "🎭 Vimposter · \(category)", fontSize: tagSize, weight: .bold,
-                        color: UIColor(white: 0, alpha: 0.45), maxWidth: w * 0.8,
-                        centerX: w / 2, top: h - h * 0.04 - tagHeight)
+            let total = (wordBox?.size.width ?? 0) + (badge?.size.width ?? 0) + (wordBox != nil && badge != nil ? gap : 0)
+            let rowHeight = max(wordBox?.size.height ?? 0, badge?.size.height ?? 0)
+            var x = (w - total) / 2
+            if let wordBox {
+                wordBox.draw(at: CGPoint(x: x, y: top + (rowHeight - wordBox.size.height) / 2))
+                x += wordBox.size.width + gap
+            }
+            badge?.draw(at: CGPoint(x: x, y: top + (rowHeight - (badge?.size.height ?? 0)) / 2))
         }
         guard let cg = rendered.cgImage else { return nil }
         return CIImage(cgImage: cg)
@@ -313,41 +442,55 @@ enum OverlayRenderer {
 
     /// Afgeronde balk met tekst. Losse woorden altijd op één regel (kleiner gemaakt);
     /// alleen echt lange tekst met meerdere woorden mag over meerdere regels.
-    @discardableResult
-    private static func drawBox(text: String, fontSize: CGFloat, weight: UIFont.Weight, color: UIColor,
-                                maxWidth: CGFloat, centerX: CGFloat, top: CGFloat) -> CGRect {
-        let padH = fontSize * 0.6
-        let available = maxWidth - padH * 2
-        func attributed(_ size: CGFloat) -> NSAttributedString {
-            let style = NSMutableParagraphStyle()
-            style.alignment = .center
-            style.lineBreakMode = .byWordWrapping
-            return NSAttributedString(string: text, attributes: [
-                .font: UIFont.systemFont(ofSize: size, weight: weight),
-                .foregroundColor: UIColor.white,
-                .paragraphStyle: style
-            ])
+    private struct Box {
+        let string: NSAttributedString
+        let textSize: CGSize
+        let padH: CGFloat
+        let padV: CGFloat
+        let radius: CGFloat
+        let color: UIColor
+        var size: CGSize { CGSize(width: textSize.width + padH * 2, height: textSize.height + padV * 2) }
+
+        init(text: String, fontSize: CGFloat, weight: UIFont.Weight, color: UIColor, maxWidth: CGFloat) {
+            let padH = fontSize * 0.6
+            let available = max(10, maxWidth - padH * 2)
+            func attributed(_ size: CGFloat) -> NSAttributedString {
+                let style = NSMutableParagraphStyle()
+                style.alignment = .center
+                style.lineBreakMode = .byWordWrapping
+                return NSAttributedString(string: text, attributes: [
+                    .font: UIFont.systemFont(ofSize: size, weight: weight),
+                    .foregroundColor: UIColor.white,
+                    .paragraphStyle: style
+                ])
+            }
+            let mayWrap = text.fittingLineLimit > 1
+            let minimum = mayWrap ? fontSize * 0.6 : fontSize * 0.1
+            var size = fontSize
+            var single = attributed(size).size()
+            while single.width > available && size > minimum {
+                size *= 0.94
+                single = attributed(size).size()
+            }
+            let string = attributed(size)
+            var textSize = single.width <= available ? single
+                : string.boundingRect(with: CGSize(width: available, height: .greatestFiniteMagnitude),
+                                      options: [.usesLineFragmentOrigin, .usesFontLeading], context: nil).size
+            textSize = CGSize(width: ceil(min(textSize.width, available)) + 2, height: ceil(textSize.height) + 2)
+            self.string = string
+            self.textSize = textSize
+            self.padH = padH
+            self.padV = size * 0.3
+            self.color = color
+            self.radius = min((textSize.height + size * 0.6) / 2.4, size)
         }
-        let mayWrap = text.fittingLineLimit > 1
-        let minimum = mayWrap ? fontSize * 0.6 : fontSize * 0.1
-        var size = fontSize
-        var single = attributed(size).size()
-        while single.width > available && size > minimum {
-            size *= 0.94
-            single = attributed(size).size()
+
+        func draw(at origin: CGPoint) {
+            let box = CGRect(origin: origin, size: size)
+            color.setFill()
+            UIBezierPath(roundedRect: box, cornerRadius: radius).fill()
+            string.draw(with: CGRect(x: box.minX + padH, y: box.minY + padV, width: textSize.width, height: textSize.height),
+                        options: [.usesLineFragmentOrigin, .usesFontLeading], context: nil)
         }
-        let string = attributed(size)
-        var textSize = single.width <= available ? single
-            : string.boundingRect(with: CGSize(width: available, height: .greatestFiniteMagnitude),
-                                  options: [.usesLineFragmentOrigin, .usesFontLeading], context: nil).size
-        textSize = CGSize(width: ceil(min(textSize.width, available)) + 2, height: ceil(textSize.height) + 2)
-        let padV = size * 0.3
-        let boxSize = CGSize(width: textSize.width + padH * 2, height: textSize.height + padV * 2)
-        let box = CGRect(x: centerX - boxSize.width / 2, y: top, width: boxSize.width, height: boxSize.height)
-        color.setFill()
-        UIBezierPath(roundedRect: box, cornerRadius: min(box.height / 2.4, size)).fill()
-        string.draw(with: CGRect(x: box.minX + padH, y: box.minY + padV, width: textSize.width, height: textSize.height),
-                    options: [.usesLineFragmentOrigin, .usesFontLeading], context: nil)
-        return box
     }
 }
