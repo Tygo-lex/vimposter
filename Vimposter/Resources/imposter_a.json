@@ -1,537 +1,6779 @@
 [
-  {"id": "eten", "name": "Eten & Drinken", "emoji": "🍕", "words": [
-    {"word": "Pizza", "hint": "Italiaans"},
-    {"word": "Spaghetti", "hint": "Deegwaren"},
-    {"word": "Hamburger", "hint": "Fastfood"},
-    {"word": "Friet", "hint": "Aardappel"},
-    {"word": "Stroopwafel", "hint": "Hollands koekje"},
-    {"word": "Kroket", "hint": "Snack"},
-    {"word": "Bitterballen", "hint": "Borrel"},
-    {"word": "Haring", "hint": "Zout"},
-    {"word": "Sushi", "hint": "Japans"},
-    {"word": "Taco", "hint": "Mexicaans"},
-    {"word": "Kebab", "hint": "Draaispit"},
-    {"word": "Croissant", "hint": "Frans"},
-    {"word": "Pannenkoek", "hint": "Ontbijt"},
-    {"word": "Stamppot", "hint": "Winters"},
-    {"word": "Erwtensoep", "hint": "Koude dagen"},
-    {"word": "Bami", "hint": "Indisch"},
-    {"word": "Nasi", "hint": "Rijst"},
-    {"word": "Bruschetta", "hint": "Tomaat"},
-    {"word": "Hagelslag", "hint": "Strooi"},
-    {"word": "Pindakaas", "hint": "Beleg"},
-    {"word": "Yoghurt", "hint": "Zuivel"},
-    {"word": "Kaas", "hint": "Zuivel"},
-    {"word": "Muesli", "hint": "Ontbijt"},
-    {"word": "Cappuccino", "hint": "Koffie"},
-    {"word": "Espresso", "hint": "Klein kopje"},
-    {"word": "Thee", "hint": "Warm"},
-    {"word": "Chocolademelk", "hint": "Warm"},
-    {"word": "Limonade", "hint": "Frisdrank"},
-    {"word": "Wijn", "hint": "Druif"},
-    {"word": "Bier", "hint": "Gerst"},
-    {"word": "Cola", "hint": "Bruis"},
-    {"word": "Jenever", "hint": "Graan"},
-    {"word": "Champagne", "hint": "Feest"},
-    {"word": "Mosterd", "hint": "Kruid"},
-    {"word": "Soep", "hint": "Warm"},
-    {"word": "Salade", "hint": "Groente"},
-    {"word": "Gehaktbal", "hint": "Balletje"},
-    {"word": "Worst", "hint": "Vleeswaar"},
-    {"word": "Lasagne", "hint": "Oven"},
-    {"word": "Risotto", "hint": "Roomig"},
-    {"word": "Omelet", "hint": "Eieren"},
-    {"word": "Wafel", "hint": "Belgisch"},
-    {"word": "Brownie", "hint": "Chocolade"},
-    {"word": "Appeltaart", "hint": "Gebak"},
-    {"word": "Tiramisu", "hint": "Dessert"},
-    {"word": "Ijs", "hint": "Koud"},
-    {"word": "Pudding", "hint": "Dessert"},
-    {"word": "Speculaas", "hint": "Sinterklaas"},
-    {"word": "Oliebol", "hint": "Oudejaar"},
-    {"word": "Bokking", "hint": "Gerookt"},
-    {"word": "Mayonaise", "hint": "Saus"},
-    {"word": "Ketchup", "hint": "Saus"},
-    {"word": "Tosti", "hint": "Kaas en ham"},
-    {"word": "Kroepoek", "hint": "Krokant"},
-    {"word": "Ramen", "hint": "Noedels"},
-    {"word": "Falafel", "hint": "Kikkererwt"},
-    {"word": "Spekkoek", "hint": "Kruidig"},
-    {"word": "Rendang", "hint": "Pittig"},
-    {"word": "Frikandel", "hint": "Snack"},
-    {"word": "Boterham", "hint": "Beleg"},
-    {"word": "Rookworst", "hint": "Gerookt"},
-    {"word": "Krentenbol", "hint": "Bakkerij"},
-    {"word": "Beschuit", "hint": "Ontbijt"},
-    {"word": "Cornflakes", "hint": "Granen"},
-    {"word": "Aardbei", "hint": "Zomerfruit"},
-    {"word": "Sinaasappel", "hint": "Citrus"},
-    {"word": "Chips", "hint": "Zakje"},
-    {"word": "Croque", "hint": "Broodje"},
-    {"word": "Boterkoek", "hint": "Gebak"},
-    {"word": "Kipnugget", "hint": "Gepaneerd"},
-    {"word": "Ontbijtkoek", "hint": "Kruidig"}
-  ]},
-  {"id": "dieren", "name": "Dieren", "emoji": "🦁", "words": [
-    {"word": "Leeuw", "hint": "Roofdier"},
-    {"word": "Giraffe", "hint": "Savanne"},
-    {"word": "Olifant", "hint": "Slurf"},
-    {"word": "Nijlpaard", "hint": "Rivier"},
-    {"word": "Zebra", "hint": "Gestreept"},
-    {"word": "Kangoeroe", "hint": "Buidel"},
-    {"word": "Pinguïn", "hint": "Pool"},
-    {"word": "Ijsbeer", "hint": "Arctisch"},
-    {"word": "Panda", "hint": "Bamboe"},
-    {"word": "Koala", "hint": "Eucalyptus"},
-    {"word": "Vos", "hint": "Sluw"},
-    {"word": "Wolf", "hint": "Roedel"},
-    {"word": "Beer", "hint": "Honing"},
-    {"word": "Hond", "hint": "Trouw"},
-    {"word": "Kat", "hint": "Miauw"},
-    {"word": "Konijn", "hint": "Wortel"},
-    {"word": "Paard", "hint": "Ruiter"},
-    {"word": "Koe", "hint": "Weiland"},
-    {"word": "Varken", "hint": "Modder"},
-    {"word": "Schaap", "hint": "Wol"},
-    {"word": "Geit", "hint": "Bergen"},
-    {"word": "Kip", "hint": "Ei"},
-    {"word": "Eend", "hint": "Vijver"},
-    {"word": "Gans", "hint": "Trekvogel"},
-    {"word": "Uil", "hint": "Nachtelijk"},
-    {"word": "Adelaar", "hint": "Hoog"},
-    {"word": "Pauw", "hint": "Staart"},
-    {"word": "Zeehond", "hint": "Kust"},
-    {"word": "Dolfijn", "hint": "Intelligent"},
-    {"word": "Haai", "hint": "Scherp gebit"},
-    {"word": "Walvis", "hint": "Oceaan"},
-    {"word": "Kikker", "hint": "Poel"},
-    {"word": "Slang", "hint": "Kruipend"},
-    {"word": "Krokodil", "hint": "Reptiel"},
-    {"word": "Schildpad", "hint": "Schild"},
-    {"word": "Hagedis", "hint": "Reptiel"},
-    {"word": "Muis", "hint": "Klein knaagdier"},
-    {"word": "Rat", "hint": "Knaagdier"},
-    {"word": "Eekhoorn", "hint": "Noten"},
-    {"word": "Egel", "hint": "Stekels"},
-    {"word": "Mol", "hint": "Ondergronds"},
-    {"word": "Bij", "hint": "Bloemen"},
-    {"word": "Vlinder", "hint": "Rups"},
-    {"word": "Mier", "hint": "Kolonie"},
-    {"word": "Spin", "hint": "Web"},
-    {"word": "Bever", "hint": "Dam bouwen"},
-    {"word": "Ezel", "hint": "Koppig"},
-    {"word": "Hert", "hint": "Gewei"},
-    {"word": "Ree", "hint": "Bos"},
-    {"word": "Wasbeer", "hint": "Masker"},
-    {"word": "Flamingo", "hint": "Roze"},
-    {"word": "Papegaai", "hint": "Kleurrijk"},
-    {"word": "Kolibrie", "hint": "Snelle vleugels"},
-    {"word": "Nachtegaal", "hint": "Zang"},
-    {"word": "Mus", "hint": "Stadsvogel"},
-    {"word": "Duif", "hint": "Plein"},
-    {"word": "Ooievaar", "hint": "Nest op daken"},
-    {"word": "Zeemeeuw", "hint": "Strandvogel"},
-    {"word": "Kameel", "hint": "Woestijn"},
-    {"word": "Hyena", "hint": "Aaseter"},
-    {"word": "Neushoorn", "hint": "Hoorn"},
-    {"word": "Bizon", "hint": "Prairie"},
-    {"word": "Lama", "hint": "Andes"},
-    {"word": "Otter", "hint": "Speels"},
-    {"word": "Kraai", "hint": "Zwart"},
-    {"word": "Haas", "hint": "Snel"},
-    {"word": "Aap", "hint": "Bananen"},
-    {"word": "Gorilla", "hint": "Jungle"},
-    {"word": "Hamster", "hint": "Wiel"},
-    {"word": "Cavia", "hint": "Knaagdier"},
-    {"word": "Vleermuis", "hint": "Nacht"},
-    {"word": "Stokstaartje", "hint": "Woestijn"}
-  ]},
-  {"id": "plaatsen", "name": "Plaatsen", "emoji": "🏖️", "words": [
-    {"word": "Ziekenhuis", "hint": "Zorg"},
-    {"word": "Strand", "hint": "Zee"},
-    {"word": "Bioscoop", "hint": "Films"},
-    {"word": "Kerk", "hint": "Torenspits"},
-    {"word": "School", "hint": "Lessen"},
-    {"word": "Bibliotheek", "hint": "Stilte"},
-    {"word": "Station", "hint": "Treinen"},
-    {"word": "Vliegveld", "hint": "Terminal"},
-    {"word": "Supermarkt", "hint": "Boodschappen"},
-    {"word": "Apotheek", "hint": "Recepten"},
-    {"word": "Museum", "hint": "Tentoonstelling"},
-    {"word": "Park", "hint": "Groen"},
-    {"word": "Kroeg", "hint": "Borrelen"},
-    {"word": "Restaurant", "hint": "Bestellen"},
-    {"word": "Stadion", "hint": "Tribune"},
-    {"word": "Zwembad", "hint": "Baantjes"},
-    {"word": "Sportschool", "hint": "Gewichten"},
-    {"word": "Garage", "hint": "Monteur"},
-    {"word": "Tankstation", "hint": "Brandstof"},
-    {"word": "Kapsalon", "hint": "Knippen"},
-    {"word": "Markt", "hint": "Kramen"},
-    {"word": "Winkelcentrum", "hint": "Galerie"},
-    {"word": "Hotel", "hint": "Logies"},
-    {"word": "Camping", "hint": "Tent"},
-    {"word": "Kantoor", "hint": "Bureaus"},
-    {"word": "Fabriek", "hint": "Productie"},
-    {"word": "Haven", "hint": "Schepen"},
-    {"word": "Politiebureau", "hint": "Blauwe lamp"},
-    {"word": "Brandweerkazerne", "hint": "Sirene"},
-    {"word": "Gevangenis", "hint": "Tralies"},
-    {"word": "Begraafplaats", "hint": "Grafstenen"},
-    {"word": "Kermis", "hint": "Attracties"},
-    {"word": "Dierentuin", "hint": "Kooien"},
-    {"word": "Speeltuin", "hint": "Glijbaan"},
-    {"word": "Universiteit", "hint": "Colleges"},
-    {"word": "Kinderopvang", "hint": "Peuters"},
-    {"word": "Bakkerij", "hint": "Ovens"},
-    {"word": "Slagerij", "hint": "Vlees"},
-    {"word": "Drogist", "hint": "Verzorging"},
-    {"word": "Bank", "hint": "Rekeningen"},
-    {"word": "Postkantoor", "hint": "Brieven"},
-    {"word": "Tandarts", "hint": "Gebit"},
-    {"word": "Huisartsenpraktijk", "hint": "Wachtkamer"},
-    {"word": "Sauna", "hint": "Stoom"},
-    {"word": "Kapel", "hint": "Altaar"},
-    {"word": "Lift", "hint": "Verdiepingen"},
-    {"word": "Dorpsplein", "hint": "Centrum"},
-    {"word": "Parkeergarage", "hint": "Verdiepingen"},
-    {"word": "Wasserette", "hint": "Wasmachines"},
-    {"word": "Kledingwinkel", "hint": "Maten"},
-    {"word": "Bouwmarkt", "hint": "Gereedschap"},
-    {"word": "Tuincentrum", "hint": "Planten"},
-    {"word": "Ambulance", "hint": "Blauw licht"},
-    {"word": "Vuurtoren", "hint": "Kust"},
-    {"word": "Woonkamer", "hint": "Televisie"},
-    {"word": "Keuken", "hint": "Koken"},
-    {"word": "Slaapkamer", "hint": "Bed"},
-    {"word": "Badkamer", "hint": "Douche"},
-    {"word": "Zolder", "hint": "Dakkapel"},
-    {"word": "Kelder", "hint": "Donker"},
-    {"word": "Gymzaal", "hint": "Basketbal"},
-    {"word": "Schoolplein", "hint": "Pauze"},
-    {"word": "Parkeerplaats", "hint": "Auto's"},
-    {"word": "Terras", "hint": "Zon"},
-    {"word": "Bowlingbaan", "hint": "Pins"},
-    {"word": "Casino", "hint": "Roulette"},
-    {"word": "Kinderboerderij", "hint": "Geiten"},
-    {"word": "Pretpark", "hint": "Achtbaan"},
-    {"word": "Werkplaats", "hint": "Gereedschap"},
-    {"word": "Bushalte", "hint": "Bussen"},
-    {"word": "Metrostation", "hint": "Ondergronds"},
-    {"word": "Opera", "hint": "Zang"},
-    {"word": "Theater", "hint": "Toneel"}
-  ]},
-  {"id": "beroepen", "name": "Beroepen", "emoji": "👩‍🚒", "words": [
-    {"word": "Brandweerman", "hint": "Blussen"},
-    {"word": "Arts", "hint": "Patiënten"},
-    {"word": "Verpleegkundige", "hint": "Ziekenhuis"},
-    {"word": "Politieagent", "hint": "Handhaven"},
-    {"word": "Leraar", "hint": "Klas"},
-    {"word": "Kok", "hint": "Keuken"},
-    {"word": "Bakker", "hint": "Deeg"},
-    {"word": "Slager", "hint": "Mes"},
-    {"word": "Timmerman", "hint": "Hout"},
-    {"word": "Metselaar", "hint": "Stenen"},
-    {"word": "Loodgieter", "hint": "Leidingen"},
-    {"word": "Elektricien", "hint": "Stroom"},
-    {"word": "Schilder", "hint": "Kwast"},
-    {"word": "Tandarts", "hint": "Gebit"},
-    {"word": "Apotheker", "hint": "Pillen"},
-    {"word": "Piloot", "hint": "Cockpit"},
-    {"word": "Stewardess", "hint": "Vliegtuig"},
-    {"word": "Chauffeur", "hint": "Wegen"},
-    {"word": "Postbode", "hint": "Brieven"},
-    {"word": "Kapper", "hint": "Knipsel"},
-    {"word": "Boer", "hint": "Akker"},
-    {"word": "Visser", "hint": "Netten"},
-    {"word": "Advocaat", "hint": "Rechtbank"},
-    {"word": "Rechter", "hint": "Vonnis"},
-    {"word": "Journalist", "hint": "Redactie"},
-    {"word": "Fotograaf", "hint": "Lens"},
-    {"word": "Acteur", "hint": "Toneel"},
-    {"word": "Zanger", "hint": "Podium"},
-    {"word": "Muzikant", "hint": "Instrument"},
-    {"word": "Dokter", "hint": "Spreekkamer"},
-    {"word": "Verpleger", "hint": "Zorgverlener"},
-    {"word": "Kassier", "hint": "Scanner"},
-    {"word": "Vakkenvuller", "hint": "Schappen"},
-    {"word": "Architect", "hint": "Tekening"},
-    {"word": "Ingenieur", "hint": "Bruggen"},
-    {"word": "Programmeur", "hint": "Code"},
-    {"word": "Bouwvakker", "hint": "Helm"},
-    {"word": "Stratenmaker", "hint": "Klinkers"},
-    {"word": "Schoonmaker", "hint": "Dweil"},
-    {"word": "Conciërge", "hint": "Sleutels"},
-    {"word": "Makelaar", "hint": "Huizen"},
-    {"word": "Bankier", "hint": "Geld"},
-    {"word": "Accountant", "hint": "Belasting"},
-    {"word": "Verkoper", "hint": "Klanten"},
-    {"word": "Monteur", "hint": "Motor"},
-    {"word": "Douanier", "hint": "Grens"},
-    {"word": "Bibliothecaris", "hint": "Boeken"},
-    {"word": "Vuilnisman", "hint": "Container"},
-    {"word": "Kapitein", "hint": "Schip"},
-    {"word": "Matroos", "hint": "Boot"},
-    {"word": "Machinist", "hint": "Trein"},
-    {"word": "Conducteur", "hint": "Bus"},
-    {"word": "Tuinman", "hint": "Groen"},
-    {"word": "Herder", "hint": "Kudde"},
-    {"word": "Imker", "hint": "Honing"},
-    {"word": "Wetenschapper", "hint": "Laboratorium"},
-    {"word": "Chemicus", "hint": "Reageerbuis"},
-    {"word": "Bioloog", "hint": "Natuur"},
-    {"word": "Verzekeraar", "hint": "Polis"},
-    {"word": "Notaris", "hint": "Akte"},
-    {"word": "Pastoor", "hint": "Preekstoel"},
-    {"word": "Burgemeester", "hint": "Gemeente"},
-    {"word": "Wethouder", "hint": "Raadzaal"},
-    {"word": "Kunstenaar", "hint": "Atelier"},
-    {"word": "Fietsenmaker", "hint": "Banden"},
-    {"word": "Glazenwasser", "hint": "Ladder"},
-    {"word": "Stukadoor", "hint": "Wanden"},
-    {"word": "Tegelzetter", "hint": "Voegen"},
-    {"word": "Dakdekker", "hint": "Dakpannen"},
-    {"word": "Hovenier", "hint": "Bloemen"},
-    {"word": "Ambulancebroeder", "hint": "Spoedgevallen"},
-    {"word": "Chirurg", "hint": "Operatiekamer"},
-    {"word": "Psycholoog", "hint": "Praatkamer"},
-    {"word": "Tolk", "hint": "Vertalen"},
-    {"word": "Redacteur", "hint": "Krant"}
-  ]},
-  {"id": "sport", "name": "Sport", "emoji": "⚽", "words": [
-    {"word": "Voetbal", "hint": "Doelen"},
-    {"word": "Hockey", "hint": "Stick"},
-    {"word": "Tennis", "hint": "Racket"},
-    {"word": "Golf", "hint": "Putten"},
-    {"word": "Basketbal", "hint": "Hoepel"},
-    {"word": "Volleybal", "hint": "Net"},
-    {"word": "Handbal", "hint": "Zaal"},
-    {"word": "Zwemmen", "hint": "Water"},
-    {"word": "Schaatsen", "hint": "Ijs"},
-    {"word": "Wielrennen", "hint": "Fiets"},
-    {"word": "Turnen", "hint": "Balk"},
-    {"word": "Judo", "hint": "Gordel"},
-    {"word": "Karate", "hint": "Kimono"},
-    {"word": "Boksen", "hint": "Handschoenen"},
-    {"word": "Schermen", "hint": "Degen"},
-    {"word": "Atletiek", "hint": "Baan"},
-    {"word": "Marathon", "hint": "Afstand"},
-    {"word": "Roeien", "hint": "Riemen"},
-    {"word": "Zeilen", "hint": "Wind"},
-    {"word": "Surfen", "hint": "Golven"},
-    {"word": "Skiën", "hint": "Berg"},
-    {"word": "Snowboarden", "hint": "Sneeuw"},
-    {"word": "Rugby", "hint": "Ovaal"},
-    {"word": "Cricket", "hint": "Engels"},
-    {"word": "Badminton", "hint": "Shuttle"},
-    {"word": "Tafeltennis", "hint": "Pingpong"},
-    {"word": "Squash", "hint": "Muur"},
-    {"word": "Korfbal", "hint": "Mandje"},
-    {"word": "Waterpolo", "hint": "Badmuts"},
-    {"word": "Triatlon", "hint": "Drie onderdelen"},
-    {"word": "Biljart", "hint": "Keu"},
-    {"word": "Darts", "hint": "Pijltjes"},
-    {"word": "Bowlen", "hint": "Pins"},
-    {"word": "Klimmen", "hint": "Rots"},
-    {"word": "Paardensport", "hint": "Dressuur"},
-    {"word": "Schaken", "hint": "Bord"},
-    {"word": "Dammen", "hint": "Schijfjes"},
-    {"word": "Gymnastiek", "hint": "Lenig"},
-    {"word": "Ringen", "hint": "Matras"},
-    {"word": "Hardlopen", "hint": "Conditie"},
-    {"word": "Sprint", "hint": "Snelheid"},
-    {"word": "Speerwerpen", "hint": "Gooien"},
-    {"word": "Kogelstoten", "hint": "Zwaar gewicht"},
-    {"word": "Discuswerpen", "hint": "Draaien"},
-    {"word": "Ijshockey", "hint": "Puck"},
-    {"word": "Curling", "hint": "Steen"},
-    {"word": "Bobsleeën", "hint": "Ijsbaan"},
-    {"word": "Kanovaren", "hint": "Peddel"},
-    {"word": "Duiken", "hint": "Diepte"},
-    {"word": "Wakeboarden", "hint": "Touw"},
-    {"word": "Paragliding", "hint": "Lucht"},
-    {"word": "Mountainbike", "hint": "Terrein"},
-    {"word": "Padel", "hint": "Glazen wand"},
-    {"word": "Frisbee", "hint": "Schijf"},
-    {"word": "Honkbal", "hint": "Slagen"},
-    {"word": "Softbal", "hint": "Slaan"},
-    {"word": "Sumoworstelen", "hint": "Japans"},
-    {"word": "Kickboksen", "hint": "Trappen"},
-    {"word": "Taekwondo", "hint": "Koreaans"},
-    {"word": "Aikido", "hint": "Verdediging"},
-    {"word": "Polo", "hint": "Paarden"},
-    {"word": "Rolschaatsen", "hint": "Wielen"},
-    {"word": "Skateboarden", "hint": "Plank"},
-    {"word": "Trampolinespringen", "hint": "Veer"},
-    {"word": "Boogschieten", "hint": "Pijl"},
-    {"word": "Schieten", "hint": "Geweer"},
-    {"word": "Lacrosse", "hint": "Netje"},
-    {"word": "Vechtsport", "hint": "Mat"},
-    {"word": "Waterskiën", "hint": "Boot"},
-    {"word": "Hindernisloop", "hint": "Obstakels"},
-    {"word": "Schoonspringen", "hint": "Plank"},
-    {"word": "Zaalvoetbal", "hint": "Binnen"}
-  ]},
-  {"id": "voorwerpen", "name": "Voorwerpen", "emoji": "🪑", "words": [
-    {"word": "Stoel", "hint": "Zitten"},
-    {"word": "Tafel", "hint": "Eetkamer"},
-    {"word": "Bed", "hint": "Slapen"},
-    {"word": "Kast", "hint": "Kleren"},
-    {"word": "Lamp", "hint": "Licht"},
-    {"word": "Kussen", "hint": "Slaap"},
-    {"word": "Deken", "hint": "Warm"},
-    {"word": "Spiegel", "hint": "Reflectie"},
-    {"word": "Klok", "hint": "Tijd"},
-    {"word": "Bril", "hint": "Ogen"},
-    {"word": "Paraplu", "hint": "Regen"},
-    {"word": "Sleutel", "hint": "Slot"},
-    {"word": "Fiets", "hint": "Pedalen"},
-    {"word": "Auto", "hint": "Vier wielen"},
-    {"word": "Telefoon", "hint": "Oproepen"},
-    {"word": "Televisie", "hint": "Beeld"},
-    {"word": "Computer", "hint": "Scherm"},
-    {"word": "Koelkast", "hint": "Koud"},
-    {"word": "Oven", "hint": "Hitte"},
-    {"word": "Magnetron", "hint": "Opwarmen"},
-    {"word": "Wasmachine", "hint": "Trommel"},
-    {"word": "Stofzuiger", "hint": "Zuigen"},
-    {"word": "Bezem", "hint": "Vegen"},
-    {"word": "Emmer", "hint": "Water"},
-    {"word": "Dweil", "hint": "Schoon"},
-    {"word": "Schaar", "hint": "Knippen"},
-    {"word": "Hamer", "hint": "Spijkers"},
-    {"word": "Zaag", "hint": "Hout"},
-    {"word": "Boor", "hint": "Gaten"},
-    {"word": "Tang", "hint": "Grijpen"},
-    {"word": "Ladder", "hint": "Hoog"},
-    {"word": "Schroevendraaier", "hint": "Gereedschap"},
-    {"word": "Potlood", "hint": "Schrijven"},
-    {"word": "Pen", "hint": "Inkt"},
-    {"word": "Gum", "hint": "Wissen"},
-    {"word": "Liniaal", "hint": "Meten"},
-    {"word": "Boek", "hint": "Lezen"},
-    {"word": "Krant", "hint": "Nieuws"},
-    {"word": "Tijdschrift", "hint": "Bladeren"},
-    {"word": "Tas", "hint": "Dragen"},
-    {"word": "Koffer", "hint": "Reizen"},
-    {"word": "Rugzak", "hint": "Wandelen"},
-    {"word": "Portemonnee", "hint": "Pasjes"},
-    {"word": "Horloge", "hint": "Polsband"},
-    {"word": "Ring", "hint": "Vinger"},
-    {"word": "Ketting", "hint": "Hals"},
-    {"word": "Hoed", "hint": "Hoofd"},
-    {"word": "Muts", "hint": "Winter"},
-    {"word": "Sjaal", "hint": "Nek"},
-    {"word": "Handschoen", "hint": "Vingers"},
-    {"word": "Schoen", "hint": "Voeten"},
-    {"word": "Sok", "hint": "Katoen"},
-    {"word": "Jas", "hint": "Kou"},
-    {"word": "Spijkerbroek", "hint": "Denim"},
-    {"word": "Riem", "hint": "Gesp"},
-    {"word": "Stropdas", "hint": "Kostuum"},
-    {"word": "Kam", "hint": "Haar"},
-    {"word": "Zeep", "hint": "Schuim"},
-    {"word": "Borstel", "hint": "Poetsen"},
-    {"word": "Handdoek", "hint": "Droog"},
-    {"word": "Vaas", "hint": "Bloemen"},
-    {"word": "Kaars", "hint": "Vlam"},
-    {"word": "Kompas", "hint": "Richting"},
-    {"word": "Kaart", "hint": "Route"},
-    {"word": "Ventilator", "hint": "Lucht"},
-    {"word": "Radio", "hint": "Muziek"},
-    {"word": "Koptelefoon", "hint": "Oren"},
-    {"word": "Camera", "hint": "Lens"},
-    {"word": "Printer", "hint": "Papier"},
-    {"word": "Toetsenbord", "hint": "Typen"},
-    {"word": "Lepel", "hint": "Eten"},
-    {"word": "Vork", "hint": "Prikken"},
-    {"word": "Mes", "hint": "Snijden"},
-    {"word": "Bord", "hint": "Eten"},
-    {"word": "Kom", "hint": "Soep"},
-    {"word": "Beker", "hint": "Drinken"},
-    {"word": "Pan", "hint": "Koken"},
-    {"word": "Pollepel", "hint": "Opscheppen"},
-    {"word": "Vergiet", "hint": "Pasta"},
-    {"word": "Ketel", "hint": "Fluitje"}
-  ]},
-  {"id": "landen", "name": "Landen & Steden", "emoji": "🌍", "words": [
-    {"word": "Nederland", "hint": "Tulpen"},
-    {"word": "België", "hint": "Chocolade"},
-    {"word": "Duitsland", "hint": "Autobahn"},
-    {"word": "Frankrijk", "hint": "Baguette"},
-    {"word": "Italië", "hint": "Pasta"},
-    {"word": "Spanje", "hint": "Tapas"},
-    {"word": "Portugal", "hint": "Fado"},
-    {"word": "Engeland", "hint": "Pond"},
-    {"word": "Schotland", "hint": "Kilt"},
-    {"word": "Ierland", "hint": "Guinness"},
-    {"word": "Zweden", "hint": "Meubels"},
-    {"word": "Noorwegen", "hint": "Fjorden"},
-    {"word": "Denemarken", "hint": "Hygge"},
-    {"word": "Finland", "hint": "Sauna"},
-    {"word": "IJsland", "hint": "Geisers"},
-    {"word": "Griekenland", "hint": "Olijven"},
-    {"word": "Turkije", "hint": "Bazar"},
-    {"word": "Oostenrijk", "hint": "Alpen"},
-    {"word": "Zwitserland", "hint": "Horloges"},
-    {"word": "Polen", "hint": "Pierogi"},
-    {"word": "Tsjechië", "hint": "Pilsener"},
-    {"word": "Hongarije", "hint": "Paprika"},
-    {"word": "Roemenië", "hint": "Karpaten"},
-    {"word": "Kroatië", "hint": "Adriatische zee"},
-    {"word": "Egypte", "hint": "Piramides"},
-    {"word": "Marokko", "hint": "Souk"},
-    {"word": "Japan", "hint": "Kersenbloesem"},
-    {"word": "China", "hint": "Muur"},
-    {"word": "India", "hint": "Curry"},
-    {"word": "Thailand", "hint": "Tempels"},
-    {"word": "Australië", "hint": "Outback"},
-    {"word": "Canada", "hint": "Esdoorn"},
-    {"word": "Brazilië", "hint": "Carnaval"},
-    {"word": "Mexico", "hint": "Sombrero"},
-    {"word": "Argentinië", "hint": "Tango"},
-    {"word": "Verenigde Staten", "hint": "Wolkenkrabbers"},
-    {"word": "Rusland", "hint": "Matroesjka"},
-    {"word": "Oekraïne", "hint": "Graan"},
-    {"word": "Israël", "hint": "Jeruzalem"},
-    {"word": "Amsterdam", "hint": "Grachten"},
-    {"word": "Rotterdam", "hint": "Haven"},
-    {"word": "Den Haag", "hint": "Regering"},
-    {"word": "Utrecht", "hint": "Domtoren"},
-    {"word": "Maastricht", "hint": "Vesting"},
-    {"word": "Eindhoven", "hint": "Philips"},
-    {"word": "Groningen", "hint": "Noorden"},
-    {"word": "Leiden", "hint": "Oudste universiteit"},
-    {"word": "Antwerpen", "hint": "Diamant"},
-    {"word": "Gent", "hint": "Belfort"},
-    {"word": "Brugge", "hint": "Begijnhof"},
-    {"word": "Brussel", "hint": "Atomium"},
-    {"word": "Parijs", "hint": "Louvre"},
-    {"word": "Londen", "hint": "Big Ben"},
-    {"word": "Berlijn", "hint": "Muur"},
-    {"word": "Madrid", "hint": "Prado"},
-    {"word": "Barcelona", "hint": "Sagrada"},
-    {"word": "Rome", "hint": "Colosseum"},
-    {"word": "Venetië", "hint": "Gondels"},
-    {"word": "Wenen", "hint": "Keizers"},
-    {"word": "Praag", "hint": "Kasteel"},
-    {"word": "Boedapest", "hint": "Donau"},
-    {"word": "Athene", "hint": "Akropolis"},
-    {"word": "Istanbul", "hint": "Bosporus"},
-    {"word": "Kaïro", "hint": "Sfinx"},
-    {"word": "Lissabon", "hint": "Tram"},
-    {"word": "New York", "hint": "Vrijheidsbeeld"},
-    {"word": "Tokio", "hint": "Metro"},
-    {"word": "Peking", "hint": "Verboden Stad"},
-    {"word": "Moskou", "hint": "Kremlin"},
-    {"word": "Dublin", "hint": "Pubs"},
-    {"word": "Oslo", "hint": "Fjord"},
-    {"word": "Stockholm", "hint": "Eilanden"},
-    {"word": "Helsinki", "hint": "Design"},
-    {"word": "Reykjavik", "hint": "Vulkanen"},
-    {"word": "Lima", "hint": "Inca's"},
-    {"word": "Nairobi", "hint": "Safari"},
-    {"word": "Sydney", "hint": "Operahuis"},
-    {"word": "Kopenhagen", "hint": "Zeemeermin"}
-  ]}
+ {
+  "id": "eten",
+  "name": "Eten & Drinken",
+  "emoji": "🍕",
+  "words": [
+   {
+    "word": "Pizza",
+    "hint": "Italiaans"
+   },
+   {
+    "word": "Spaghetti",
+    "hint": "Deegwaren"
+   },
+   {
+    "word": "Hamburger",
+    "hint": "Fastfood"
+   },
+   {
+    "word": "Friet",
+    "hint": "Aardappel"
+   },
+   {
+    "word": "Stroopwafel",
+    "hint": "Hollands koekje"
+   },
+   {
+    "word": "Kroket",
+    "hint": "Snack"
+   },
+   {
+    "word": "Bitterballen",
+    "hint": "Borrel"
+   },
+   {
+    "word": "Haring",
+    "hint": "Zout"
+   },
+   {
+    "word": "Sushi",
+    "hint": "Japans"
+   },
+   {
+    "word": "Taco",
+    "hint": "Mexicaans"
+   },
+   {
+    "word": "Kebab",
+    "hint": "Draaispit"
+   },
+   {
+    "word": "Croissant",
+    "hint": "Frans"
+   },
+   {
+    "word": "Pannenkoek",
+    "hint": "Ontbijt"
+   },
+   {
+    "word": "Stamppot",
+    "hint": "Winters"
+   },
+   {
+    "word": "Erwtensoep",
+    "hint": "Koude dagen"
+   },
+   {
+    "word": "Bami",
+    "hint": "Indisch"
+   },
+   {
+    "word": "Nasi",
+    "hint": "Rijst"
+   },
+   {
+    "word": "Bruschetta",
+    "hint": "Tomaat"
+   },
+   {
+    "word": "Hagelslag",
+    "hint": "Strooi"
+   },
+   {
+    "word": "Pindakaas",
+    "hint": "Beleg"
+   },
+   {
+    "word": "Yoghurt",
+    "hint": "Zuivel"
+   },
+   {
+    "word": "Kaas",
+    "hint": "Zuivel"
+   },
+   {
+    "word": "Muesli",
+    "hint": "Ontbijt"
+   },
+   {
+    "word": "Cappuccino",
+    "hint": "Koffie"
+   },
+   {
+    "word": "Espresso",
+    "hint": "Klein kopje"
+   },
+   {
+    "word": "Thee",
+    "hint": "Warm"
+   },
+   {
+    "word": "Chocolademelk",
+    "hint": "Warm"
+   },
+   {
+    "word": "Limonade",
+    "hint": "Frisdrank"
+   },
+   {
+    "word": "Wijn",
+    "hint": "Druif"
+   },
+   {
+    "word": "Bier",
+    "hint": "Gerst"
+   },
+   {
+    "word": "Cola",
+    "hint": "Bruis"
+   },
+   {
+    "word": "Jenever",
+    "hint": "Graan"
+   },
+   {
+    "word": "Champagne",
+    "hint": "Feest"
+   },
+   {
+    "word": "Mosterd",
+    "hint": "Kruid"
+   },
+   {
+    "word": "Soep",
+    "hint": "Warm"
+   },
+   {
+    "word": "Salade",
+    "hint": "Groente"
+   },
+   {
+    "word": "Gehaktbal",
+    "hint": "Balletje"
+   },
+   {
+    "word": "Worst",
+    "hint": "Vleeswaar"
+   },
+   {
+    "word": "Lasagne",
+    "hint": "Oven"
+   },
+   {
+    "word": "Risotto",
+    "hint": "Roomig"
+   },
+   {
+    "word": "Omelet",
+    "hint": "Eieren"
+   },
+   {
+    "word": "Wafel",
+    "hint": "Belgisch"
+   },
+   {
+    "word": "Brownie",
+    "hint": "Chocolade"
+   },
+   {
+    "word": "Appeltaart",
+    "hint": "Gebak"
+   },
+   {
+    "word": "Tiramisu",
+    "hint": "Dessert"
+   },
+   {
+    "word": "Ijs",
+    "hint": "Koud"
+   },
+   {
+    "word": "Pudding",
+    "hint": "Dessert"
+   },
+   {
+    "word": "Speculaas",
+    "hint": "Decembertijd"
+   },
+   {
+    "word": "Oliebol",
+    "hint": "Eind december"
+   },
+   {
+    "word": "Bokking",
+    "hint": "Gerookt"
+   },
+   {
+    "word": "Mayonaise",
+    "hint": "Saus"
+   },
+   {
+    "word": "Ketchup",
+    "hint": "Saus"
+   },
+   {
+    "word": "Tosti",
+    "hint": "Snelle hap"
+   },
+   {
+    "word": "Kroepoek",
+    "hint": "Krokant"
+   },
+   {
+    "word": "Ramen",
+    "hint": "Bouillon"
+   },
+   {
+    "word": "Falafel",
+    "hint": "Kikkererwt"
+   },
+   {
+    "word": "Spekkoek",
+    "hint": "Kruidig"
+   },
+   {
+    "word": "Rendang",
+    "hint": "Pittig"
+   },
+   {
+    "word": "Frikandel",
+    "hint": "Snack"
+   },
+   {
+    "word": "Boterham",
+    "hint": "Beleg"
+   },
+   {
+    "word": "Rookworst",
+    "hint": "Gerookt"
+   },
+   {
+    "word": "Krentenbol",
+    "hint": "Bakkerij"
+   },
+   {
+    "word": "Beschuit",
+    "hint": "Ontbijt"
+   },
+   {
+    "word": "Cornflakes",
+    "hint": "Granen"
+   },
+   {
+    "word": "Aardbei",
+    "hint": "Zomerfruit"
+   },
+   {
+    "word": "Sinaasappel",
+    "hint": "Citrus"
+   },
+   {
+    "word": "Chips",
+    "hint": "Zakje"
+   },
+   {
+    "word": "Croque",
+    "hint": "Broodje"
+   },
+   {
+    "word": "Boterkoek",
+    "hint": "Gebak"
+   },
+   {
+    "word": "Kipnugget",
+    "hint": "Gepaneerd"
+   },
+   {
+    "word": "Ontbijtkoek",
+    "hint": "Kruidig"
+   },
+   {
+    "word": "Kipsaté",
+    "hint": "Grill"
+   },
+   {
+    "word": "Loempia",
+    "hint": "Gefrituurd"
+   },
+   {
+    "word": "Babi pangang",
+    "hint": "Oosters"
+   },
+   {
+    "word": "Saté",
+    "hint": "Stokje"
+   },
+   {
+    "word": "Sambal",
+    "hint": "Scherp"
+   },
+   {
+    "word": "Pad thai",
+    "hint": "Thais"
+   },
+   {
+    "word": "Paella",
+    "hint": "Spaans"
+   },
+   {
+    "word": "Moussaka",
+    "hint": "Grieks"
+   },
+   {
+    "word": "Gyros",
+    "hint": "Grieks"
+   },
+   {
+    "word": "Hummus",
+    "hint": "Dip"
+   },
+   {
+    "word": "Tzatziki",
+    "hint": "Koele dip"
+   },
+   {
+    "word": "Pesto",
+    "hint": "Groen"
+   },
+   {
+    "word": "Carbonara",
+    "hint": "Romig"
+   },
+   {
+    "word": "Penne",
+    "hint": "Holle vorm"
+   },
+   {
+    "word": "Macaroni",
+    "hint": "Kromme vorm"
+   },
+   {
+    "word": "Gnocchi",
+    "hint": "Italiaans bolletje"
+   },
+   {
+    "word": "Ravioli",
+    "hint": "Gevuld"
+   },
+   {
+    "word": "Tortellini",
+    "hint": "Vulling"
+   },
+   {
+    "word": "Calzone",
+    "hint": "Gevouwen"
+   },
+   {
+    "word": "Focaccia",
+    "hint": "Platbrood"
+   },
+   {
+    "word": "Ciabatta",
+    "hint": "Italiaans brood"
+   },
+   {
+    "word": "Bagel",
+    "hint": "Ringvormig"
+   },
+   {
+    "word": "Pretzel",
+    "hint": "Gevlochten"
+   },
+   {
+    "word": "Donut",
+    "hint": "Glazuur"
+   },
+   {
+    "word": "Muffin",
+    "hint": "Bakvorm"
+   },
+   {
+    "word": "Scone",
+    "hint": "Engels"
+   },
+   {
+    "word": "Hotdog",
+    "hint": "Amerikaans"
+   },
+   {
+    "word": "Nacho",
+    "hint": "Krokant"
+   },
+   {
+    "word": "Burrito",
+    "hint": "Gewikkeld"
+   },
+   {
+    "word": "Pita",
+    "hint": "Broodzakje"
+   },
+   {
+    "word": "Wrap",
+    "hint": "Opgerold"
+   },
+   {
+    "word": "Tandoori",
+    "hint": "Indiaas"
+   },
+   {
+    "word": "Naan",
+    "hint": "Indiaas brood"
+   },
+   {
+    "word": "Curry",
+    "hint": "Geelachtig"
+   },
+   {
+    "word": "Asperges",
+    "hint": "Lente"
+   },
+   {
+    "word": "Erwten",
+    "hint": "Peulvrucht"
+   },
+   {
+    "word": "Bonen",
+    "hint": "Voedzaam"
+   },
+   {
+    "word": "Wortel",
+    "hint": "Knapperig"
+   },
+   {
+    "word": "Broccoli",
+    "hint": "Groen"
+   },
+   {
+    "word": "Spinazie",
+    "hint": "Bladgroente"
+   },
+   {
+    "word": "Tomaat",
+    "hint": "Sappig"
+   },
+   {
+    "word": "Komkommer",
+    "hint": "Koel"
+   },
+   {
+    "word": "Paprika",
+    "hint": "Veelkleurig"
+   },
+   {
+    "word": "Ui",
+    "hint": "Lagen"
+   },
+   {
+    "word": "Knoflook",
+    "hint": "Sterk"
+   },
+   {
+    "word": "Champignon",
+    "hint": "Donker"
+   },
+   {
+    "word": "Prei",
+    "hint": "Winter"
+   },
+   {
+    "word": "Bloemkool",
+    "hint": "Witte kop"
+   },
+   {
+    "word": "Andijvie",
+    "hint": "Bitter"
+   },
+   {
+    "word": "Maïs",
+    "hint": "Geel"
+   },
+   {
+    "word": "Avocado",
+    "hint": "Groene vrucht"
+   },
+   {
+    "word": "Banaan",
+    "hint": "Tropisch"
+   },
+   {
+    "word": "Ananas",
+    "hint": "Zoet tropisch"
+   },
+   {
+    "word": "Mango",
+    "hint": "Zoet"
+   },
+   {
+    "word": "Kiwi",
+    "hint": "Harig"
+   },
+   {
+    "word": "Druif",
+    "hint": "Tros"
+   },
+   {
+    "word": "Peer",
+    "hint": "Stevige vrucht"
+   },
+   {
+    "word": "Appel",
+    "hint": "Boomvrucht"
+   },
+   {
+    "word": "Kers",
+    "hint": "Klein rond"
+   },
+   {
+    "word": "Framboos",
+    "hint": "Bessenfamilie"
+   },
+   {
+    "word": "Bosbes",
+    "hint": "Blauwe bes"
+   },
+   {
+    "word": "Pruim",
+    "hint": "Zacht"
+   },
+   {
+    "word": "Abrikoos",
+    "hint": "Zacht oranje"
+   },
+   {
+    "word": "Meloen",
+    "hint": "Dorstlesser"
+   },
+   {
+    "word": "Citroen",
+    "hint": "Zuur"
+   },
+   {
+    "word": "Mandarijn",
+    "hint": "Schilvrucht"
+   },
+   {
+    "word": "Noten",
+    "hint": "Krakend"
+   },
+   {
+    "word": "Amandel",
+    "hint": "Bitterzoet"
+   },
+   {
+    "word": "Rozijn",
+    "hint": "Gedroogd"
+   },
+   {
+    "word": "Dadel",
+    "hint": "Zoet gedroogd"
+   },
+   {
+    "word": "Honing",
+    "hint": "Zoet plakkerig"
+   },
+   {
+    "word": "Stroop",
+    "hint": "Dikvloeibaar"
+   },
+   {
+    "word": "Confituur",
+    "hint": "Op brood"
+   },
+   {
+    "word": "Pralines",
+    "hint": "Doosje"
+   },
+   {
+    "word": "Drop",
+    "hint": "Zwart zoet"
+   },
+   {
+    "word": "Winegum",
+    "hint": "Gom"
+   },
+   {
+    "word": "Lolly",
+    "hint": "Stokje"
+   },
+   {
+    "word": "Popcorn",
+    "hint": "Zacht knapperig"
+   },
+   {
+    "word": "Cake",
+    "hint": "Plakje"
+   },
+   {
+    "word": "Vlaai",
+    "hint": "Zoete bodem"
+   },
+   {
+    "word": "Kwark",
+    "hint": "Koel romig"
+   },
+   {
+    "word": "Karnemelk",
+    "hint": "Klassieke drank"
+   },
+   {
+    "word": "Melk",
+    "hint": "Wit en koud"
+   },
+   {
+    "word": "Sap",
+    "hint": "Ontbijt"
+   },
+   {
+    "word": "Koffie",
+    "hint": "Zwart"
+   },
+   {
+    "word": "Latte",
+    "hint": "Warm gevoel"
+   },
+   {
+    "word": "Groene thee",
+    "hint": "Oosters"
+   },
+   {
+    "word": "Smoothie",
+    "hint": "Gemixt"
+   },
+   {
+    "word": "Milkshake",
+    "hint": "Koud dik"
+   },
+   {
+    "word": "Fanta",
+    "hint": "Bruisend fruitig"
+   },
+   {
+    "word": "Water",
+    "hint": "Dorst"
+   },
+   {
+    "word": "Rosé",
+    "hint": "Zomers"
+   },
+   {
+    "word": "Prosecco",
+    "hint": "Bruisend"
+   },
+   {
+    "word": "Port",
+    "hint": "Versterkt"
+   },
+   {
+    "word": "Likeur",
+    "hint": "Zoete borrel"
+   },
+   {
+    "word": "Advocaat",
+    "hint": "Dik romig"
+   },
+   {
+    "word": "Pils",
+    "hint": "Blond"
+   },
+   {
+    "word": "Wodka",
+    "hint": "Helder"
+   },
+   {
+    "word": "Whisky",
+    "hint": "Gerijpt"
+   },
+   {
+    "word": "Rum",
+    "hint": "Tropisch drank"
+   },
+   {
+    "word": "Gin",
+    "hint": "Kruiden"
+   },
+   {
+    "word": "Ouzo",
+    "hint": "Grieks"
+   },
+   {
+    "word": "Cognac",
+    "hint": "Kostbaar"
+   },
+   {
+    "word": "Sangria",
+    "hint": "Spaans"
+   },
+   {
+    "word": "Mojito",
+    "hint": "Frisse cocktail"
+   },
+   {
+    "word": "Glühwein",
+    "hint": "Warm kruidig"
+   },
+   {
+    "word": "Sojasaus",
+    "hint": "Oosters"
+   },
+   {
+    "word": "Azijn",
+    "hint": "Zuur"
+   },
+   {
+    "word": "Peper",
+    "hint": "Kruid"
+   },
+   {
+    "word": "Zout",
+    "hint": "Keukenkastje"
+   },
+   {
+    "word": "Suiker",
+    "hint": "Wit zoet"
+   },
+   {
+    "word": "Kaneel",
+    "hint": "Bruin kruid"
+   },
+   {
+    "word": "Vanille",
+    "hint": "Aroma"
+   },
+   {
+    "word": "Biefstuk",
+    "hint": "Gebakken"
+   },
+   {
+    "word": "Ribs",
+    "hint": "Gegrild"
+   },
+   {
+    "word": "Kipfilet",
+    "hint": "Mager"
+   },
+   {
+    "word": "Spiegelei",
+    "hint": "Gebakken"
+   },
+   {
+    "word": "Gehakt",
+    "hint": "Fijngesneden"
+   },
+   {
+    "word": "Spek",
+    "hint": "Rokerig"
+   },
+   {
+    "word": "Ham",
+    "hint": "Snijvlees"
+   },
+   {
+    "word": "Kalkoen",
+    "hint": "Feestmaal"
+   },
+   {
+    "word": "Lamsvlees",
+    "hint": "Mals vlees"
+   },
+   {
+    "word": "Kabeljauw",
+    "hint": "Witte vis"
+   },
+   {
+    "word": "Zalm",
+    "hint": "Oranje vis"
+   },
+   {
+    "word": "Tonijn",
+    "hint": "Zeevis"
+   },
+   {
+    "word": "Garnalen",
+    "hint": "Zeevruchten"
+   },
+   {
+    "word": "Mosselen",
+    "hint": "Zoutig"
+   },
+   {
+    "word": "Oesters",
+    "hint": "Luxe"
+   },
+   {
+    "word": "Kreeft",
+    "hint": "Schaal"
+   },
+   {
+    "word": "Scampi",
+    "hint": "Gefrituurd"
+   },
+   {
+    "word": "Vissticks",
+    "hint": "Diepvries"
+   },
+   {
+    "word": "Shoarma",
+    "hint": "Pittig"
+   },
+   {
+    "word": "Döner",
+    "hint": "Turks"
+   },
+   {
+    "word": "Kaassoufflé",
+    "hint": "Warm hapje"
+   },
+   {
+    "word": "Vlammetjes",
+    "hint": "Hap"
+   },
+   {
+    "word": "Pofferjes",
+    "hint": "Belgisch"
+   },
+   {
+    "word": "Stoofvlees",
+    "hint": "Langzaam"
+   },
+   {
+    "word": "Hutspot",
+    "hint": "Klassiek"
+   },
+   {
+    "word": "Zuurkool",
+    "hint": "Gefermenteerd"
+   },
+   {
+    "word": "Tomatensoep",
+    "hint": "Warm rood"
+   },
+   {
+    "word": "Uiensoep",
+    "hint": "Gegratineerd"
+   },
+   {
+    "word": "Kippensoep",
+    "hint": "Pot"
+   },
+   {
+    "word": "Stokbrood",
+    "hint": "Lang"
+   },
+   {
+    "word": "Krakeling",
+    "hint": "Hard"
+   },
+   {
+    "word": "Roggebrood",
+    "hint": "Zwaar"
+   },
+   {
+    "word": "Brioche",
+    "hint": "Boterachtig"
+   },
+   {
+    "word": "Stroopkoek",
+    "hint": "Dun"
+   },
+   {
+    "word": "Cookie",
+    "hint": "Dik koekje"
+   },
+   {
+    "word": "Cheesecake",
+    "hint": "Dessert"
+   },
+   {
+    "word": "Crème brûlée",
+    "hint": "Frans dessert"
+   },
+   {
+    "word": "Mousse",
+    "hint": "Luchtig"
+   },
+   {
+    "word": "Panna cotta",
+    "hint": "Italiaans dessert"
+   },
+   {
+    "word": "Vanillevla",
+    "hint": "Romig"
+   },
+   {
+    "word": "Rijstpap",
+    "hint": "Melkig"
+   },
+   {
+    "word": "Appelmoes",
+    "hint": "Kompot"
+   },
+   {
+    "word": "Gevulde koek",
+    "hint": "Pasta"
+   },
+   {
+    "word": "Makroon",
+    "hint": "Kleine bol"
+   },
+   {
+    "word": "Macaron",
+    "hint": "Kleurig"
+   },
+   {
+    "word": "Zandkoek",
+    "hint": "Brokkelig"
+   },
+   {
+    "word": "Patatje",
+    "hint": "Snackbar"
+   },
+   {
+    "word": "Bossche bol",
+    "hint": "Zoet rond"
+   },
+   {
+    "word": "Kruidnoten",
+    "hint": "Kruidig klein"
+   },
+   {
+    "word": "Pepernoten",
+    "hint": "Strooigoed"
+   },
+   {
+    "word": "Chocoladeletter",
+    "hint": "Vorm"
+   },
+   {
+    "word": "Gyoza",
+    "hint": "Gevuld deeg"
+   },
+   {
+    "word": "Tempura",
+    "hint": "Krokant beslag"
+   },
+   {
+    "word": "Miso",
+    "hint": "Fermentatie"
+   },
+   {
+    "word": "Teriyaki",
+    "hint": "Glanzend"
+   },
+   {
+    "word": "Wasabi",
+    "hint": "Scherp"
+   },
+   {
+    "word": "Edamame",
+    "hint": "Zoutig snack"
+   },
+   {
+    "word": "Guacamole",
+    "hint": "Groene dip"
+   },
+   {
+    "word": "Salsa",
+    "hint": "Pittig"
+   },
+   {
+    "word": "Tortilla",
+    "hint": "Plat"
+   },
+   {
+    "word": "Panini",
+    "hint": "Geperst"
+   },
+   {
+    "word": "Antipasti",
+    "hint": "Voorgerecht"
+   },
+   {
+    "word": "Carpaccio",
+    "hint": "Rauw"
+   },
+   {
+    "word": "Parmezaan",
+    "hint": "Hard"
+   },
+   {
+    "word": "Mozzarella",
+    "hint": "Bolletje"
+   },
+   {
+    "word": "Souvlaki",
+    "hint": "Spies"
+   },
+   {
+    "word": "Feta",
+    "hint": "Krijt"
+   },
+   {
+    "word": "Dolmades",
+    "hint": "Gevuld"
+   },
+   {
+    "word": "Wiener schnitzel",
+    "hint": "Oostenrijks"
+   },
+   {
+    "word": "Goulash",
+    "hint": "Hongaars"
+   },
+   {
+    "word": "Pierogi",
+    "hint": "Pools"
+   }
+  ]
+ },
+ {
+  "id": "dieren",
+  "name": "Dieren",
+  "emoji": "🦁",
+  "words": [
+   {
+    "word": "Leeuw",
+    "hint": "Roofdier"
+   },
+   {
+    "word": "Giraffe",
+    "hint": "Savanne"
+   },
+   {
+    "word": "Olifant",
+    "hint": "Groot en grijs"
+   },
+   {
+    "word": "Nijlpaard",
+    "hint": "Rivier"
+   },
+   {
+    "word": "Zebra",
+    "hint": "Hoefdier"
+   },
+   {
+    "word": "Kangoeroe",
+    "hint": "Australisch"
+   },
+   {
+    "word": "Pinguïn",
+    "hint": "Pool"
+   },
+   {
+    "word": "Ijsbeer",
+    "hint": "Arctisch"
+   },
+   {
+    "word": "Panda",
+    "hint": "Chinees"
+   },
+   {
+    "word": "Koala",
+    "hint": "Boomslaper"
+   },
+   {
+    "word": "Vos",
+    "hint": "Sluw"
+   },
+   {
+    "word": "Wolf",
+    "hint": "Roedel"
+   },
+   {
+    "word": "Beer",
+    "hint": "Winterslaap"
+   },
+   {
+    "word": "Hond",
+    "hint": "Trouw"
+   },
+   {
+    "word": "Kat",
+    "hint": "Vrijgevochten"
+   },
+   {
+    "word": "Konijn",
+    "hint": "Snuffelend"
+   },
+   {
+    "word": "Paard",
+    "hint": "Ruiter"
+   },
+   {
+    "word": "Koe",
+    "hint": "Weiland"
+   },
+   {
+    "word": "Varken",
+    "hint": "Modder"
+   },
+   {
+    "word": "Schaap",
+    "hint": "Wol"
+   },
+   {
+    "word": "Geit",
+    "hint": "Bergen"
+   },
+   {
+    "word": "Kip",
+    "hint": "Erf"
+   },
+   {
+    "word": "Eend",
+    "hint": "Vijver"
+   },
+   {
+    "word": "Gans",
+    "hint": "Trekvogel"
+   },
+   {
+    "word": "Uil",
+    "hint": "Nachtelijk"
+   },
+   {
+    "word": "Adelaar",
+    "hint": "Hoog"
+   },
+   {
+    "word": "Pauw",
+    "hint": "Pronkend"
+   },
+   {
+    "word": "Zeehond",
+    "hint": "Kust"
+   },
+   {
+    "word": "Dolfijn",
+    "hint": "Intelligent"
+   },
+   {
+    "word": "Haai",
+    "hint": "Vinnen"
+   },
+   {
+    "word": "Walvis",
+    "hint": "Oceaan"
+   },
+   {
+    "word": "Kikker",
+    "hint": "Poel"
+   },
+   {
+    "word": "Slang",
+    "hint": "Kruipend"
+   },
+   {
+    "word": "Krokodil",
+    "hint": "Reptiel"
+   },
+   {
+    "word": "Schildpad",
+    "hint": "Traag"
+   },
+   {
+    "word": "Hagedis",
+    "hint": "Reptiel"
+   },
+   {
+    "word": "Muis",
+    "hint": "Klein en snel"
+   },
+   {
+    "word": "Rat",
+    "hint": "Stedelijk"
+   },
+   {
+    "word": "Eekhoorn",
+    "hint": "Boomklimmer"
+   },
+   {
+    "word": "Egel",
+    "hint": "Prikkelig"
+   },
+   {
+    "word": "Mol",
+    "hint": "Ondergronds"
+   },
+   {
+    "word": "Bij",
+    "hint": "Zoemend"
+   },
+   {
+    "word": "Vlinder",
+    "hint": "Metamorfose"
+   },
+   {
+    "word": "Mier",
+    "hint": "Kolonie"
+   },
+   {
+    "word": "Spin",
+    "hint": "Achtpotig"
+   },
+   {
+    "word": "Bever",
+    "hint": "Rivierbewoner"
+   },
+   {
+    "word": "Ezel",
+    "hint": "Koppig"
+   },
+   {
+    "word": "Hert",
+    "hint": "Herfstbrul"
+   },
+   {
+    "word": "Ree",
+    "hint": "Bos"
+   },
+   {
+    "word": "Wasbeer",
+    "hint": "Nachtrover"
+   },
+   {
+    "word": "Flamingo",
+    "hint": "Roze"
+   },
+   {
+    "word": "Papegaai",
+    "hint": "Kleurrijk"
+   },
+   {
+    "word": "Kolibrie",
+    "hint": "Snelle vleugels"
+   },
+   {
+    "word": "Nachtegaal",
+    "hint": "Zang"
+   },
+   {
+    "word": "Mus",
+    "hint": "Stadsvogel"
+   },
+   {
+    "word": "Duif",
+    "hint": "Plein"
+   },
+   {
+    "word": "Ooievaar",
+    "hint": "Nest op daken"
+   },
+   {
+    "word": "Zeemeeuw",
+    "hint": "Strandvogel"
+   },
+   {
+    "word": "Kameel",
+    "hint": "Woestijn"
+   },
+   {
+    "word": "Hyena",
+    "hint": "Aaseter"
+   },
+   {
+    "word": "Neushoorn",
+    "hint": "Pantserdier"
+   },
+   {
+    "word": "Bizon",
+    "hint": "Prairie"
+   },
+   {
+    "word": "Lama",
+    "hint": "Andes"
+   },
+   {
+    "word": "Otter",
+    "hint": "Speels"
+   },
+   {
+    "word": "Kraai",
+    "hint": "Zwart"
+   },
+   {
+    "word": "Haas",
+    "hint": "Snel"
+   },
+   {
+    "word": "Aap",
+    "hint": "Klimmend"
+   },
+   {
+    "word": "Gorilla",
+    "hint": "Jungle"
+   },
+   {
+    "word": "Hamster",
+    "hint": "Nachts actief"
+   },
+   {
+    "word": "Cavia",
+    "hint": "Huisdier"
+   },
+   {
+    "word": "Vleermuis",
+    "hint": "Nacht"
+   },
+   {
+    "word": "Stokstaartje",
+    "hint": "Speurend"
+   },
+   {
+    "word": "Tijger",
+    "hint": "Sluipend"
+   },
+   {
+    "word": "Jaguar",
+    "hint": "Zuid-Amerika"
+   },
+   {
+    "word": "Luipaard",
+    "hint": "Klimmer"
+   },
+   {
+    "word": "Jachtluipaard",
+    "hint": "Hardloper"
+   },
+   {
+    "word": "Coyote",
+    "hint": "Verre jager"
+   },
+   {
+    "word": "Alligator",
+    "hint": "Moerassen"
+   },
+   {
+    "word": "Zeeschildpad",
+    "hint": "Oceaanreiziger"
+   },
+   {
+    "word": "Kwal",
+    "hint": "Doorzichtig"
+   },
+   {
+    "word": "Zeester",
+    "hint": "Rots"
+   },
+   {
+    "word": "Zeepaardje",
+    "hint": "Sierlijk"
+   },
+   {
+    "word": "Octopus",
+    "hint": "Slim"
+   },
+   {
+    "word": "Inktvis",
+    "hint": "Zeebewoner"
+   },
+   {
+    "word": "Krab",
+    "hint": "Zijwaarts"
+   },
+   {
+    "word": "Garnaal",
+    "hint": "Klein zee"
+   },
+   {
+    "word": "Albatros",
+    "hint": "Lange vleugels"
+   },
+   {
+    "word": "Pelikaan",
+    "hint": "Vishappen"
+   },
+   {
+    "word": "Reiger",
+    "hint": "Staand wachten"
+   },
+   {
+    "word": "Ibis",
+    "hint": "Heilig"
+   },
+   {
+    "word": "Kraanvogel",
+    "hint": "Trek"
+   },
+   {
+    "word": "Ekster",
+    "hint": "Glanzend"
+   },
+   {
+    "word": "Specht",
+    "hint": "Hakkend"
+   },
+   {
+    "word": "Mees",
+    "hint": "Tuinvogel"
+   },
+   {
+    "word": "Merel",
+    "hint": "Fluitend"
+   },
+   {
+    "word": "Lijster",
+    "hint": "Herfstbessen"
+   },
+   {
+    "word": "Zwaluw",
+    "hint": "Luchtacrobaat"
+   },
+   {
+    "word": "Kievit",
+    "hint": "Weidevogel"
+   },
+   {
+    "word": "Torenvalk",
+    "hint": "Roofvogel"
+   },
+   {
+    "word": "Struisvogel",
+    "hint": "Niet vliegend"
+   },
+   {
+    "word": "Koekoek",
+    "hint": "Vreemd nest"
+   },
+   {
+    "word": "Spreeuw",
+    "hint": "Zwerm"
+   },
+   {
+    "word": "Winterkoning",
+    "hint": "Klein"
+   },
+   {
+    "word": "Roodborst",
+    "hint": "Herfsttuin"
+   },
+   {
+    "word": "Gier",
+    "hint": "Kale kop"
+   },
+   {
+    "word": "Ara",
+    "hint": "Tropische vogel"
+   },
+   {
+    "word": "Kanarie",
+    "hint": "Kooivogel"
+   },
+   {
+    "word": "Parkiet",
+    "hint": "Sierlijk"
+   },
+   {
+    "word": "Valk",
+    "hint": "Jagen vanuit lucht"
+   },
+   {
+    "word": "Zwaan",
+    "hint": "Stille meren"
+   },
+   {
+    "word": "Kalkoen",
+    "hint": "Boerderij"
+   },
+   {
+    "word": "Marmot",
+    "hint": "Fluitend"
+   },
+   {
+    "word": "Stekelvarken",
+    "hint": "Doornig"
+   },
+   {
+    "word": "Hermelijn",
+    "hint": "Witte vacht"
+   },
+   {
+    "word": "Marter",
+    "hint": "Snelle jager"
+   },
+   {
+    "word": "Wezel",
+    "hint": "Klein roofdier"
+   },
+   {
+    "word": "Lemur",
+    "hint": "Madagascar"
+   },
+   {
+    "word": "Gibbon",
+    "hint": "Slingeraap"
+   },
+   {
+    "word": "Orang-oetan",
+    "hint": "Vlassig"
+   },
+   {
+    "word": "Chimpansee",
+    "hint": "Slim"
+   },
+   {
+    "word": "Baviaan",
+    "hint": "Berggebied"
+   },
+   {
+    "word": "Mandril",
+    "hint": "Kleurig gezicht"
+   },
+   {
+    "word": "Makaak",
+    "hint": "Stadsaap"
+   },
+   {
+    "word": "Meerkat",
+    "hint": "Waakzaam"
+   },
+   {
+    "word": "Luiaard",
+    "hint": "Traag"
+   },
+   {
+    "word": "Zeeleeuw",
+    "hint": "Balanceert"
+   },
+   {
+    "word": "Walrus",
+    "hint": "Snorrig"
+   },
+   {
+    "word": "Beluga",
+    "hint": "Wit"
+   },
+   {
+    "word": "Narwal",
+    "hint": "Pool-oceaan"
+   },
+   {
+    "word": "Potvis",
+    "hint": "Diep"
+   },
+   {
+    "word": "Orka",
+    "hint": "Zwart-wit"
+   },
+   {
+    "word": "Bruinvis",
+    "hint": "Klein"
+   },
+   {
+    "word": "Manta",
+    "hint": "Vleugels"
+   },
+   {
+    "word": "Zeekoe",
+    "hint": "Dikhuid"
+   },
+   {
+    "word": "Salamander",
+    "hint": "Vochtig"
+   },
+   {
+    "word": "Gekko",
+    "hint": "Plafond"
+   },
+   {
+    "word": "Leguaan",
+    "hint": "Zonnen"
+   },
+   {
+    "word": "Kameleon",
+    "hint": "Veranderlijk"
+   },
+   {
+    "word": "Python",
+    "hint": "Reusachtig"
+   },
+   {
+    "word": "Cobra",
+    "hint": "Gevaarlijk"
+   },
+   {
+    "word": "Ringslang",
+    "hint": "Wateren"
+   },
+   {
+    "word": "Padde",
+    "hint": "Vochtige schuilplaats"
+   },
+   {
+    "word": "Axolotl",
+    "hint": "Vreemd"
+   },
+   {
+    "word": "Forel",
+    "hint": "Koud water"
+   },
+   {
+    "word": "Karper",
+    "hint": "Vijverbewoner"
+   },
+   {
+    "word": "Zalm",
+    "hint": "Stroomopwaarts"
+   },
+   {
+    "word": "Haring",
+    "hint": "Schoolvis"
+   },
+   {
+    "word": "Makreel",
+    "hint": "Snel zwemmen"
+   },
+   {
+    "word": "Snoek",
+    "hint": "Roofvis"
+   },
+   {
+    "word": "Baars",
+    "hint": "Roofvis"
+   },
+   {
+    "word": "Paling",
+    "hint": "Glibberig"
+   },
+   {
+    "word": "Bunzing",
+    "hint": "Donker"
+   },
+   {
+    "word": "Das",
+    "hint": "Burchtig"
+   },
+   {
+    "word": "Eland",
+    "hint": "Steppe"
+   },
+   {
+    "word": "Gnoe",
+    "hint": "Migratie"
+   },
+   {
+    "word": "Impala",
+    "hint": "Sprong"
+   },
+   {
+    "word": "Gazelle",
+    "hint": "Snel"
+   },
+   {
+    "word": "Buffel",
+    "hint": "Modderbad"
+   },
+   {
+    "word": "Antilope",
+    "hint": "Hoefdier"
+   },
+   {
+    "word": "Tapir",
+    "hint": "Lange neus"
+   },
+   {
+    "word": "Mangoest",
+    "hint": "Snel"
+   },
+   {
+    "word": "Civetkat",
+    "hint": "Geurig"
+   },
+   {
+    "word": "Dingo",
+    "hint": "Wild"
+   },
+   {
+    "word": "Wombat",
+    "hint": "Graver"
+   },
+   {
+    "word": "Opossum",
+    "hint": "Nachtrover"
+   },
+   {
+    "word": "Lemming",
+    "hint": "Klein"
+   },
+   {
+    "word": "Gerbil",
+    "hint": "Kleine knager"
+   },
+   {
+    "word": "Chinchilla",
+    "hint": "Zachte vacht"
+   },
+   {
+    "word": "Muskusrat",
+    "hint": "Moeras"
+   },
+   {
+    "word": "Nutria",
+    "hint": "Knager"
+   },
+   {
+    "word": "Panter",
+    "hint": "Donker sluiper"
+   },
+   {
+    "word": "Poema",
+    "hint": "Amerikaanse"
+   },
+   {
+    "word": "Lynx",
+    "hint": "Puntige oren"
+   },
+   {
+    "word": "Hazelmuis",
+    "hint": "Winterslaap"
+   },
+   {
+    "word": "Kwartel",
+    "hint": "Veldvogel"
+   },
+   {
+    "word": "Fazant",
+    "hint": "Mooi"
+   },
+   {
+    "word": "Hop",
+    "hint": "Kuif"
+   },
+   {
+    "word": "Yak",
+    "hint": "Hooglanden"
+   },
+   {
+    "word": "Bonobo",
+    "hint": "Vredelievend"
+   },
+   {
+    "word": "Schorpioen",
+    "hint": "Gepantserd"
+   },
+   {
+    "word": "Kever",
+    "hint": "Glimmend"
+   },
+   {
+    "word": "Libel",
+    "hint": "Vlucht boven water"
+   },
+   {
+    "word": "Sprinkhaan",
+    "hint": "Huppelend"
+   },
+   {
+    "word": "Krekel",
+    "hint": "Nachtconcert"
+   },
+   {
+    "word": "Vuurvlieg",
+    "hint": "Lichtjes"
+   },
+   {
+    "word": "Wesp",
+    "hint": "Vervelend zoemer"
+   },
+   {
+    "word": "Hommel",
+    "hint": "Pluizig"
+   },
+   {
+    "word": "Mug",
+    "hint": "Zomeravond"
+   },
+   {
+    "word": "Vlieg",
+    "hint": "Ongewenst"
+   },
+   {
+    "word": "Mot",
+    "hint": "Vlamlustig"
+   },
+   {
+    "word": "Luis",
+    "hint": "Tuinplaag"
+   },
+   {
+    "word": "Regenworm",
+    "hint": "Tuinhelper"
+   },
+   {
+    "word": "Slak",
+    "hint": "Huis mee"
+   },
+   {
+    "word": "Naaktslak",
+    "hint": "Zonder huis"
+   },
+   {
+    "word": "Krill",
+    "hint": "Plankton"
+   },
+   {
+    "word": "Kokkel",
+    "hint": "Strand"
+   },
+   {
+    "word": "Mossel",
+    "hint": "Kleine zee"
+   },
+   {
+    "word": "Ijsvogel",
+    "hint": "Helderblauw"
+   },
+   {
+    "word": "Dwerguil",
+    "hint": "Klein"
+   },
+   {
+    "word": "Havik",
+    "hint": "Jagerskop"
+   },
+   {
+    "word": "Buizerd",
+    "hint": "Hoog cirkelend"
+   },
+   {
+    "word": "Wouw",
+    "hint": "Kuikens"
+   },
+   {
+    "word": "Kikvorsvis",
+    "hint": "Bodemvis"
+   },
+   {
+    "word": "Muntjak",
+    "hint": "Klein hert"
+   },
+   {
+    "word": "Pissebed",
+    "hint": "Schuilt onder stenen"
+   },
+   {
+    "word": "Duizendpoot",
+    "hint": "Veel poten"
+   },
+   {
+    "word": "Oorworm",
+    "hint": "Klein en donker"
+   },
+   {
+    "word": "Koraal",
+    "hint": "Onderwaterwereld"
+   },
+   {
+    "word": "Zeeanemoon",
+    "hint": "Rif"
+   },
+   {
+    "word": "Dodo",
+    "hint": "Uitgestorven"
+   },
+   {
+    "word": "Termiet",
+    "hint": "Heuvelbouwer"
+   },
+   {
+    "word": "Bidsprinkhaan",
+    "hint": "Stilzittend"
+   },
+   {
+    "word": "Kakkerlak",
+    "hint": "Donker"
+   }
+  ]
+ },
+ {
+  "id": "plaatsen",
+  "name": "Plaatsen",
+  "emoji": "🏖️",
+  "words": [
+   {
+    "word": "Ziekenhuis",
+    "hint": "Zorg"
+   },
+   {
+    "word": "Strand",
+    "hint": "Zee"
+   },
+   {
+    "word": "Bioscoop",
+    "hint": "Donker zaaltje"
+   },
+   {
+    "word": "Kerk",
+    "hint": "Klokgelui"
+   },
+   {
+    "word": "School",
+    "hint": "Lessen"
+   },
+   {
+    "word": "Bibliotheek",
+    "hint": "Fluisteren"
+   },
+   {
+    "word": "Station",
+    "hint": "Vertrek"
+   },
+   {
+    "word": "Vliegveld",
+    "hint": "Opstijgen"
+   },
+   {
+    "word": "Supermarkt",
+    "hint": "Karretje"
+   },
+   {
+    "word": "Apotheek",
+    "hint": "Gezondheid"
+   },
+   {
+    "word": "Museum",
+    "hint": "Vitrine"
+   },
+   {
+    "word": "Park",
+    "hint": "Groen"
+   },
+   {
+    "word": "Kroeg",
+    "hint": "Borrelen"
+   },
+   {
+    "word": "Restaurant",
+    "hint": "Tafeltje"
+   },
+   {
+    "word": "Stadion",
+    "hint": "Juichen"
+   },
+   {
+    "word": "Zwembad",
+    "hint": "Chloorlucht"
+   },
+   {
+    "word": "Sportschool",
+    "hint": "Trainer"
+   },
+   {
+    "word": "Garage",
+    "hint": "Motorgeluid"
+   },
+   {
+    "word": "Tankstation",
+    "hint": "Snelle stop"
+   },
+   {
+    "word": "Kapsalon",
+    "hint": "Haardos"
+   },
+   {
+    "word": "Markt",
+    "hint": "Vroege ochtend"
+   },
+   {
+    "word": "Winkelcentrum",
+    "hint": "Winkelrij"
+   },
+   {
+    "word": "Hotel",
+    "hint": "Receptie"
+   },
+   {
+    "word": "Camping",
+    "hint": "Natuurvakantie"
+   },
+   {
+    "word": "Kantoor",
+    "hint": "Werkdag"
+   },
+   {
+    "word": "Fabriek",
+    "hint": "Lopende band"
+   },
+   {
+    "word": "Haven",
+    "hint": "Golfslag"
+   },
+   {
+    "word": "Politiebureau",
+    "hint": "Handhaving"
+   },
+   {
+    "word": "Brandweerkazerne",
+    "hint": "Noodhulp"
+   },
+   {
+    "word": "Gevangenis",
+    "hint": "Straf"
+   },
+   {
+    "word": "Begraafplaats",
+    "hint": "Rustplek"
+   },
+   {
+    "word": "Kermis",
+    "hint": "Lichtjes"
+   },
+   {
+    "word": "Dierentuin",
+    "hint": "Exotisch"
+   },
+   {
+    "word": "Speeltuin",
+    "hint": "Kinderlachen"
+   },
+   {
+    "word": "Universiteit",
+    "hint": "Studiejaar"
+   },
+   {
+    "word": "Kinderopvang",
+    "hint": "Dagverblijf"
+   },
+   {
+    "word": "Bakkerij",
+    "hint": "Vroeg op"
+   },
+   {
+    "word": "Slagerij",
+    "hint": "Snijtafel"
+   },
+   {
+    "word": "Drogist",
+    "hint": "Verzorging"
+   },
+   {
+    "word": "Bank",
+    "hint": "Geldzaken"
+   },
+   {
+    "word": "Postkantoor",
+    "hint": "Pakketjes"
+   },
+   {
+    "word": "Tandarts",
+    "hint": "Mondzorg"
+   },
+   {
+    "word": "Huisartsenpraktijk",
+    "hint": "Wachtkamer"
+   },
+   {
+    "word": "Sauna",
+    "hint": "Warmte"
+   },
+   {
+    "word": "Kapel",
+    "hint": "Klein gebouw"
+   },
+   {
+    "word": "Lift",
+    "hint": "Omhoog en omlaag"
+   },
+   {
+    "word": "Dorpsplein",
+    "hint": "Centrum"
+   },
+   {
+    "word": "Parkeergarage",
+    "hint": "Stadsrand"
+   },
+   {
+    "word": "Wasserette",
+    "hint": "Zeepgeur"
+   },
+   {
+    "word": "Kledingwinkel",
+    "hint": "Passpasje"
+   },
+   {
+    "word": "Bouwmarkt",
+    "hint": "Zaagsel"
+   },
+   {
+    "word": "Tuincentrum",
+    "hint": "Lente"
+   },
+   {
+    "word": "Ambulance",
+    "hint": "Spoedgevallen"
+   },
+   {
+    "word": "Vuurtoren",
+    "hint": "Kust"
+   },
+   {
+    "word": "Woonkamer",
+    "hint": "Gezelligheid"
+   },
+   {
+    "word": "Keuken",
+    "hint": "Gerechten"
+   },
+   {
+    "word": "Slaapkamer",
+    "hint": "Nachtrust"
+   },
+   {
+    "word": "Badkamer",
+    "hint": "Vochtig"
+   },
+   {
+    "word": "Zolder",
+    "hint": "Oude spullen"
+   },
+   {
+    "word": "Kelder",
+    "hint": "Donker"
+   },
+   {
+    "word": "Gymzaal",
+    "hint": "Zweet"
+   },
+   {
+    "word": "Schoolplein",
+    "hint": "Rumoerig"
+   },
+   {
+    "word": "Parkeerplaats",
+    "hint": "Stalling"
+   },
+   {
+    "word": "Terras",
+    "hint": "Buitenlucht"
+   },
+   {
+    "word": "Bowlingbaan",
+    "hint": "Zaterdagavond"
+   },
+   {
+    "word": "Casino",
+    "hint": "Fortuin"
+   },
+   {
+    "word": "Kinderboerderij",
+    "hint": "Knuffelen"
+   },
+   {
+    "word": "Pretpark",
+    "hint": "Gillen"
+   },
+   {
+    "word": "Werkplaats",
+    "hint": "Reparatie"
+   },
+   {
+    "word": "Bushalte",
+    "hint": "Wachten"
+   },
+   {
+    "word": "Metrostation",
+    "hint": "Ondergronds"
+   },
+   {
+    "word": "Opera",
+    "hint": "Gala"
+   },
+   {
+    "word": "Theater",
+    "hint": "Applaus"
+   },
+   {
+    "word": "Verloskundige",
+    "hint": "Zorgrijk"
+   },
+   {
+    "word": "Crematorium",
+    "hint": "Afscheid"
+   },
+   {
+    "word": "Rechtbank",
+    "hint": "Strenge sfeer"
+   },
+   {
+    "word": "Gemeentehuis",
+    "hint": "Ambtenaren"
+   },
+   {
+    "word": "Notariskantoor",
+    "hint": "Papierwerk"
+   },
+   {
+    "word": "Concertzaal",
+    "hint": "Akoestiek"
+   },
+   {
+    "word": "Podium",
+    "hint": "Optreden"
+   },
+   {
+    "word": "Club",
+    "hint": "Dansvloer"
+   },
+   {
+    "word": "Discotheek",
+    "hint": "Vrijdagavond"
+   },
+   {
+    "word": "Café",
+    "hint": "Bruin"
+   },
+   {
+    "word": "Brasserie",
+    "hint": "Sfeervol"
+   },
+   {
+    "word": "Pizzeria",
+    "hint": "Italiaans"
+   },
+   {
+    "word": "Snackbar",
+    "hint": "Bakje"
+   },
+   {
+    "word": "Friteshuis",
+    "hint": "Knapperig"
+   },
+   {
+    "word": "Cafetaria",
+    "hint": "Lunch"
+   },
+   {
+    "word": "Ijssalon",
+    "hint": "Bolletjes"
+   },
+   {
+    "word": "Patisserie",
+    "hint": "Taart"
+   },
+   {
+    "word": "Groentewinkel",
+    "hint": "Verse waren"
+   },
+   {
+    "word": "Bloemenwinkel",
+    "hint": "Geur"
+   },
+   {
+    "word": "Fietsenwinkel",
+    "hint": "Werkbank"
+   },
+   {
+    "word": "Schoenmaker",
+    "hint": "Hakken"
+   },
+   {
+    "word": "Reisbureau",
+    "hint": "Bestemmingen"
+   },
+   {
+    "word": "Uitzendbureau",
+    "hint": "Banen"
+   },
+   {
+    "word": "Makelaar",
+    "hint": "Commissie"
+   },
+   {
+    "word": "Autodealer",
+    "hint": "Showroom"
+   },
+   {
+    "word": "Autoverhuur",
+    "hint": "Sleutels"
+   },
+   {
+    "word": "Taxistandplaats",
+    "hint": "Wachten"
+   },
+   {
+    "word": "Tramhalte",
+    "hint": "Stadsverkeer"
+   },
+   {
+    "word": "Fietsenstalling",
+    "hint": "Rekjes"
+   },
+   {
+    "word": "Schuur",
+    "hint": "Hooi"
+   },
+   {
+    "word": "Stal",
+    "hint": "Stro"
+   },
+   {
+    "word": "Boerderij",
+    "hint": "Landelijk"
+   },
+   {
+    "word": "Akker",
+    "hint": "Uitgestrekt"
+   },
+   {
+    "word": "Weiland",
+    "hint": "Hekken"
+   },
+   {
+    "word": "Bos",
+    "hint": "Schaduw"
+   },
+   {
+    "word": "Heide",
+    "hint": "Paars"
+   },
+   {
+    "word": "Duinen",
+    "hint": "Zand"
+   },
+   {
+    "word": "Strandpaviljoen",
+    "hint": "Parasols"
+   },
+   {
+    "word": "Jachthaven",
+    "hint": "Boten"
+   },
+   {
+    "word": "Veerpont",
+    "hint": "Oversteek"
+   },
+   {
+    "word": "Kanaal",
+    "hint": "Sluis"
+   },
+   {
+    "word": "Sluis",
+    "hint": "Waterpeil"
+   },
+   {
+    "word": "Dijk",
+    "hint": "Hoog"
+   },
+   {
+    "word": "Molen",
+    "hint": "Wieken"
+   },
+   {
+    "word": "Kasteel",
+    "hint": "Torens"
+   },
+   {
+    "word": "Burcht",
+    "hint": "Oud gebouw"
+   },
+   {
+    "word": "Ruïne",
+    "hint": "Oud"
+   },
+   {
+    "word": "Oudheid",
+    "hint": "Zandvlakte"
+   },
+   {
+    "word": "Moskee",
+    "hint": "Gebedsruimte"
+   },
+   {
+    "word": "Synagoge",
+    "hint": "Gebedshuis"
+   },
+   {
+    "word": "Tuin",
+    "hint": "Vruchtbaar"
+   },
+   {
+    "word": "Balkon",
+    "hint": "Uitzicht"
+   },
+   {
+    "word": "Dakterras",
+    "hint": "Zonneuur"
+   },
+   {
+    "word": "Gang",
+    "hint": "Deuren"
+   },
+   {
+    "word": "Trappenhuis",
+    "hint": "Verdieping"
+   },
+   {
+    "word": "Hal",
+    "hint": "Jassen"
+   },
+   {
+    "word": "Garderobe",
+    "hint": "Jas"
+   },
+   {
+    "word": "Wc",
+    "hint": "Klein kamertje"
+   },
+   {
+    "word": "Berging",
+    "hint": "Opslag"
+   },
+   {
+    "word": "Kluis",
+    "hint": "Geheim"
+   },
+   {
+    "word": "Serre",
+    "hint": "Glas"
+   },
+   {
+    "word": "Vijver",
+    "hint": "Ondiep water"
+   },
+   {
+    "word": "Woestijn",
+    "hint": "Droog"
+   },
+   {
+    "word": "Oerwoud",
+    "hint": "Dicht"
+   },
+   {
+    "word": "Ijsbaan",
+    "hint": "Koud"
+   },
+   {
+    "word": "Skipiste",
+    "hint": "Afdaling"
+   },
+   {
+    "word": "Tennisbaan",
+    "hint": "Lijnen"
+   },
+   {
+    "word": "Voetbalveld",
+    "hint": "Scheidsrechter"
+   },
+   {
+    "word": "Golfbaan",
+    "hint": "Gras kort"
+   },
+   {
+    "word": "Atletiekbaan",
+    "hint": "Rondjes"
+   },
+   {
+    "word": "Schietbaan",
+    "hint": "Gehoorbescherming"
+   },
+   {
+    "word": "Renbaan",
+    "hint": "Snelheid"
+   },
+   {
+    "word": "Circuit",
+    "hint": "Ronde"
+   },
+   {
+    "word": "Kartbaan",
+    "hint": "Piepjong"
+   },
+   {
+    "word": "Klimhal",
+    "hint": "Grepen"
+   },
+   {
+    "word": "Trampolinepark",
+    "hint": "Veerkracht"
+   },
+   {
+    "word": "Hogeschool",
+    "hint": "Praktijkgericht"
+   },
+   {
+    "word": "Archief",
+    "hint": "Oude stukken"
+   },
+   {
+    "word": "Kerkhof",
+    "hint": "Stil"
+   },
+   {
+    "word": "Stortplaats",
+    "hint": "Afval"
+   },
+   {
+    "word": "Recyclingpark",
+    "hint": "Sorteren"
+   },
+   {
+    "word": "Waterzuivering",
+    "hint": "Schoon water"
+   },
+   {
+    "word": "Windpark",
+    "hint": "Zeewind"
+   },
+   {
+    "word": "Elektriciteitscentrale",
+    "hint": "Zware machines"
+   },
+   {
+    "word": "Scheepswerf",
+    "hint": "Romp"
+   },
+   {
+    "word": "Vrachthaven",
+    "hint": "Containers"
+   },
+   {
+    "word": "Havenkraan",
+    "hint": "Lading"
+   },
+   {
+    "word": "Spoorwegovergang",
+    "hint": "Overstekend"
+   },
+   {
+    "word": "Spoorwegemplacement",
+    "hint": "Sporen"
+   },
+   {
+    "word": "Stoplicht",
+    "hint": "Kruispunt"
+   },
+   {
+    "word": "Rotonde",
+    "hint": "Rondje"
+   },
+   {
+    "word": "Viaduct",
+    "hint": "Brug"
+   },
+   {
+    "word": "Tunnel",
+    "hint": "Donker"
+   },
+   {
+    "word": "Parkeerterrein",
+    "hint": "Plek"
+   },
+   {
+    "word": "Carwash",
+    "hint": "Borstels"
+   },
+   {
+    "word": "Wegrestaurant",
+    "hint": "Snelweg"
+   },
+   {
+    "word": "Snelweg",
+    "hint": "Vrachtwagens"
+   },
+   {
+    "word": "Rijschool",
+    "hint": "Examen"
+   },
+   {
+    "word": "Parfumerie",
+    "hint": "Geur"
+   },
+   {
+    "word": "Speelgoedwinkel",
+    "hint": "Kinderogen"
+   },
+   {
+    "word": "Boekhandel",
+    "hint": "Bladeren"
+   },
+   {
+    "word": "Platenzaak",
+    "hint": "Verzamelaars"
+   },
+   {
+    "word": "Schoenenwinkel",
+    "hint": "Maat"
+   },
+   {
+    "word": "Juwelier",
+    "hint": "Glans"
+   },
+   {
+    "word": "Optiek",
+    "hint": "Zicht"
+   },
+   {
+    "word": "Nagelstudio",
+    "hint": "Lakje"
+   },
+   {
+    "word": "Massagesalon",
+    "hint": "Ontspanning"
+   },
+   {
+    "word": "Tattooshop",
+    "hint": "Huidkunst"
+   },
+   {
+    "word": "Pandjeshuis",
+    "hint": "Inruil"
+   },
+   {
+    "word": "Tweedehands",
+    "hint": "Herbruik"
+   },
+   {
+    "word": "Kantine",
+    "hint": "Lunchpauze"
+   },
+   {
+    "word": "Speelhal",
+    "hint": "Muntjes"
+   },
+   {
+    "word": "Dorpshuis",
+    "hint": "Verenigingen"
+   },
+   {
+    "word": "Buurthuis",
+    "hint": "Activiteiten"
+   },
+   {
+    "word": "Jeugdhonk",
+    "hint": "Hangplek"
+   },
+   {
+    "word": "Wijkcentrum",
+    "hint": "Buurt"
+   },
+   {
+    "word": "Pannenkoekenhuis",
+    "hint": "Gezinnen"
+   },
+   {
+    "word": "Bistro",
+    "hint": "Klein"
+   },
+   {
+    "word": "Eetcafé",
+    "hint": "Lange avond"
+   },
+   {
+    "word": "Wellnesscentrum",
+    "hint": "Rustig"
+   },
+   {
+    "word": "Schoonheidssalon",
+    "hint": "Crème"
+   },
+   {
+    "word": "Stomerij",
+    "hint": "Jassen"
+   },
+   {
+    "word": "Naaiatelier",
+    "hint": "Stoffen"
+   },
+   {
+    "word": "Tuinhuisje",
+    "hint": "Achterin"
+   },
+   {
+    "word": "Schuilplaats",
+    "hint": "Dak"
+   },
+   {
+    "word": "Vakantiepark",
+    "hint": "Huisjes"
+   },
+   {
+    "word": "Bungalowpark",
+    "hint": "Rust"
+   },
+   {
+    "word": "Jeugdherberg",
+    "hint": "Stapelbed"
+   },
+   {
+    "word": "Herberg",
+    "hint": "Reizigers"
+   },
+   {
+    "word": "Logeerkamer",
+    "hint": "Gasten"
+   },
+   {
+    "word": "Gemeenschapshuis",
+    "hint": "Vergaderzaal"
+   },
+   {
+    "word": "Schooltuin",
+    "hint": "Zaden"
+   },
+   {
+    "word": "Oefenveld",
+    "hint": "Exercitie"
+   },
+   {
+    "word": "Kazerne",
+    "hint": "Uniform"
+   },
+   {
+    "word": "Vliegbasis",
+    "hint": "Militair"
+   },
+   {
+    "word": "Muziekwinkel",
+    "hint": "Klanken"
+   },
+   {
+    "word": "Fotozaak",
+    "hint": "Ontwikkelen"
+   },
+   {
+    "word": "Kringloopwinkel",
+    "hint": "Spullen"
+   },
+   {
+    "word": "Hondenuitlaatpark",
+    "hint": "Baasjes"
+   },
+   {
+    "word": "Stadsgracht",
+    "hint": "Bruggetjes"
+   }
+  ]
+ },
+ {
+  "id": "beroepen",
+  "name": "Beroepen",
+  "emoji": "👩‍🚒",
+  "words": [
+   {
+    "word": "Brandweerman",
+    "hint": "Sirene"
+   },
+   {
+    "word": "Arts",
+    "hint": "Patiënten"
+   },
+   {
+    "word": "Verpleegkundige",
+    "hint": "Ziekenhuis"
+   },
+   {
+    "word": "Politieagent",
+    "hint": "Handhaven"
+   },
+   {
+    "word": "Leraar",
+    "hint": "Klas"
+   },
+   {
+    "word": "Kok",
+    "hint": "Fornuis"
+   },
+   {
+    "word": "Bakker",
+    "hint": "Deeg"
+   },
+   {
+    "word": "Slager",
+    "hint": "Koelhuis"
+   },
+   {
+    "word": "Timmerman",
+    "hint": "Werkplaats"
+   },
+   {
+    "word": "Metselaar",
+    "hint": "Mortel"
+   },
+   {
+    "word": "Loodgieter",
+    "hint": "Afvoer"
+   },
+   {
+    "word": "Elektricien",
+    "hint": "Spanning"
+   },
+   {
+    "word": "Schilder",
+    "hint": "Muurwerk"
+   },
+   {
+    "word": "Tandarts",
+    "hint": "Praktijk"
+   },
+   {
+    "word": "Apotheker",
+    "hint": "Recept"
+   },
+   {
+    "word": "Piloot",
+    "hint": "Hoogte"
+   },
+   {
+    "word": "Stewardess",
+    "hint": "Passagiers"
+   },
+   {
+    "word": "Chauffeur",
+    "hint": "Kilometers"
+   },
+   {
+    "word": "Postbode",
+    "hint": "Wijk"
+   },
+   {
+    "word": "Kapper",
+    "hint": "Knipsel"
+   },
+   {
+    "word": "Boer",
+    "hint": "Platteland"
+   },
+   {
+    "word": "Visser",
+    "hint": "Zee"
+   },
+   {
+    "word": "Advocaat",
+    "hint": "Pleiten"
+   },
+   {
+    "word": "Rechter",
+    "hint": "Toga"
+   },
+   {
+    "word": "Journalist",
+    "hint": "Persbericht"
+   },
+   {
+    "word": "Fotograaf",
+    "hint": "Flits"
+   },
+   {
+    "word": "Acteur",
+    "hint": "Rollen"
+   },
+   {
+    "word": "Zanger",
+    "hint": "Stem"
+   },
+   {
+    "word": "Muzikant",
+    "hint": "Klanken"
+   },
+   {
+    "word": "Dokter",
+    "hint": "Spreekkamer"
+   },
+   {
+    "word": "Verpleger",
+    "hint": "Nachtdienst"
+   },
+   {
+    "word": "Kassier",
+    "hint": "Wisselgeld"
+   },
+   {
+    "word": "Vakkenvuller",
+    "hint": "Assortiment"
+   },
+   {
+    "word": "Architect",
+    "hint": "Ontwerp"
+   },
+   {
+    "word": "Ingenieur",
+    "hint": "Constructie"
+   },
+   {
+    "word": "Programmeur",
+    "hint": "Algoritme"
+   },
+   {
+    "word": "Bouwvakker",
+    "hint": "Bouwplaats"
+   },
+   {
+    "word": "Stratenmaker",
+    "hint": "Bestrating"
+   },
+   {
+    "word": "Schoonmaker",
+    "hint": "Dweil"
+   },
+   {
+    "word": "Conciërge",
+    "hint": "Sleutels"
+   },
+   {
+    "word": "Makelaar",
+    "hint": "Woningmarkt"
+   },
+   {
+    "word": "Bankier",
+    "hint": "Rente"
+   },
+   {
+    "word": "Accountant",
+    "hint": "Cijfers"
+   },
+   {
+    "word": "Verkoper",
+    "hint": "Toonbank"
+   },
+   {
+    "word": "Monteur",
+    "hint": "Gereedschapskist"
+   },
+   {
+    "word": "Douanier",
+    "hint": "Paspoort"
+   },
+   {
+    "word": "Bibliothecaris",
+    "hint": "Stilte"
+   },
+   {
+    "word": "Vuilnisman",
+    "hint": "Dinsdag"
+   },
+   {
+    "word": "Kapitein",
+    "hint": "Gezag"
+   },
+   {
+    "word": "Matroos",
+    "hint": "Dek"
+   },
+   {
+    "word": "Machinist",
+    "hint": "Locomotief"
+   },
+   {
+    "word": "Conducteur",
+    "hint": "Halte"
+   },
+   {
+    "word": "Tuinman",
+    "hint": "Schep"
+   },
+   {
+    "word": "Herder",
+    "hint": "Hond"
+   },
+   {
+    "word": "Imker",
+    "hint": "Zoemen"
+   },
+   {
+    "word": "Wetenschapper",
+    "hint": "Experiment"
+   },
+   {
+    "word": "Chemicus",
+    "hint": "Formule"
+   },
+   {
+    "word": "Bioloog",
+    "hint": "Levend"
+   },
+   {
+    "word": "Verzekeraar",
+    "hint": "Schade"
+   },
+   {
+    "word": "Notaris",
+    "hint": "Zegel"
+   },
+   {
+    "word": "Pastoor",
+    "hint": "Zondag"
+   },
+   {
+    "word": "Burgemeester",
+    "hint": "Ambtsketen"
+   },
+   {
+    "word": "Wethouder",
+    "hint": "Coalitie"
+   },
+   {
+    "word": "Kunstenaar",
+    "hint": "Expressie"
+   },
+   {
+    "word": "Fietsenmaker",
+    "hint": "Ketting"
+   },
+   {
+    "word": "Glazenwasser",
+    "hint": "Hoogte"
+   },
+   {
+    "word": "Stukadoor",
+    "hint": "Spatel"
+   },
+   {
+    "word": "Tegelzetter",
+    "hint": "Vloer"
+   },
+   {
+    "word": "Dakdekker",
+    "hint": "Hoogte"
+   },
+   {
+    "word": "Hovenier",
+    "hint": "Tuin"
+   },
+   {
+    "word": "Ambulancebroeder",
+    "hint": "Spoedgevallen"
+   },
+   {
+    "word": "Chirurg",
+    "hint": "Scalpel"
+   },
+   {
+    "word": "Psycholoog",
+    "hint": "Praatkamer"
+   },
+   {
+    "word": "Tolk",
+    "hint": "Talen"
+   },
+   {
+    "word": "Redacteur",
+    "hint": "Kopij"
+   },
+   {
+    "word": "Smid",
+    "hint": "Hamer"
+   },
+   {
+    "word": "Kleermaker",
+    "hint": "Naald"
+   },
+   {
+    "word": "Modeontwerper",
+    "hint": "Catwalk"
+   },
+   {
+    "word": "Stoffeerder",
+    "hint": "Bekleding"
+   },
+   {
+    "word": "Glazenmaker",
+    "hint": "Ruiten"
+   },
+   {
+    "word": "Winkelier",
+    "hint": "Zaak"
+   },
+   {
+    "word": "Slijter",
+    "hint": "Drank"
+   },
+   {
+    "word": "Bloemist",
+    "hint": "Boeket"
+   },
+   {
+    "word": "Banketbakker",
+    "hint": "Taart"
+   },
+   {
+    "word": "Patissier",
+    "hint": "Gebak"
+   },
+   {
+    "word": "Poelier",
+    "hint": "Gevogelte"
+   },
+   {
+    "word": "Groenteboer",
+    "hint": "Markt"
+   },
+   {
+    "word": "Melkveehouder",
+    "hint": "Koeien"
+   },
+   {
+    "word": "Veehouder",
+    "hint": "Stallen"
+   },
+   {
+    "word": "Stalknecht",
+    "hint": "Paarden"
+   },
+   {
+    "word": "Zeeman",
+    "hint": "Verre reizen"
+   },
+   {
+    "word": "Stuurman",
+    "hint": "Navigatie"
+   },
+   {
+    "word": "Loods",
+    "hint": "Haven"
+   },
+   {
+    "word": "Havenarbeider",
+    "hint": "Kade"
+   },
+   {
+    "word": "Kraanmachinist",
+    "hint": "Hijsen"
+   },
+   {
+    "word": "Heftruckchauffeur",
+    "hint": "Pallets"
+   },
+   {
+    "word": "Taxichauffeur",
+    "hint": "Ritje"
+   },
+   {
+    "word": "Bezorger",
+    "hint": "Pakjes"
+   },
+   {
+    "word": "Koerier",
+    "hint": "Snelheid"
+   },
+   {
+    "word": "Tramconducteur",
+    "hint": "Lijn"
+   },
+   {
+    "word": "Treinconducteur",
+    "hint": "Kaartjes"
+   },
+   {
+    "word": "Verkeersleider",
+    "hint": "Radar"
+   },
+   {
+    "word": "Verkeersregelaar",
+    "hint": "Kruispunt"
+   },
+   {
+    "word": "Cipier",
+    "hint": "Cel"
+   },
+   {
+    "word": "Rechercheur",
+    "hint": "Zaak oplossen"
+   },
+   {
+    "word": "Inspecteur",
+    "hint": "Controle"
+   },
+   {
+    "word": "Rijinstructeur",
+    "hint": "Lesauto"
+   },
+   {
+    "word": "Docent",
+    "hint": "Collegezaal"
+   },
+   {
+    "word": "Hoogleraar",
+    "hint": "Universiteit"
+   },
+   {
+    "word": "Onderwijzer",
+    "hint": "Schoolbord"
+   },
+   {
+    "word": "Kleuterjuf",
+    "hint": "Speelhoek"
+   },
+   {
+    "word": "Kinderverzorger",
+    "hint": "Crèche"
+   },
+   {
+    "word": "Oppas",
+    "hint": "Avond"
+   },
+   {
+    "word": "Kraamverzorgster",
+    "hint": "Pasgeboren"
+   },
+   {
+    "word": "Verloskundige",
+    "hint": "Bevalling"
+   },
+   {
+    "word": "Fysiotherapeut",
+    "hint": "Revalidatie"
+   },
+   {
+    "word": "Logopedist",
+    "hint": "Spraak"
+   },
+   {
+    "word": "Diëtist",
+    "hint": "Voeding"
+   },
+   {
+    "word": "Opticien",
+    "hint": "Glazen"
+   },
+   {
+    "word": "Tandtechnicus",
+    "hint": "Kroon"
+   },
+   {
+    "word": "Ziekenverzorger",
+    "hint": "Bed"
+   },
+   {
+    "word": "Wijkverpleegkundige",
+    "hint": "Thuisbezoek"
+   },
+   {
+    "word": "Anesthesist",
+    "hint": "Verdoving"
+   },
+   {
+    "word": "Radioloog",
+    "hint": "Röntgen"
+   },
+   {
+    "word": "Huisarts",
+    "hint": "Wachtkamer"
+   },
+   {
+    "word": "Kinderarts",
+    "hint": "Kleine patiënten"
+   },
+   {
+    "word": "Bloembinder",
+    "hint": "Stelen"
+   },
+   {
+    "word": "Schoorsteenveger",
+    "hint": "Roet"
+   },
+   {
+    "word": "Installateur",
+    "hint": "Verwarming"
+   },
+   {
+    "word": "Werktuigbouwkundige",
+    "hint": "Machines"
+   },
+   {
+    "word": "Bouwkundige",
+    "hint": "Gebouw"
+   },
+   {
+    "word": "Meubelmaker",
+    "hint": "Zagerij"
+   },
+   {
+    "word": "Houtdraaier",
+    "hint": "Draaibank"
+   },
+   {
+    "word": "Klusjesman",
+    "hint": "Vrijdagmiddag"
+   },
+   {
+    "word": "Vloerenlegger",
+    "hint": "Parket"
+   },
+   {
+    "word": "Behanger",
+    "hint": "Behang"
+   },
+   {
+    "word": "Automonteur",
+    "hint": "Garage"
+   },
+   {
+    "word": "Vrachtwagenchauffeur",
+    "hint": "Snelweg"
+   },
+   {
+    "word": "Ijsmaker",
+    "hint": "Bolletjes"
+   },
+   {
+    "word": "Barista",
+    "hint": "Espresso"
+   },
+   {
+    "word": "Barman",
+    "hint": "Cocktail"
+   },
+   {
+    "word": "Ober",
+    "hint": "Terras"
+   },
+   {
+    "word": "Kelner",
+    "hint": "Dienblad"
+   },
+   {
+    "word": "Serveerster",
+    "hint": "Bestelling"
+   },
+   {
+    "word": "Sommelier",
+    "hint": "Wijnkelder"
+   },
+   {
+    "word": "Hotelier",
+    "hint": "Logies"
+   },
+   {
+    "word": "Receptionist",
+    "hint": "Balie"
+   },
+   {
+    "word": "Portier",
+    "hint": "Deur"
+   },
+   {
+    "word": "Bewaker",
+    "hint": "Camera's"
+   },
+   {
+    "word": "Beveiliger",
+    "hint": "Alarm"
+   },
+   {
+    "word": "Militair",
+    "hint": "Uniform"
+   },
+   {
+    "word": "Soldaat",
+    "hint": "Kazerne"
+   },
+   {
+    "word": "Marinier",
+    "hint": "Amfibisch"
+   },
+   {
+    "word": "Luchtverkeersleider",
+    "hint": "Radarscherm"
+   },
+   {
+    "word": "Astronaut",
+    "hint": "Ruimte"
+   },
+   {
+    "word": "Onderzoeker",
+    "hint": "Vraagstuk"
+   },
+   {
+    "word": "Archeoloog",
+    "hint": "Opgravingen"
+   },
+   {
+    "word": "Historicus",
+    "hint": "Verleden"
+   },
+   {
+    "word": "Geoloog",
+    "hint": "Gesteente"
+   },
+   {
+    "word": "Sterrenkundige",
+    "hint": "Telescoop"
+   },
+   {
+    "word": "Meteoroloog",
+    "hint": "Weerkaart"
+   },
+   {
+    "word": "Farmaceut",
+    "hint": "Geneesmiddel"
+   },
+   {
+    "word": "Laborant",
+    "hint": "Pipet"
+   },
+   {
+    "word": "Statisticus",
+    "hint": "Gemiddelde"
+   },
+   {
+    "word": "Actuaris",
+    "hint": "Risico"
+   },
+   {
+    "word": "Boekhouder",
+    "hint": "Administratie"
+   },
+   {
+    "word": "Belastingadviseur",
+    "hint": "Aangifte"
+   },
+   {
+    "word": "Verkoopmedewerker",
+    "hint": "Winkelvloer"
+   },
+   {
+    "word": "Vertegenwoordiger",
+    "hint": "Afspraak"
+   },
+   {
+    "word": "Marktkoopman",
+    "hint": "Kraam"
+   },
+   {
+    "word": "Uitgever",
+    "hint": "Drukwerk"
+   },
+   {
+    "word": "Schrijver",
+    "hint": "Verhaal"
+   },
+   {
+    "word": "Dichter",
+    "hint": "Rijm"
+   },
+   {
+    "word": "Tekstschrijver",
+    "hint": "Slogan"
+   },
+   {
+    "word": "Columnist",
+    "hint": "Mening"
+   },
+   {
+    "word": "Vertaler",
+    "hint": "Woordenboek"
+   },
+   {
+    "word": "Cartoonist",
+    "hint": "Spotprent"
+   },
+   {
+    "word": "Illustrator",
+    "hint": "Kinderboek"
+   },
+   {
+    "word": "Grafisch ontwerper",
+    "hint": "Lettertype"
+   },
+   {
+    "word": "Stylist",
+    "hint": "Look"
+   },
+   {
+    "word": "Kapster",
+    "hint": "Föhn"
+   },
+   {
+    "word": "Visagist",
+    "hint": "Make-up"
+   },
+   {
+    "word": "Nagelstyliste",
+    "hint": "Lak"
+   },
+   {
+    "word": "Masseur",
+    "hint": "Spierpijn"
+   },
+   {
+    "word": "Schoonheidsspecialist",
+    "hint": "Huidverzorging"
+   },
+   {
+    "word": "Dierenarts",
+    "hint": "Vaccinatie"
+   },
+   {
+    "word": "Dierenverzorger",
+    "hint": "Kattenbak"
+   },
+   {
+    "word": "Hondentrainer",
+    "hint": "Riem"
+   },
+   {
+    "word": "Veeboer",
+    "hint": "Weiland"
+   },
+   {
+    "word": "Tuinder",
+    "hint": "Kas"
+   },
+   {
+    "word": "Kweker",
+    "hint": "Zaailing"
+   },
+   {
+    "word": "Boswachter",
+    "hint": "Bossen"
+   },
+   {
+    "word": "Houtvester",
+    "hint": "Bomen"
+   },
+   {
+    "word": "Jager",
+    "hint": "Veld"
+   },
+   {
+    "word": "Begrafenisondernemer",
+    "hint": "Rouwkaart"
+   },
+   {
+    "word": "Uitvaartverzorger",
+    "hint": "Condoleance"
+   },
+   {
+    "word": "Priester",
+    "hint": "Gebed"
+   },
+   {
+    "word": "Dominee",
+    "hint": "Collecte"
+   },
+   {
+    "word": "Jurist",
+    "hint": "Wetboek"
+   },
+   {
+    "word": "Griffier",
+    "hint": "Proces-verbaal"
+   },
+   {
+    "word": "Deurwaarder",
+    "hint": "Aanmaning"
+   },
+   {
+    "word": "Mediator",
+    "hint": "Bemiddelen"
+   },
+   {
+    "word": "Coach",
+    "hint": "Fluitje"
+   },
+   {
+    "word": "Trainer",
+    "hint": "Training"
+   },
+   {
+    "word": "Scheidsrechter",
+    "hint": "Wedstrijd"
+   },
+   {
+    "word": "Zwemleraar",
+    "hint": "Zwembad"
+   },
+   {
+    "word": "Fitnesstrainer",
+    "hint": "Sportschool"
+   },
+   {
+    "word": "Danser",
+    "hint": "Dansvloer"
+   },
+   {
+    "word": "Regisseur",
+    "hint": "Script"
+   },
+   {
+    "word": "Cameraman",
+    "hint": "Filmset"
+   },
+   {
+    "word": "Geluidsman",
+    "hint": "Microfoon"
+   },
+   {
+    "word": "Decorbouwer",
+    "hint": "Coulissen"
+   },
+   {
+    "word": "Presentator",
+    "hint": "Studio"
+   },
+   {
+    "word": "Nieuwslezer",
+    "hint": "Teleprompter"
+   },
+   {
+    "word": "Comedian",
+    "hint": "Lach"
+   },
+   {
+    "word": "Goochelaar",
+    "hint": "Illusie"
+   },
+   {
+    "word": "Clown",
+    "hint": "Circus"
+   },
+   {
+    "word": "Verslaggever",
+    "hint": "Ter plaatse"
+   },
+   {
+    "word": "Bouwtekenaar",
+    "hint": "Blauwdruk"
+   },
+   {
+    "word": "Landmeter",
+    "hint": "Meetpaal"
+   },
+   {
+    "word": "Taxateur",
+    "hint": "Schatting"
+   },
+   {
+    "word": "Hypotheekadviseur",
+    "hint": "Lening"
+   },
+   {
+    "word": "Pakketbezorger",
+    "hint": "Bestelbus"
+   },
+   {
+    "word": "Postsorteerder",
+    "hint": "Sorteermachine"
+   },
+   {
+    "word": "Magazijnmedewerker",
+    "hint": "Rekken"
+   },
+   {
+    "word": "Lasser",
+    "hint": "Vonken"
+   },
+   {
+    "word": "Metaalbewerker",
+    "hint": "Vijl"
+   },
+   {
+    "word": "Plaatwerker",
+    "hint": "Plaat"
+   },
+   {
+    "word": "Hoogspanningsmonteur",
+    "hint": "Stroomkast"
+   },
+   {
+    "word": "Gasmonteur",
+    "hint": "Lekdetectie"
+   },
+   {
+    "word": "Rioolwerker",
+    "hint": "Put"
+   },
+   {
+    "word": "Wegwerker",
+    "hint": "Asfalt"
+   },
+   {
+    "word": "Graafmachinist",
+    "hint": "Schep"
+   },
+   {
+    "word": "Steigerbouwer",
+    "hint": "Hoog"
+   },
+   {
+    "word": "Verfspuiter",
+    "hint": "Nevel"
+   },
+   {
+    "word": "Orthodontist",
+    "hint": "Beugel"
+   }
+  ]
+ },
+ {
+  "id": "sport",
+  "name": "Sport",
+  "emoji": "⚽",
+  "words": [
+   {
+    "word": "Voetbal",
+    "hint": "Teamspel"
+   },
+   {
+    "word": "Hockey",
+    "hint": "Veldspel"
+   },
+   {
+    "word": "Tennis",
+    "hint": "Rally"
+   },
+   {
+    "word": "Golf",
+    "hint": "Rustig"
+   },
+   {
+    "word": "Basketbal",
+    "hint": "Hoogte"
+   },
+   {
+    "word": "Volleybal",
+    "hint": "Opslag"
+   },
+   {
+    "word": "Handbal",
+    "hint": "Scoren"
+   },
+   {
+    "word": "Zwemmen",
+    "hint": "Baantjes"
+   },
+   {
+    "word": "Schaatsen",
+    "hint": "Winter"
+   },
+   {
+    "word": "Wielrennen",
+    "hint": "Peloton"
+   },
+   {
+    "word": "Turnen",
+    "hint": "Acrobatiek"
+   },
+   {
+    "word": "Judo",
+    "hint": "Vallen"
+   },
+   {
+    "word": "Karate",
+    "hint": "Dojo"
+   },
+   {
+    "word": "Boksen",
+    "hint": "Ronde"
+   },
+   {
+    "word": "Schermen",
+    "hint": "Piste"
+   },
+   {
+    "word": "Atletiek",
+    "hint": "Stadion"
+   },
+   {
+    "word": "Marathon",
+    "hint": "Uithouding"
+   },
+   {
+    "word": "Roeien",
+    "hint": "Rivier"
+   },
+   {
+    "word": "Zeilen",
+    "hint": "Wind"
+   },
+   {
+    "word": "Surfen",
+    "hint": "Strand"
+   },
+   {
+    "word": "Skiën",
+    "hint": "Hellingen"
+   },
+   {
+    "word": "Snowboarden",
+    "hint": "Helling"
+   },
+   {
+    "word": "Rugby",
+    "hint": "Scrum"
+   },
+   {
+    "word": "Cricket",
+    "hint": "Engels"
+   },
+   {
+    "word": "Badminton",
+    "hint": "Veren"
+   },
+   {
+    "word": "Tafeltennis",
+    "hint": "Balletje"
+   },
+   {
+    "word": "Squash",
+    "hint": "Kleine bal"
+   },
+   {
+    "word": "Korfbal",
+    "hint": "Paal"
+   },
+   {
+    "word": "Waterpolo",
+    "hint": "Zwembad"
+   },
+   {
+    "word": "Triatlon",
+    "hint": "Afwisseling"
+   },
+   {
+    "word": "Biljart",
+    "hint": "Groen laken"
+   },
+   {
+    "word": "Darts",
+    "hint": "Pub"
+   },
+   {
+    "word": "Bowlen",
+    "hint": "Baan"
+   },
+   {
+    "word": "Klimmen",
+    "hint": "Hoogte"
+   },
+   {
+    "word": "Paardensport",
+    "hint": "Zadel"
+   },
+   {
+    "word": "Schaken",
+    "hint": "Koning"
+   },
+   {
+    "word": "Dammen",
+    "hint": "Vakjes"
+   },
+   {
+    "word": "Gymnastiek",
+    "hint": "Balans"
+   },
+   {
+    "word": "Ringen",
+    "hint": "Matras"
+   },
+   {
+    "word": "Hardlopen",
+    "hint": "Conditie"
+   },
+   {
+    "word": "Sprint",
+    "hint": "Startblok"
+   },
+   {
+    "word": "Speerwerpen",
+    "hint": "Punt"
+   },
+   {
+    "word": "Kogelstoten",
+    "hint": "Kracht"
+   },
+   {
+    "word": "Discuswerpen",
+    "hint": "Draaien"
+   },
+   {
+    "word": "Ijshockey",
+    "hint": "Plexiglas"
+   },
+   {
+    "word": "Curling",
+    "hint": "Schrobben"
+   },
+   {
+    "word": "Bobsleeën",
+    "hint": "Buis"
+   },
+   {
+    "word": "Kanovaren",
+    "hint": "Peddel"
+   },
+   {
+    "word": "Duiken",
+    "hint": "Zuurstof"
+   },
+   {
+    "word": "Wakeboarden",
+    "hint": "Kabelpark"
+   },
+   {
+    "word": "Paragliding",
+    "hint": "Vleugel"
+   },
+   {
+    "word": "Mountainbike",
+    "hint": "Modder"
+   },
+   {
+    "word": "Padel",
+    "hint": "Rakket"
+   },
+   {
+    "word": "Frisbee",
+    "hint": "Werpen"
+   },
+   {
+    "word": "Honkbal",
+    "hint": "Honk"
+   },
+   {
+    "word": "Softbal",
+    "hint": "Kleiner"
+   },
+   {
+    "word": "Sumoworstelen",
+    "hint": "Kolos"
+   },
+   {
+    "word": "Kickboksen",
+    "hint": "Stoten"
+   },
+   {
+    "word": "Taekwondo",
+    "hint": "Voeten"
+   },
+   {
+    "word": "Aikido",
+    "hint": "Cirkel"
+   },
+   {
+    "word": "Polo",
+    "hint": "Stok"
+   },
+   {
+    "word": "Rolschaatsen",
+    "hint": "Rollen"
+   },
+   {
+    "word": "Skateboarden",
+    "hint": "Halfpipe"
+   },
+   {
+    "word": "Trampolinespringen",
+    "hint": "Springkussen"
+   },
+   {
+    "word": "Boogschieten",
+    "hint": "Doel"
+   },
+   {
+    "word": "Schieten",
+    "hint": "Schietbaan"
+   },
+   {
+    "word": "Lacrosse",
+    "hint": "Noord-Amerika"
+   },
+   {
+    "word": "Vechtsport",
+    "hint": "Gevecht"
+   },
+   {
+    "word": "Waterskiën",
+    "hint": "Touw"
+   },
+   {
+    "word": "Hindernisloop",
+    "hint": "Parcours"
+   },
+   {
+    "word": "Schoonspringen",
+    "hint": "Zwembad"
+   },
+   {
+    "word": "Zaalvoetbal",
+    "hint": "Kleiner veld"
+   },
+   {
+    "word": "Hoogspringen",
+    "hint": "Lat"
+   },
+   {
+    "word": "Verspringen",
+    "hint": "Zandbak"
+   },
+   {
+    "word": "Polsstokspringen",
+    "hint": "Paal"
+   },
+   {
+    "word": "Hordenlopen",
+    "hint": "Afzetten"
+   },
+   {
+    "word": "Estafette",
+    "hint": "Wisselen"
+   },
+   {
+    "word": "Hamerslingeren",
+    "hint": "Draad"
+   },
+   {
+    "word": "Veldrijden",
+    "hint": "Modder"
+   },
+   {
+    "word": "Baanwielrennen",
+    "hint": "Velodroom"
+   },
+   {
+    "word": "Tijdrit",
+    "hint": "Klok"
+   },
+   {
+    "word": "BMX",
+    "hint": "Heuvels"
+   },
+   {
+    "word": "Bouldering",
+    "hint": "Matten"
+   },
+   {
+    "word": "Abseilen",
+    "hint": "Afdalen"
+   },
+   {
+    "word": "Canyoning",
+    "hint": "Kloof"
+   },
+   {
+    "word": "Raften",
+    "hint": "Stroomversnelling"
+   },
+   {
+    "word": "Kajakken",
+    "hint": "Rivier"
+   },
+   {
+    "word": "Synchroonzwemmen",
+    "hint": "Muziek"
+   },
+   {
+    "word": "Wedstrijdzwemmen",
+    "hint": "Bad"
+   },
+   {
+    "word": "Onderwaterhockey",
+    "hint": "Duikbril"
+   },
+   {
+    "word": "Kitesurfen",
+    "hint": "Vlieger"
+   },
+   {
+    "word": "Windsurfen",
+    "hint": "Zeil"
+   },
+   {
+    "word": "Bodyboarden",
+    "hint": "Schuimkop"
+   },
+   {
+    "word": "Sleeën",
+    "hint": "Sneeuwheuvel"
+   },
+   {
+    "word": "Schansspringen",
+    "hint": "Helling"
+   },
+   {
+    "word": "Langlaufen",
+    "hint": "Lange tocht"
+   },
+   {
+    "word": "Biathlon",
+    "hint": "Schietstand"
+   },
+   {
+    "word": "Rodelen",
+    "hint": "Bochten"
+   },
+   {
+    "word": "Kunstschaatsen",
+    "hint": "Pirouette"
+   },
+   {
+    "word": "Shorttrack",
+    "hint": "Bocht"
+   },
+   {
+    "word": "Snelschaatsen",
+    "hint": "Oval"
+   },
+   {
+    "word": "IJsdansen",
+    "hint": "Partner"
+   },
+   {
+    "word": "Streetball",
+    "hint": "Asfalt"
+   },
+   {
+    "word": "Netbal",
+    "hint": "Schoolplein"
+   },
+   {
+    "word": "Floorball",
+    "hint": "Plastic"
+   },
+   {
+    "word": "Bandy",
+    "hint": "Krom"
+   },
+   {
+    "word": "Amerikaans voetbal",
+    "hint": "Overzee"
+   },
+   {
+    "word": "Jeu de boules",
+    "hint": "Kogels"
+   },
+   {
+    "word": "Petanque",
+    "hint": "Ijzeren"
+   },
+   {
+    "word": "Krulbollen",
+    "hint": "Krulbal"
+   },
+   {
+    "word": "Minigolf",
+    "hint": "Kleurig"
+   },
+   {
+    "word": "Sjoelen",
+    "hint": "Sjoelbak"
+   },
+   {
+    "word": "Tafelvoetbal",
+    "hint": "Stangen"
+   },
+   {
+    "word": "Gewichtheffen",
+    "hint": "Halter"
+   },
+   {
+    "word": "Powerlifting",
+    "hint": "Squat"
+   },
+   {
+    "word": "Bodybuilding",
+    "hint": "Spieren"
+   },
+   {
+    "word": "Crossfit",
+    "hint": "Zweet"
+   },
+   {
+    "word": "Fitness",
+    "hint": "Sportschool"
+   },
+   {
+    "word": "Yoga",
+    "hint": "Matje"
+   },
+   {
+    "word": "Pilates",
+    "hint": "Core"
+   },
+   {
+    "word": "Spinning",
+    "hint": "Fietsles"
+   },
+   {
+    "word": "Aerobics",
+    "hint": "Ritme"
+   },
+   {
+    "word": "Jiu-jitsu",
+    "hint": "Grondgevecht"
+   },
+   {
+    "word": "Kendo",
+    "hint": "Bamboe"
+   },
+   {
+    "word": "Kung fu",
+    "hint": "Shaolin"
+   },
+   {
+    "word": "Worstelen",
+    "hint": "Grip"
+   },
+   {
+    "word": "Muay thai",
+    "hint": "Thailands"
+   },
+   {
+    "word": "MMA",
+    "hint": "Kooi"
+   },
+   {
+    "word": "Fechten",
+    "hint": "Florett"
+   },
+   {
+    "word": "Springconcours",
+    "hint": "Springpaard"
+   },
+   {
+    "word": "Autoracen",
+    "hint": "Circuit"
+   },
+   {
+    "word": "Motorcross",
+    "hint": "Modder"
+   },
+   {
+    "word": "Formule 1",
+    "hint": "Pits"
+   },
+   {
+    "word": "Karting",
+    "hint": "Rondjes"
+   },
+   {
+    "word": "Speedway",
+    "hint": "Cinder"
+   },
+   {
+    "word": "Trial",
+    "hint": "Balanceren"
+   },
+   {
+    "word": "Esport",
+    "hint": "Scherm"
+   },
+   {
+    "word": "Hengelsport",
+    "hint": "Dobber"
+   },
+   {
+    "word": "Kaatsen",
+    "hint": "Bal"
+   },
+   {
+    "word": "Dansen",
+    "hint": "Choreografie"
+   },
+   {
+    "word": "Bridge",
+    "hint": "Kaarten"
+   },
+   {
+    "word": "Go",
+    "hint": "Bordspel"
+   },
+   {
+    "word": "Pistoolschieten",
+    "hint": "Doelschijf"
+   },
+   {
+    "word": "Tai chi",
+    "hint": "Langzaam"
+   },
+   {
+    "word": "Wushu",
+    "hint": "Staf"
+   },
+   {
+    "word": "Sambo",
+    "hint": "Russisch"
+   },
+   {
+    "word": "Discgolf",
+    "hint": "Mand"
+   },
+   {
+    "word": "Ringsteken",
+    "hint": "Lans"
+   },
+   {
+    "word": "Paardrijden",
+    "hint": "Teugels"
+   },
+   {
+    "word": "Hondensport",
+    "hint": "Agility"
+   },
+   {
+    "word": "Eventing",
+    "hint": "Cross"
+   },
+   {
+    "word": "Lijnzwemmen",
+    "hint": "Baantjes tellen"
+   },
+   {
+    "word": "Hoepelen",
+    "hint": "Hoepel"
+   },
+   {
+    "word": "Sportklimmen",
+    "hint": "Handgrepen"
+   },
+   {
+    "word": "Skibob",
+    "hint": "Sneeuwpad"
+   },
+   {
+    "word": "Ijsvoetbal",
+    "hint": "Sneeuw"
+   },
+   {
+    "word": "Beachvolleybal",
+    "hint": "Zand"
+   },
+   {
+    "word": "Beachvoetbal",
+    "hint": "Zandstrand"
+   },
+   {
+    "word": "Beachhandbal",
+    "hint": "Zomer"
+   },
+   {
+    "word": "Kanoslalom",
+    "hint": "Poort"
+   },
+   {
+    "word": "Vliegvissen",
+    "hint": "Dobber"
+   },
+   {
+    "word": "Wandelen",
+    "hint": "Pad"
+   },
+   {
+    "word": "Nordic walking",
+    "hint": "Stokken"
+   },
+   {
+    "word": "Racewandelen",
+    "hint": "Heupen"
+   },
+   {
+    "word": "Gewichtswerpen",
+    "hint": "Ring"
+   },
+   {
+    "word": "Badmintonnet",
+    "hint": "Lijnen"
+   },
+   {
+    "word": "Dartsen",
+    "hint": "Schijf"
+   },
+   {
+    "word": "Kickbike",
+    "hint": "Trap"
+   },
+   {
+    "word": "Parkour",
+    "hint": "Muren"
+   },
+   {
+    "word": "Freerun",
+    "hint": "Stad"
+   },
+   {
+    "word": "Turnringen",
+    "hint": "Hangen"
+   },
+   {
+    "word": "Brugspringen",
+    "hint": "Afzet"
+   },
+   {
+    "word": "Paardenrennen",
+    "hint": "Renbaan"
+   },
+   {
+    "word": "Trabrennen",
+    "hint": "Sulky"
+   },
+   {
+    "word": "Hindernisrijden",
+    "hint": "Stroken"
+   },
+   {
+    "word": "Monstertruck",
+    "hint": "Modder"
+   },
+   {
+    "word": "Rallycross",
+    "hint": "Zand"
+   },
+   {
+    "word": "Tafelkeeper",
+    "hint": "Kastje"
+   },
+   {
+    "word": "Handbiken",
+    "hint": "Armen"
+   },
+   {
+    "word": "Rolstoelbasketbal",
+    "hint": "Wielen"
+   },
+   {
+    "word": "Zitvolleybal",
+    "hint": "Grond"
+   },
+   {
+    "word": "Blindvoetbal",
+    "hint": "Gehoor"
+   },
+   {
+    "word": "Goalbal",
+    "hint": "Rinkelend"
+   },
+   {
+    "word": "Kegelbal",
+    "hint": "Stal"
+   },
+   {
+    "word": "Sportduiken",
+    "hint": "Onderwater"
+   },
+   {
+    "word": "Schuimvlieg",
+    "hint": "Lucht"
+   },
+   {
+    "word": "Waterbal",
+    "hint": "Pool"
+   },
+   {
+    "word": "Kiten",
+    "hint": "Vlieger"
+   },
+   {
+    "word": "Paddleboarden",
+    "hint": "Staand"
+   },
+   {
+    "word": "Sup",
+    "hint": "Peddel"
+   },
+   {
+    "word": "Roeiboot",
+    "hint": "Stroomopwaarts"
+   },
+   {
+    "word": "Vlotvaren",
+    "hint": "Stroom"
+   },
+   {
+    "word": "Droogzwemmen",
+    "hint": "Fitness"
+   },
+   {
+    "word": "Vuistbal",
+    "hint": "Muur"
+   },
+   {
+    "word": "Snooker",
+    "hint": "Ballen"
+   },
+   {
+    "word": "Pool",
+    "hint": "Kaarsrecht"
+   },
+   {
+    "word": "Carambole",
+    "hint": "Driebanden"
+   },
+   {
+    "word": "Kaatsbal",
+    "hint": "Hand"
+   },
+   {
+    "word": "Dodgeball",
+    "hint": "Ballen gooien"
+   },
+   {
+    "word": "Kickbal",
+    "hint": "Trappen"
+   },
+   {
+    "word": "Ultimate frisbee",
+    "hint": "Team"
+   },
+   {
+    "word": "Pelota",
+    "hint": "Handschoen"
+   },
+   {
+    "word": "Aquajoggen",
+    "hint": "Diep water"
+   },
+   {
+    "word": "Zweefvliegen",
+    "hint": "Thermiek"
+   },
+   {
+    "word": "Bootcamp",
+    "hint": "Kazerne"
+   },
+   {
+    "word": "Cheerleading",
+    "hint": "Pompons"
+   },
+   {
+    "word": "Shuffleboard",
+    "hint": "Toonbank"
+   },
+   {
+    "word": "Croquet",
+    "hint": "Hamer"
+   },
+   {
+    "word": "Flagfootball",
+    "hint": "Vlaggen"
+   },
+   {
+    "word": "Sepaktakraw",
+    "hint": "Rieten bal"
+   },
+   {
+    "word": "Cyclocross",
+    "hint": "Hindernis"
+   },
+   {
+    "word": "Wakeskate",
+    "hint": "Kabel"
+   },
+   {
+    "word": "Snowkiten",
+    "hint": "Sneeuwvlieger"
+   }
+  ]
+ },
+ {
+  "id": "voorwerpen",
+  "name": "Voorwerpen",
+  "emoji": "🪑",
+  "words": [
+   {
+    "word": "Stoel",
+    "hint": "Rugleuning"
+   },
+   {
+    "word": "Tafel",
+    "hint": "Poten"
+   },
+   {
+    "word": "Bed",
+    "hint": "Matras"
+   },
+   {
+    "word": "Kast",
+    "hint": "Deuren"
+   },
+   {
+    "word": "Lamp",
+    "hint": "Stekker"
+   },
+   {
+    "word": "Kussen",
+    "hint": "Dons"
+   },
+   {
+    "word": "Deken",
+    "hint": "Wol"
+   },
+   {
+    "word": "Spiegel",
+    "hint": "Reflectie"
+   },
+   {
+    "word": "Klok",
+    "hint": "Wijzers"
+   },
+   {
+    "word": "Bril",
+    "hint": "Neusbrug"
+   },
+   {
+    "word": "Paraplu",
+    "hint": "Stok"
+   },
+   {
+    "word": "Sleutel",
+    "hint": "Kopie"
+   },
+   {
+    "word": "Fiets",
+    "hint": "Spaken"
+   },
+   {
+    "word": "Auto",
+    "hint": "Snelweg"
+   },
+   {
+    "word": "Telefoon",
+    "hint": "Gesprek"
+   },
+   {
+    "word": "Televisie",
+    "hint": "Afstandsbediening"
+   },
+   {
+    "word": "Computer",
+    "hint": "Processor"
+   },
+   {
+    "word": "Koelkast",
+    "hint": "Melk"
+   },
+   {
+    "word": "Oven",
+    "hint": "Bakplaat"
+   },
+   {
+    "word": "Magnetron",
+    "hint": "Golven"
+   },
+   {
+    "word": "Wasmachine",
+    "hint": "Centrifuge"
+   },
+   {
+    "word": "Stofzuiger",
+    "hint": "Zakje"
+   },
+   {
+    "word": "Bezem",
+    "hint": "Steel"
+   },
+   {
+    "word": "Emmer",
+    "hint": "Handvat"
+   },
+   {
+    "word": "Dweil",
+    "hint": "Vloer"
+   },
+   {
+    "word": "Schaar",
+    "hint": "Lemmet"
+   },
+   {
+    "word": "Hamer",
+    "hint": "Slag"
+   },
+   {
+    "word": "Zaag",
+    "hint": "Tanden"
+   },
+   {
+    "word": "Boor",
+    "hint": "Bit"
+   },
+   {
+    "word": "Tang",
+    "hint": "Bek"
+   },
+   {
+    "word": "Ladder",
+    "hint": "Sporten"
+   },
+   {
+    "word": "Schroevendraaier",
+    "hint": "Kop"
+   },
+   {
+    "word": "Potlood",
+    "hint": "Grafiet"
+   },
+   {
+    "word": "Pen",
+    "hint": "Vulling"
+   },
+   {
+    "word": "Gum",
+    "hint": "Potloodsporen"
+   },
+   {
+    "word": "Liniaal",
+    "hint": "Centimeters"
+   },
+   {
+    "word": "Boek",
+    "hint": "Kaft"
+   },
+   {
+    "word": "Krant",
+    "hint": "Kop"
+   },
+   {
+    "word": "Tijdschrift",
+    "hint": "Abonnement"
+   },
+   {
+    "word": "Tas",
+    "hint": "Hengsel"
+   },
+   {
+    "word": "Koffer",
+    "hint": "Trekstang"
+   },
+   {
+    "word": "Rugzak",
+    "hint": "Bretels"
+   },
+   {
+    "word": "Portemonnee",
+    "hint": "Muntvak"
+   },
+   {
+    "word": "Horloge",
+    "hint": "Tikken"
+   },
+   {
+    "word": "Ring",
+    "hint": "Juweel"
+   },
+   {
+    "word": "Ketting",
+    "hint": "Hanger"
+   },
+   {
+    "word": "Hoed",
+    "hint": "Rand"
+   },
+   {
+    "word": "Muts",
+    "hint": "Gebreid"
+   },
+   {
+    "word": "Sjaal",
+    "hint": "Franjes"
+   },
+   {
+    "word": "Handschoen",
+    "hint": "Paar"
+   },
+   {
+    "word": "Schoen",
+    "hint": "Veters"
+   },
+   {
+    "word": "Sok",
+    "hint": "Hiel"
+   },
+   {
+    "word": "Jas",
+    "hint": "Knopen"
+   },
+   {
+    "word": "Spijkerbroek",
+    "hint": "Blauw"
+   },
+   {
+    "word": "Riem",
+    "hint": "Gaatjes"
+   },
+   {
+    "word": "Stropdas",
+    "hint": "Knoop"
+   },
+   {
+    "word": "Kam",
+    "hint": "Scheiding"
+   },
+   {
+    "word": "Zeep",
+    "hint": "Douche"
+   },
+   {
+    "word": "Borstel",
+    "hint": "Haren"
+   },
+   {
+    "word": "Handdoek",
+    "hint": "Badkamer"
+   },
+   {
+    "word": "Vaas",
+    "hint": "Tafelstuk"
+   },
+   {
+    "word": "Kaars",
+    "hint": "Pit"
+   },
+   {
+    "word": "Kompas",
+    "hint": "Noorden"
+   },
+   {
+    "word": "Kaart",
+    "hint": "Schaal"
+   },
+   {
+    "word": "Ventilator",
+    "hint": "Wieken"
+   },
+   {
+    "word": "Radio",
+    "hint": "Zender"
+   },
+   {
+    "word": "Koptelefoon",
+    "hint": "Bandje"
+   },
+   {
+    "word": "Camera",
+    "hint": "Sluiter"
+   },
+   {
+    "word": "Printer",
+    "hint": "Cartridge"
+   },
+   {
+    "word": "Toetsenbord",
+    "hint": "Toetsen"
+   },
+   {
+    "word": "Lepel",
+    "hint": "Roeren"
+   },
+   {
+    "word": "Vork",
+    "hint": "Punt"
+   },
+   {
+    "word": "Mes",
+    "hint": "Puntig"
+   },
+   {
+    "word": "Bord",
+    "hint": "Servies"
+   },
+   {
+    "word": "Kom",
+    "hint": "Rond"
+   },
+   {
+    "word": "Beker",
+    "hint": "Steel"
+   },
+   {
+    "word": "Pan",
+    "hint": "Deksel"
+   },
+   {
+    "word": "Pollepel",
+    "hint": "Steel"
+   },
+   {
+    "word": "Vergiet",
+    "hint": "Afgieten"
+   },
+   {
+    "word": "Ketel",
+    "hint": "Fluitje"
+   },
+   {
+    "word": "Kruk",
+    "hint": "Ondersteuning"
+   },
+   {
+    "word": "Wekker",
+    "hint": "Ochtend"
+   },
+   {
+    "word": "Thermometer",
+    "hint": "Koorts"
+   },
+   {
+    "word": "Weegschaal",
+    "hint": "Kilo's"
+   },
+   {
+    "word": "Vuilnisbak",
+    "hint": "Afval"
+   },
+   {
+    "word": "Prullenbak",
+    "hint": "Papier"
+   },
+   {
+    "word": "Vuilniszak",
+    "hint": "Bundel"
+   },
+   {
+    "word": "Doos",
+    "hint": "Verpakking"
+   },
+   {
+    "word": "Mand",
+    "hint": "Vlechtwerk"
+   },
+   {
+    "word": "Pot",
+    "hint": "Deksel"
+   },
+   {
+    "word": "Vaatwasser",
+    "hint": "Kopjes"
+   },
+   {
+    "word": "Broodrooster",
+    "hint": "Ontbijt"
+   },
+   {
+    "word": "Koffiezetapparaat",
+    "hint": "Filter"
+   },
+   {
+    "word": "Blender",
+    "hint": "Smoothie"
+   },
+   {
+    "word": "Mixer",
+    "hint": "Kneden"
+   },
+   {
+    "word": "Keukenweegschaal",
+    "hint": "Gram"
+   },
+   {
+    "word": "Spatel",
+    "hint": "Bakken"
+   },
+   {
+    "word": "Kurkentrekker",
+    "hint": "Wijnfles"
+   },
+   {
+    "word": "Opener",
+    "hint": "Kroonkurk"
+   },
+   {
+    "word": "Vijzel",
+    "hint": "Stampen"
+   },
+   {
+    "word": "Rasp",
+    "hint": "Kaas"
+   },
+   {
+    "word": "Garde",
+    "hint": "Eiwit"
+   },
+   {
+    "word": "Deegroller",
+    "hint": "Meel"
+   },
+   {
+    "word": "Snijplank",
+    "hint": "Groenten"
+   },
+   {
+    "word": "Schaal",
+    "hint": "Fruit"
+   },
+   {
+    "word": "Kopje",
+    "hint": "Warm"
+   },
+   {
+    "word": "Glas",
+    "hint": "Doorzichtig"
+   },
+   {
+    "word": "Fles",
+    "hint": "Dop"
+   },
+   {
+    "word": "Kan",
+    "hint": "Melk"
+   },
+   {
+    "word": "Kaasschaaf",
+    "hint": "Plakjes"
+   },
+   {
+    "word": "Pannenlap",
+    "hint": "Keukenlinnen"
+   },
+   {
+    "word": "Theedoek",
+    "hint": "Afdrogen"
+   },
+   {
+    "word": "Spons",
+    "hint": "Schuim"
+   },
+   {
+    "word": "Afwasborstel",
+    "hint": "Vet"
+   },
+   {
+    "word": "Toiletborstel",
+    "hint": "Hoekje"
+   },
+   {
+    "word": "Toiletrol",
+    "hint": "Rol"
+   },
+   {
+    "word": "Wasknijper",
+    "hint": "Lijn"
+   },
+   {
+    "word": "Waslijn",
+    "hint": "Tuin"
+   },
+   {
+    "word": "Strijkijzer",
+    "hint": "Stoom"
+   },
+   {
+    "word": "Strijkplank",
+    "hint": "Poten"
+   },
+   {
+    "word": "Droogrek",
+    "hint": "Vochtig"
+   },
+   {
+    "word": "Naaimachine",
+    "hint": "Stof"
+   },
+   {
+    "word": "Naald",
+    "hint": "Oog"
+   },
+   {
+    "word": "Draad",
+    "hint": "Spoel"
+   },
+   {
+    "word": "Knoop",
+    "hint": "Gat"
+   },
+   {
+    "word": "Rits",
+    "hint": "Schuif"
+   },
+   {
+    "word": "Speld",
+    "hint": "Prik"
+   },
+   {
+    "word": "Vingerhoed",
+    "hint": "Naaien"
+   },
+   {
+    "word": "Meetlint",
+    "hint": "Rolletje"
+   },
+   {
+    "word": "Passer",
+    "hint": "Cirkel"
+   },
+   {
+    "word": "Waterpas",
+    "hint": "Bel"
+   },
+   {
+    "word": "Verfkwast",
+    "hint": "Penseel"
+   },
+   {
+    "word": "Verfroller",
+    "hint": "Lange steel"
+   },
+   {
+    "word": "Troffel",
+    "hint": "Spouw"
+   },
+   {
+    "word": "Schep",
+    "hint": "Zand"
+   },
+   {
+    "word": "Hark",
+    "hint": "Blad"
+   },
+   {
+    "word": "Houweel",
+    "hint": "Grond"
+   },
+   {
+    "word": "Kruiwagen",
+    "hint": "Wiel"
+   },
+   {
+    "word": "Gieter",
+    "hint": "Plantjes"
+   },
+   {
+    "word": "Tuinslang",
+    "hint": "Kraan"
+   },
+   {
+    "word": "Snoeischaar",
+    "hint": "Takken"
+   },
+   {
+    "word": "Tuinstoel",
+    "hint": "Terras"
+   },
+   {
+    "word": "Parasol",
+    "hint": "Schaduw"
+   },
+   {
+    "word": "Hangmat",
+    "hint": "Schommel"
+   },
+   {
+    "word": "Tafelkleed",
+    "hint": "Gedekt"
+   },
+   {
+    "word": "Servet",
+    "hint": "Vlek"
+   },
+   {
+    "word": "Laken",
+    "hint": "Strijken"
+   },
+   {
+    "word": "Matras",
+    "hint": "Veren"
+   },
+   {
+    "word": "Nachtkastje",
+    "hint": "Lampje"
+   },
+   {
+    "word": "Kledingrek",
+    "hint": "Hangers"
+   },
+   {
+    "word": "Hanger",
+    "hint": "Haakje"
+   },
+   {
+    "word": "Kapstok",
+    "hint": "Gangpad"
+   },
+   {
+    "word": "Schoenlepel",
+    "hint": "Lepeltje"
+   },
+   {
+    "word": "Bank",
+    "hint": "Kussens"
+   },
+   {
+    "word": "Rolstoel",
+    "hint": "Hulpmiddel"
+   },
+   {
+    "word": "Hoorapparaat",
+    "hint": "Gehoor"
+   },
+   {
+    "word": "Pleister",
+    "hint": "Wond"
+   },
+   {
+    "word": "Verband",
+    "hint": "Gaas"
+   },
+   {
+    "word": "Pincet",
+    "hint": "Splinter"
+   },
+   {
+    "word": "Tandenborstel",
+    "hint": "Mond"
+   },
+   {
+    "word": "Tandpasta",
+    "hint": "Smaak"
+   },
+   {
+    "word": "Föhn",
+    "hint": "Warme wind"
+   },
+   {
+    "word": "Scheermes",
+    "hint": "Scheerkop"
+   },
+   {
+    "word": "Nagelknipper",
+    "hint": "Klein"
+   },
+   {
+    "word": "Nagelvijl",
+    "hint": "Glad"
+   },
+   {
+    "word": "Lippenstift",
+    "hint": "Kleur"
+   },
+   {
+    "word": "Mascara",
+    "hint": "Wimpers"
+   },
+   {
+    "word": "Parfum",
+    "hint": "Geur"
+   },
+   {
+    "word": "Deodorant",
+    "hint": "Oksel"
+   },
+   {
+    "word": "Shampoo",
+    "hint": "Flesje"
+   },
+   {
+    "word": "Haarspeld",
+    "hint": "Krullen"
+   },
+   {
+    "word": "Haarband",
+    "hint": "Stof"
+   },
+   {
+    "word": "Krultang",
+    "hint": "Ijzer"
+   },
+   {
+    "word": "Pop",
+    "hint": "Speelgoed"
+   },
+   {
+    "word": "Knuffel",
+    "hint": "Pluche"
+   },
+   {
+    "word": "Bouwblokken",
+    "hint": "Stapelen"
+   },
+   {
+    "word": "Puzzel",
+    "hint": "Stukjes"
+   },
+   {
+    "word": "Kaartspel",
+    "hint": "Troef"
+   },
+   {
+    "word": "Dobbelsteen",
+    "hint": "Geluk"
+   },
+   {
+    "word": "Schaakbord",
+    "hint": "Vakjes"
+   },
+   {
+    "word": "Step",
+    "hint": "Rijden"
+   },
+   {
+    "word": "Skateboard",
+    "hint": "Trucks"
+   },
+   {
+    "word": "Vlieger",
+    "hint": "Staart"
+   },
+   {
+    "word": "Ballon",
+    "hint": "Helium"
+   },
+   {
+    "word": "Bellenblaas",
+    "hint": "Waaien"
+   },
+   {
+    "word": "Kinderwagen",
+    "hint": "Wiegen"
+   },
+   {
+    "word": "Fopspeen",
+    "hint": "Baby"
+   },
+   {
+    "word": "Luier",
+    "hint": "Baby"
+   },
+   {
+    "word": "Laptop",
+    "hint": "Draagbaar"
+   },
+   {
+    "word": "Tablet",
+    "hint": "Aanraking"
+   },
+   {
+    "word": "Smartphone",
+    "hint": "Apps"
+   },
+   {
+    "word": "Oplader",
+    "hint": "Accu"
+   },
+   {
+    "word": "Usb-stick",
+    "hint": "Klein"
+   },
+   {
+    "word": "Harde schijf",
+    "hint": "Opslag"
+   },
+   {
+    "word": "Muis",
+    "hint": "Klikken"
+   },
+   {
+    "word": "Webcam",
+    "hint": "Videobellen"
+   },
+   {
+    "word": "Microfoon",
+    "hint": "Stem"
+   },
+   {
+    "word": "Versterker",
+    "hint": "Volume"
+   },
+   {
+    "word": "Luidspreker",
+    "hint": "Bas"
+   },
+   {
+    "word": "Platenspeler",
+    "hint": "Vinyl"
+   },
+   {
+    "word": "Walkman",
+    "hint": "Jaren tachtig"
+   },
+   {
+    "word": "Beamer",
+    "hint": "Projectie"
+   },
+   {
+    "word": "Scanner",
+    "hint": "Document"
+   },
+   {
+    "word": "Router",
+    "hint": "Netwerk"
+   },
+   {
+    "word": "Rekenmachine",
+    "hint": "Cijfers"
+   },
+   {
+    "word": "Stopwatch",
+    "hint": "Seconden"
+   },
+   {
+    "word": "Batterij",
+    "hint": "Energie"
+   },
+   {
+    "word": "Zaklamp",
+    "hint": "Donker"
+   },
+   {
+    "word": "Bureaulamp",
+    "hint": "Werkplek"
+   },
+   {
+    "word": "Schemerlamp",
+    "hint": "Hoek"
+   },
+   {
+    "word": "Plafondlamp",
+    "hint": "Hoog"
+   },
+   {
+    "word": "Zonnebril",
+    "hint": "Zomer"
+   },
+   {
+    "word": "Sleutelhanger",
+    "hint": "Bungel"
+   },
+   {
+    "word": "Paspoort",
+    "hint": "Identiteit"
+   },
+   {
+    "word": "Rijbewijs",
+    "hint": "Autopapieren"
+   },
+   {
+    "word": "Muntstuk",
+    "hint": "Metaal"
+   },
+   {
+    "word": "Spaarpot",
+    "hint": "Varken"
+   },
+   {
+    "word": "Kluis",
+    "hint": "Code"
+   },
+   {
+    "word": "Winkelwagen",
+    "hint": "Rijdend"
+   },
+   {
+    "word": "Boodschappenlijst",
+    "hint": "Lijst"
+   },
+   {
+    "word": "Rolkoffer",
+    "hint": "Trekstang"
+   },
+   {
+    "word": "Schoudertas",
+    "hint": "Band"
+   },
+   {
+    "word": "Aktetas",
+    "hint": "Zakelijk"
+   },
+   {
+    "word": "Sporttas",
+    "hint": "Kleedkamer"
+   },
+   {
+    "word": "Handtas",
+    "hint": "Klein"
+   },
+   {
+    "word": "Honkbalpet",
+    "hint": "Klep"
+   },
+   {
+    "word": "Zonnehoed",
+    "hint": "Brede rand"
+   },
+   {
+    "word": "Vlinderdas",
+    "hint": "Strik"
+   },
+   {
+    "word": "Badpak",
+    "hint": "Zomerdag"
+   },
+   {
+    "word": "Slippers",
+    "hint": "Huis"
+   },
+   {
+    "word": "Laarzen",
+    "hint": "Modder"
+   },
+   {
+    "word": "Sandalen",
+    "hint": "Zomer"
+   },
+   {
+    "word": "Pantoffels",
+    "hint": "Huis"
+   },
+   {
+    "word": "Gympen",
+    "hint": "Sportief"
+   },
+   {
+    "word": "Overhemd",
+    "hint": "Knoopjes"
+   },
+   {
+    "word": "Trui",
+    "hint": "Gebreid"
+   },
+   {
+    "word": "Vest",
+    "hint": "Mouwloos"
+   },
+   {
+    "word": "Rok",
+    "hint": "Plooi"
+   },
+   {
+    "word": "Jurk",
+    "hint": "Een stuk"
+   },
+   {
+    "word": "Broek",
+    "hint": "Benen"
+   }
+  ]
+ },
+ {
+  "id": "landen",
+  "name": "Landen & Steden",
+  "emoji": "🌍",
+  "words": [
+   {
+    "word": "Nederland",
+    "hint": "Tulpen"
+   },
+   {
+    "word": "België",
+    "hint": "Zoet"
+   },
+   {
+    "word": "Duitsland",
+    "hint": "Wagens"
+   },
+   {
+    "word": "Frankrijk",
+    "hint": "Brood"
+   },
+   {
+    "word": "Italië",
+    "hint": "Mediterraans"
+   },
+   {
+    "word": "Spanje",
+    "hint": "Siësta"
+   },
+   {
+    "word": "Portugal",
+    "hint": "Fado"
+   },
+   {
+    "word": "Engeland",
+    "hint": "Thee"
+   },
+   {
+    "word": "Schotland",
+    "hint": "Whisky"
+   },
+   {
+    "word": "Ierland",
+    "hint": "Groen"
+   },
+   {
+    "word": "Zweden",
+    "hint": "Blauw-geel"
+   },
+   {
+    "word": "Noorwegen",
+    "hint": "Fjorden"
+   },
+   {
+    "word": "Denemarken",
+    "hint": "Fietsen"
+   },
+   {
+    "word": "Finland",
+    "hint": "Stilte"
+   },
+   {
+    "word": "IJsland",
+    "hint": "Vuur en ijs"
+   },
+   {
+    "word": "Griekenland",
+    "hint": "Eilanden"
+   },
+   {
+    "word": "Turkije",
+    "hint": "Halve maan"
+   },
+   {
+    "word": "Oostenrijk",
+    "hint": "Bergen"
+   },
+   {
+    "word": "Zwitserland",
+    "hint": "Neutraal"
+   },
+   {
+    "word": "Polen",
+    "hint": "Oost-Europees"
+   },
+   {
+    "word": "Tsjechië",
+    "hint": "Brouwerij"
+   },
+   {
+    "word": "Hongarije",
+    "hint": "Specerijen"
+   },
+   {
+    "word": "Roemenië",
+    "hint": "Gothic"
+   },
+   {
+    "word": "Kroatië",
+    "hint": "Kust"
+   },
+   {
+    "word": "Egypte",
+    "hint": "Oudheid"
+   },
+   {
+    "word": "Marokko",
+    "hint": "Noord-Afrika"
+   },
+   {
+    "word": "Japan",
+    "hint": "Eilandrijk"
+   },
+   {
+    "word": "China",
+    "hint": "Reuzenland"
+   },
+   {
+    "word": "India",
+    "hint": "Kruiden"
+   },
+   {
+    "word": "Thailand",
+    "hint": "Glimlach"
+   },
+   {
+    "word": "Australië",
+    "hint": "Ver weg"
+   },
+   {
+    "word": "Canada",
+    "hint": "Noordelijk"
+   },
+   {
+    "word": "Brazilië",
+    "hint": "Voetbal"
+   },
+   {
+    "word": "Mexico",
+    "hint": "Taco"
+   },
+   {
+    "word": "Argentinië",
+    "hint": "Pampa"
+   },
+   {
+    "word": "Verenigde Staten",
+    "hint": "Groot"
+   },
+   {
+    "word": "Rusland",
+    "hint": "Koud"
+   },
+   {
+    "word": "Oekraïne",
+    "hint": "Graan"
+   },
+   {
+    "word": "Israël",
+    "hint": "Heilig land"
+   },
+   {
+    "word": "Amsterdam",
+    "hint": "Grachten"
+   },
+   {
+    "word": "Rotterdam",
+    "hint": "Haven"
+   },
+   {
+    "word": "Den Haag",
+    "hint": "Regering"
+   },
+   {
+    "word": "Utrecht",
+    "hint": "Centrum"
+   },
+   {
+    "word": "Maastricht",
+    "hint": "Zuid"
+   },
+   {
+    "word": "Eindhoven",
+    "hint": "Techniek"
+   },
+   {
+    "word": "Groningen",
+    "hint": "Noorden"
+   },
+   {
+    "word": "Leiden",
+    "hint": "Studentenstad"
+   },
+   {
+    "word": "Antwerpen",
+    "hint": "Diamant"
+   },
+   {
+    "word": "Gent",
+    "hint": "Middeleeuws"
+   },
+   {
+    "word": "Brugge",
+    "hint": "Romantisch"
+   },
+   {
+    "word": "Brussel",
+    "hint": "Europese politiek"
+   },
+   {
+    "word": "Parijs",
+    "hint": "Romantiek"
+   },
+   {
+    "word": "Londen",
+    "hint": "Tube"
+   },
+   {
+    "word": "Berlijn",
+    "hint": "Koude oorlog"
+   },
+   {
+    "word": "Madrid",
+    "hint": "Koninklijk"
+   },
+   {
+    "word": "Barcelona",
+    "hint": "Gaudí"
+   },
+   {
+    "word": "Rome",
+    "hint": "Oud imperium"
+   },
+   {
+    "word": "Venetië",
+    "hint": "Lagune"
+   },
+   {
+    "word": "Wenen",
+    "hint": "Keizers"
+   },
+   {
+    "word": "Praag",
+    "hint": "Gouden stad"
+   },
+   {
+    "word": "Boedapest",
+    "hint": "Thermen"
+   },
+   {
+    "word": "Athene",
+    "hint": "Filosofen"
+   },
+   {
+    "word": "Istanbul",
+    "hint": "Twee continenten"
+   },
+   {
+    "word": "Kaïro",
+    "hint": "Woestijnstad"
+   },
+   {
+    "word": "Lissabon",
+    "hint": "Heuvels"
+   },
+   {
+    "word": "New York",
+    "hint": "Metropool"
+   },
+   {
+    "word": "Tokio",
+    "hint": "Neonlichten"
+   },
+   {
+    "word": "Peking",
+    "hint": "Oud keizerrijk"
+   },
+   {
+    "word": "Moskou",
+    "hint": "Winters"
+   },
+   {
+    "word": "Dublin",
+    "hint": "Literatuur"
+   },
+   {
+    "word": "Oslo",
+    "hint": "Noors"
+   },
+   {
+    "word": "Stockholm",
+    "hint": "Archipel"
+   },
+   {
+    "word": "Helsinki",
+    "hint": "Design"
+   },
+   {
+    "word": "Reykjavik",
+    "hint": "Eilandhoofdstad"
+   },
+   {
+    "word": "Lima",
+    "hint": "Zuid-Amerikaans"
+   },
+   {
+    "word": "Nairobi",
+    "hint": "Dierenparken"
+   },
+   {
+    "word": "Sydney",
+    "hint": "Baai"
+   },
+   {
+    "word": "Kopenhagen",
+    "hint": "Havenkade"
+   },
+   {
+    "word": "Litouwen",
+    "hint": "Baltisch"
+   },
+   {
+    "word": "Letland",
+    "hint": "Bossen"
+   },
+   {
+    "word": "Estland",
+    "hint": "Digitaal"
+   },
+   {
+    "word": "Bulgarije",
+    "hint": "Rozen"
+   },
+   {
+    "word": "Servië",
+    "hint": "Zuidslavisch"
+   },
+   {
+    "word": "Bosnië en Herzegovina",
+    "hint": "Balkan"
+   },
+   {
+    "word": "Montenegro",
+    "hint": "Adriatisch"
+   },
+   {
+    "word": "Albanië",
+    "hint": "Ottomaans"
+   },
+   {
+    "word": "Noord-Macedonië",
+    "hint": "Alexander"
+   },
+   {
+    "word": "Slovenië",
+    "hint": "Julische Alpen"
+   },
+   {
+    "word": "Slowakije",
+    "hint": "Tatra"
+   },
+   {
+    "word": "Wit-Rusland",
+    "hint": "Oost-Europa"
+   },
+   {
+    "word": "Moldavië",
+    "hint": "Wijn"
+   },
+   {
+    "word": "Malta",
+    "hint": "Eiland"
+   },
+   {
+    "word": "Cyprus",
+    "hint": "Aphrodite"
+   },
+   {
+    "word": "Luxemburg",
+    "hint": "Groothertog"
+   },
+   {
+    "word": "Monaco",
+    "hint": "Rijke dwergstaat"
+   },
+   {
+    "word": "Andorra",
+    "hint": "Bergvorstendom"
+   },
+   {
+    "word": "San Marino",
+    "hint": "Oudste republiek"
+   },
+   {
+    "word": "Liechtenstein",
+    "hint": "Vorstendom"
+   },
+   {
+    "word": "Wales",
+    "hint": "Draak"
+   },
+   {
+    "word": "Vaticaanstad",
+    "hint": "Heilige stad"
+   },
+   {
+    "word": "Noord-Ierland",
+    "hint": "Ierse grens"
+   },
+   {
+    "word": "Vietnam",
+    "hint": "Pho"
+   },
+   {
+    "word": "Cambodja",
+    "hint": "Angkor"
+   },
+   {
+    "word": "Indonesië",
+    "hint": "Bali"
+   },
+   {
+    "word": "Filipijnen",
+    "hint": "Eilandengroep"
+   },
+   {
+    "word": "Maleisië",
+    "hint": "Petronas"
+   },
+   {
+    "word": "Singapore",
+    "hint": "Stadstaat"
+   },
+   {
+    "word": "Zuid-Korea",
+    "hint": "K-pop"
+   },
+   {
+    "word": "Noord-Korea",
+    "hint": "Geheimzinnig"
+   },
+   {
+    "word": "Mongolië",
+    "hint": "Yurt"
+   },
+   {
+    "word": "Nepal",
+    "hint": "Hoogste bergen"
+   },
+   {
+    "word": "Pakistan",
+    "hint": "Kricket"
+   },
+   {
+    "word": "Afghanistan",
+    "hint": "Bergachtig"
+   },
+   {
+    "word": "Iran",
+    "hint": "Perzisch"
+   },
+   {
+    "word": "Irak",
+    "hint": "Mesopotamië"
+   },
+   {
+    "word": "Saoedi-Arabië",
+    "hint": "Olie"
+   },
+   {
+    "word": "Jordanië",
+    "hint": "Woestijn"
+   },
+   {
+    "word": "Libanon",
+    "hint": "Cederhout"
+   },
+   {
+    "word": "Syrië",
+    "hint": "Oude steden"
+   },
+   {
+    "word": "Koeweit",
+    "hint": "Emir"
+   },
+   {
+    "word": "Verenigde Arabische Emiraten",
+    "hint": "Luxe"
+   },
+   {
+    "word": "Oezbekistan",
+    "hint": "Zijderoute"
+   },
+   {
+    "word": "Kazachstan",
+    "hint": "Steppe"
+   },
+   {
+    "word": "Taiwan",
+    "hint": "Bubbletea"
+   },
+   {
+    "word": "Nigeria",
+    "hint": "Afrikaanse film"
+   },
+   {
+    "word": "Ghana",
+    "hint": "Goudkust"
+   },
+   {
+    "word": "Ethiopië",
+    "hint": "Koffie"
+   },
+   {
+    "word": "Zuid-Afrika",
+    "hint": "Kaap"
+   },
+   {
+    "word": "Kenia",
+    "hint": "Marathon"
+   },
+   {
+    "word": "Tanzania",
+    "hint": "Wildparken"
+   },
+   {
+    "word": "Senegal",
+    "hint": "West-Afrika"
+   },
+   {
+    "word": "Algerije",
+    "hint": "Sahara"
+   },
+   {
+    "word": "Tunesië",
+    "hint": "Carthago"
+   },
+   {
+    "word": "Libië",
+    "hint": "Noord-Afrikaans"
+   },
+   {
+    "word": "Soedan",
+    "hint": "Nijl"
+   },
+   {
+    "word": "Congo",
+    "hint": "Rivier"
+   },
+   {
+    "word": "Angola",
+    "hint": "Portugees verleden"
+   },
+   {
+    "word": "Mozambique",
+    "hint": "Kust"
+   },
+   {
+    "word": "Madagascar",
+    "hint": "Lemuren"
+   },
+   {
+    "word": "Namibië",
+    "hint": "Duinen"
+   },
+   {
+    "word": "Botswana",
+    "hint": "Olifanten"
+   },
+   {
+    "word": "Mali",
+    "hint": "Oude handelssteden"
+   },
+   {
+    "word": "Ivoorkust",
+    "hint": "Cacao"
+   },
+   {
+    "word": "Kameroen",
+    "hint": "Regenwoud"
+   },
+   {
+    "word": "Oeganda",
+    "hint": "Nijlbron"
+   },
+   {
+    "word": "Zimbabwe",
+    "hint": "Ruïnes"
+   },
+   {
+    "word": "Chili",
+    "hint": "Lang smal land"
+   },
+   {
+    "word": "Peru",
+    "hint": "Andes"
+   },
+   {
+    "word": "Colombia",
+    "hint": "Smaragd"
+   },
+   {
+    "word": "Venezuela",
+    "hint": "Watervallen"
+   },
+   {
+    "word": "Ecuador",
+    "hint": "Evenaar"
+   },
+   {
+    "word": "Bolivia",
+    "hint": "Zoutvlakte"
+   },
+   {
+    "word": "Paraguay",
+    "hint": "Binnenland"
+   },
+   {
+    "word": "Uruguay",
+    "hint": "Gaucho"
+   },
+   {
+    "word": "Cuba",
+    "hint": "Sigaren"
+   },
+   {
+    "word": "Jamaica",
+    "hint": "Caribisch"
+   },
+   {
+    "word": "Haïti",
+    "hint": "Hispaniola"
+   },
+   {
+    "word": "Dominicaanse Republiek",
+    "hint": "Suikerriet"
+   },
+   {
+    "word": "Costa Rica",
+    "hint": "Pura vida"
+   },
+   {
+    "word": "Panama",
+    "hint": "Kanaal"
+   },
+   {
+    "word": "Guatemala",
+    "hint": "Maya"
+   },
+   {
+    "word": "Honduras",
+    "hint": "Middenamerika"
+   },
+   {
+    "word": "Nicaragua",
+    "hint": "Meer"
+   },
+   {
+    "word": "Nieuw-Zeeland",
+    "hint": "Hobbit"
+   },
+   {
+    "word": "Papoea-Nieuw-Guinea",
+    "hint": "Paradijsvogel"
+   },
+   {
+    "word": "Fiji",
+    "hint": "Eilandparadijs"
+   },
+   {
+    "word": "Milaan",
+    "hint": "Mode"
+   },
+   {
+    "word": "Napels",
+    "hint": "Vulkaan"
+   },
+   {
+    "word": "Florence",
+    "hint": "Renaissance"
+   },
+   {
+    "word": "Lyon",
+    "hint": "Zijde"
+   },
+   {
+    "word": "Marseille",
+    "hint": "Middellandse Zee"
+   },
+   {
+    "word": "Nice",
+    "hint": "Zonnig"
+   },
+   {
+    "word": "Bordeaux",
+    "hint": "Wijn"
+   },
+   {
+    "word": "Hamburg",
+    "hint": "Noord"
+   },
+   {
+    "word": "München",
+    "hint": "Beierse"
+   },
+   {
+    "word": "Keulen",
+    "hint": "Kathedraal"
+   },
+   {
+    "word": "Frankfurt",
+    "hint": "Bankiers"
+   },
+   {
+    "word": "Dresden",
+    "hint": "Porselein"
+   },
+   {
+    "word": "Hannover",
+    "hint": "Expo"
+   },
+   {
+    "word": "Stuttgart",
+    "hint": "Auto"
+   },
+   {
+    "word": "Warschau",
+    "hint": "Wederopbouw"
+   },
+   {
+    "word": "Krakau",
+    "hint": "Oude koningsstad"
+   },
+   {
+    "word": "Sint-Petersburg",
+    "hint": "Tsaren"
+   },
+   {
+    "word": "Kiev",
+    "hint": "Oekraïens"
+   },
+   {
+    "word": "Boekarest",
+    "hint": "Parlementspaleis"
+   },
+   {
+    "word": "Sofia",
+    "hint": "Kerkje"
+   },
+   {
+    "word": "Belgrado",
+    "hint": "Rivier"
+   },
+   {
+    "word": "Zagreb",
+    "hint": "Kathedraal"
+   },
+   {
+    "word": "Ljubljana",
+    "hint": "Draakbrug"
+   },
+   {
+    "word": "Bratislava",
+    "hint": "Donau"
+   },
+   {
+    "word": "Vilnius",
+    "hint": "Barok"
+   },
+   {
+    "word": "Riga",
+    "hint": "Jugendstil"
+   },
+   {
+    "word": "Tallinn",
+    "hint": "Hanze"
+   },
+   {
+    "word": "Valencia",
+    "hint": "Oranje"
+   },
+   {
+    "word": "Sevilla",
+    "hint": "Flamenco"
+   },
+   {
+    "word": "Porto",
+    "hint": "Port"
+   },
+   {
+    "word": "Bilbao",
+    "hint": "Museumstad"
+   },
+   {
+    "word": "Turijn",
+    "hint": "Fiat"
+   },
+   {
+    "word": "Bologna",
+    "hint": "Universiteit"
+   },
+   {
+    "word": "Genève",
+    "hint": "Meer"
+   },
+   {
+    "word": "Zürich",
+    "hint": "Bankiers"
+   },
+   {
+    "word": "Bern",
+    "hint": "Bundesstad"
+   },
+   {
+    "word": "Salzburg",
+    "hint": "Mozart"
+   },
+   {
+    "word": "Innsbruck",
+    "hint": "Bergdorp"
+   },
+   {
+    "word": "Bergen",
+    "hint": "Vissersvloot"
+   },
+   {
+    "word": "Göteborg",
+    "hint": "Scandinavisch"
+   },
+   {
+    "word": "Malmö",
+    "hint": "Brug"
+   },
+   {
+    "word": "Aarhus",
+    "hint": "Jutland"
+   },
+   {
+    "word": "Edinburgh",
+    "hint": "Festival"
+   },
+   {
+    "word": "Glasgow",
+    "hint": "Rivier"
+   },
+   {
+    "word": "Manchester",
+    "hint": "Industrie"
+   },
+   {
+    "word": "Liverpool",
+    "hint": "Havenstad"
+   },
+   {
+    "word": "Birmingham",
+    "hint": "Midlands"
+   },
+   {
+    "word": "Cardiff",
+    "hint": "Rugby"
+   },
+   {
+    "word": "Belfast",
+    "hint": "Scheepswerf"
+   },
+   {
+    "word": "Cork",
+    "hint": "Ierse"
+   },
+   {
+    "word": "Bangkok",
+    "hint": "Tuktuk"
+   },
+   {
+    "word": "Hanoi",
+    "hint": "Meer"
+   },
+   {
+    "word": "Seoul",
+    "hint": "Hallyu"
+   },
+   {
+    "word": "Shanghai",
+    "hint": "Skyline"
+   },
+   {
+    "word": "Hongkong",
+    "hint": "Eilandstad"
+   },
+   {
+    "word": "Mumbai",
+    "hint": "Bollywood"
+   },
+   {
+    "word": "Delhi",
+    "hint": "Hoofdstad"
+   },
+   {
+    "word": "Kathmandu",
+    "hint": "Tempels"
+   },
+   {
+    "word": "Dubai",
+    "hint": "Woestijnstad"
+   },
+   {
+    "word": "Teheran",
+    "hint": "Bergen"
+   },
+   {
+    "word": "Bagdad",
+    "hint": "Duizend-en-een-nacht"
+   },
+   {
+    "word": "Riyad",
+    "hint": "Kameel"
+   },
+   {
+    "word": "Beiroet",
+    "hint": "Oude handel"
+   },
+   {
+    "word": "Manilla",
+    "hint": "Jeepney"
+   },
+   {
+    "word": "Jakarta",
+    "hint": "Megastad"
+   },
+   {
+    "word": "Kuala Lumpur",
+    "hint": "Torens"
+   },
+   {
+    "word": "Osaka",
+    "hint": "Eetcultuur"
+   },
+   {
+    "word": "Kyoto",
+    "hint": "Geisha"
+   },
+   {
+    "word": "Lagos",
+    "hint": "Lagune"
+   },
+   {
+    "word": "Accra",
+    "hint": "Kust"
+   },
+   {
+    "word": "Addis Abeba",
+    "hint": "Hoogland"
+   },
+   {
+    "word": "Johannesburg",
+    "hint": "Goudmijn"
+   },
+   {
+    "word": "Kaapstad",
+    "hint": "Tafelberg"
+   },
+   {
+    "word": "Casablanca",
+    "hint": "Bogart"
+   },
+   {
+    "word": "Tunis",
+    "hint": "Medina"
+   },
+   {
+    "word": "Algiers",
+    "hint": "Kasbah"
+   },
+   {
+    "word": "Dakar",
+    "hint": "Rally"
+   },
+   {
+    "word": "Kinshasa",
+    "hint": "Rumba"
+   },
+   {
+    "word": "Chicago",
+    "hint": "Winderig"
+   },
+   {
+    "word": "Los Angeles",
+    "hint": "Filmindustrie"
+   },
+   {
+    "word": "San Francisco",
+    "hint": "Golden"
+   },
+   {
+    "word": "Miami",
+    "hint": "Strand"
+   },
+   {
+    "word": "Washington",
+    "hint": "Politiek"
+   },
+   {
+    "word": "Toronto",
+    "hint": "Canadees"
+   },
+   {
+    "word": "Montreal",
+    "hint": "Franstalig"
+   },
+   {
+    "word": "Vancouver",
+    "hint": "Bergen aan zee"
+   },
+   {
+    "word": "Rio de Janeiro",
+    "hint": "Strand"
+   },
+   {
+    "word": "São Paulo",
+    "hint": "Drukte"
+   },
+   {
+    "word": "Buenos Aires",
+    "hint": "Argentijns"
+   },
+   {
+    "word": "Santiago",
+    "hint": "Hoofdstad"
+   },
+   {
+    "word": "Bogotá",
+    "hint": "Hoogland"
+   },
+   {
+    "word": "Caracas",
+    "hint": "Heuvels"
+   },
+   {
+    "word": "Havana",
+    "hint": "Oldtimers"
+   },
+   {
+    "word": "Mexico-Stad",
+    "hint": "Azteken"
+   },
+   {
+    "word": "Quito",
+    "hint": "Hoogland"
+   },
+   {
+    "word": "La Paz",
+    "hint": "Hoogste hoofdstad"
+   },
+   {
+    "word": "Montevideo",
+    "hint": "Rivierkust"
+   },
+   {
+    "word": "Haarlem",
+    "hint": "Bloembollen"
+   },
+   {
+    "word": "Arnhem",
+    "hint": "Airborne"
+   },
+   {
+    "word": "Nijmegen",
+    "hint": "Vierdaagse"
+   },
+   {
+    "word": "Breda",
+    "hint": "Militair"
+   },
+   {
+    "word": "Tilburg",
+    "hint": "Textiel"
+   },
+   {
+    "word": "Enschede",
+    "hint": "Twente"
+   },
+   {
+    "word": "Apeldoorn",
+    "hint": "Veluwe"
+   },
+   {
+    "word": "Delft",
+    "hint": "Porselein"
+   },
+   {
+    "word": "Zwolle",
+    "hint": "Hanze"
+   },
+   {
+    "word": "Almere",
+    "hint": "Nieuw"
+   },
+   {
+    "word": "Lelystad",
+    "hint": "Polder"
+   },
+   {
+    "word": "'s-Hertogenbosch",
+    "hint": "Jeroen"
+   },
+   {
+    "word": "Dordrecht",
+    "hint": "Oudste stad"
+   },
+   {
+    "word": "Alkmaar",
+    "hint": "Kaasmarkt"
+   },
+   {
+    "word": "Zaandam",
+    "hint": "Windmolens"
+   },
+   {
+    "word": "Hilversum",
+    "hint": "Media"
+   },
+   {
+    "word": "Amersfoort",
+    "hint": "Kazerne"
+   },
+   {
+    "word": "Leeuwarden",
+    "hint": "Friesland"
+   },
+   {
+    "word": "Assen",
+    "hint": "TT"
+   },
+   {
+    "word": "Middelburg",
+    "hint": "Zeeland"
+   },
+   {
+    "word": "Vlissingen",
+    "hint": "Veer"
+   },
+   {
+    "word": "Venlo",
+    "hint": "Limburg"
+   },
+   {
+    "word": "Roermond",
+    "hint": "Outlet"
+   },
+   {
+    "word": "Sittard",
+    "hint": "Limburg"
+   },
+   {
+    "word": "Heerlen",
+    "hint": "Kolen"
+   },
+   {
+    "word": "Kerkrade",
+    "hint": "Grens"
+   },
+   {
+    "word": "Emmen",
+    "hint": "Dierentuin"
+   },
+   {
+    "word": "Hoorn",
+    "hint": "Kaap"
+   },
+   {
+    "word": "Gouda",
+    "hint": "Kaarsen"
+   },
+   {
+    "word": "Schiedam",
+    "hint": "Molens"
+   },
+   {
+    "word": "Zoetermeer",
+    "hint": "Forensen"
+   },
+   {
+    "word": "Leuven",
+    "hint": "Universiteit"
+   },
+   {
+    "word": "Mechelen",
+    "hint": "Carillon"
+   },
+   {
+    "word": "Hasselt",
+    "hint": "Jenever"
+   },
+   {
+    "word": "Kortrijk",
+    "hint": "Vlas"
+   },
+   {
+    "word": "Oostende",
+    "hint": "Kust"
+   },
+   {
+    "word": "Namen",
+    "hint": "Maas"
+   },
+   {
+    "word": "Luik",
+    "hint": "Waals"
+   },
+   {
+    "word": "Charleroi",
+    "hint": "Industrie"
+   },
+   {
+    "word": "Mons",
+    "hint": "Waals"
+   },
+   {
+    "word": "Aalst",
+    "hint": "Carnaval"
+   },
+   {
+    "word": "Sint-Niklaas",
+    "hint": "Oude"
+   },
+   {
+    "word": "Genk",
+    "hint": "Mijnen"
+   },
+   {
+    "word": "Turnhout",
+    "hint": "Kastelen"
+   },
+   {
+    "word": "Tongeren",
+    "hint": "Romeins"
+   },
+   {
+    "word": "Ieper",
+    "hint": "Oorlog"
+   },
+   {
+    "word": "Dendermonde",
+    "hint": "Rivieroever"
+   },
+   {
+    "word": "Lier",
+    "hint": "Kleine"
+   },
+   {
+    "word": "Vilvoorde",
+    "hint": "Ring"
+   }
+  ]
+ }
 ]

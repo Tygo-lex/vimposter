@@ -10,7 +10,7 @@ Iedereen krijgt in het geheim hetzelfde woord te zien, behalve de imposter(s). O
 - 3 tot 24 spelers, namen worden onthouden
 - 1 of meer imposters, optioneel een Mr. White (krijgt geen woord en geen hint)
 - Optionele hint voor de imposter, bij meerdere imposters krijgt elk een andere hint
-- 14 categorieën om te combineren
+- 14 categorieën met elk 200+ woorden en hints, vrij te combineren
 - Kaart omdraaien per speler, discussietimer (1 tot 10 minuten), stemmen, uitschakelen in rondes
 - Een ontmaskerde imposter mag nog het woord raden
 
@@ -20,7 +20,7 @@ Houd de telefoon tegen je voorhoofd, je vrienden beelden het woord uit of omschr
 - Kantel omlaag = goed, kantel omhoog = overslaan (CoreMotion)
 - Tikken werkt altijd: rechts = goed, links = overslaan
 - Rondetijd 30, 60, 90 of 120 seconden
-- 10 categorieën plus "Alles door elkaar", record per categorie
+- 10 categorieën met elk 200+ kaarten plus "Alles door elkaar", record per categorie
 - Haptics en geluid bij aftellen, goed en pas
 
 ## Techniek
@@ -80,3 +80,9 @@ Charades-formaat:
 { "id": "acties", "name": "Acties", "emoji": "🏃", "color": "#E63946",
   "words": [ "Fietsen", "Tanden poetsen" ] }
 ```
+
+## Licentie
+
+Copyright 2026 Tygo-lex
+
+Uitgebracht onder de [Apache License 2.0](LICENSE).

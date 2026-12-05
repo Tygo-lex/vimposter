@@ -1,562 +1,6731 @@
 [
-  {"id": "films", "name": "Films & Series", "emoji": "🎬", "words": [
-    {"word": "Titanic", "hint": "Groot schip"},
-    {"word": "Avatar", "hint": "Blauwe wezens"},
-    {"word": "Frozen", "hint": "Sneeuwkoningin"},
-    {"word": "Shrek", "hint": "Groene ogre"},
-    {"word": "The Matrix", "hint": "Virtuele wereld"},
-    {"word": "Jaws", "hint": "Strandhorror"},
-    {"word": "Gladiator", "hint": "Romeinse arena"},
-    {"word": "Inception", "hint": "Dromen in dromen"},
-    {"word": "Interstellar", "hint": "Ruimtereis"},
-    {"word": "Friends", "hint": "Sitcom uit New York"},
-    {"word": "Game of Thrones", "hint": "Fantasy-serie"},
-    {"word": "Breaking Bad", "hint": "Chemie en drugs"},
-    {"word": "Squid Game", "hint": "Zuid-Koreaanse thriller"},
-    {"word": "Stranger Things", "hint": "Jaren tachtig"},
-    {"word": "De Leeuwenkoning", "hint": "Afrikaanse savanne"},
-    {"word": "Toy Story", "hint": "Pixar speelgoed"},
-    {"word": "Finding Nemo", "hint": "Clownvis"},
-    {"word": "Star Wars", "hint": "Lichtzwaard"},
-    {"word": "Star Trek", "hint": "Ruimteschip Enterprise"},
-    {"word": "Pulp Fiction", "hint": "Tarantino"},
-    {"word": "Die Hard", "hint": "Kerstmisactie"},
-    {"word": "Jurassic Park", "hint": "Prehistorische reuzen"},
-    {"word": "De Peetvader", "hint": "Italiaanse maffia"},
-    {"word": "Forrest Gump", "hint": "Doos pralines"},
-    {"word": "Casablanca", "hint": "Oude liefdesfilm"},
-    {"word": "Ghostbusters", "hint": "Spookjagers"},
-    {"word": "Home Alone", "hint": "Kerstkomedie"},
-    {"word": "Mamma Mia", "hint": "Abba-musical"},
-    {"word": "Grease", "hint": "Jaren vijftig musical"},
-    {"word": "Dirty Dancing", "hint": "Zomer in de bergen"},
-    {"word": "Notting Hill", "hint": "Londense boekwinkel"},
-    {"word": "Love Actually", "hint": "Kerstromcom"},
-    {"word": "Bridget Jones", "hint": "Vrijgezellendagboek"},
-    {"word": "Ocean's Eleven", "hint": "Casino overval"},
-    {"word": "Top Gun", "hint": "Gevechtsvliegers"},
-    {"word": "Mission Impossible", "hint": "Spionagereeks"},
-    {"word": "James Bond", "hint": "Geheim agent 007"},
-    {"word": "Indiana Jones", "hint": "Archeoloog met hoed"},
-    {"word": "Back to the Future", "hint": "Tijdsprong"},
-    {"word": "Pirates of the Caribbean", "hint": "Piratenfilm met Depp"},
-    {"word": "Lord of the Rings", "hint": "Epische trilogie"},
-    {"word": "Mary Poppins", "hint": "Vliegende paraplu"},
-    {"word": "The Sound of Music", "hint": "Liedjes in de bergen"},
-    {"word": "Wall-E", "hint": "Afvalrobot"},
-    {"word": "Up", "hint": "Ballonnen en huis"},
-    {"word": "Cars", "hint": "Sprekende auto's"},
-    {"word": "Madagascar", "hint": "Dierentuin op reis"},
-    {"word": "Ice Age", "hint": "Mammoet"},
-    {"word": "Despicable Me", "hint": "Gele helpers"},
-    {"word": "Spider-Man", "hint": "Muurkruiper"},
-    {"word": "Batman", "hint": "Vleermuis"},
-    {"word": "Superman", "hint": "Man van staal"},
-    {"word": "Iron Man", "hint": "Miljardair in pak"},
-    {"word": "Black Panther", "hint": "Afrikaans superheldenland"},
-    {"word": "Thor", "hint": "Donderende god"},
-    {"word": "The Hunger Games", "hint": "Jeugdthriller"},
-    {"word": "Twilight", "hint": "Vampierromance"},
-    {"word": "Matilda", "hint": "Slim meisje"},
-    {"word": "The Office", "hint": "Kantoorcomedy"},
-    {"word": "Seinfeld", "hint": "Show over niets"},
-    {"word": "Sherlock", "hint": "Detective in Londen"},
-    {"word": "Dexter", "hint": "Bloedspat-expert"},
-    {"word": "Narcos", "hint": "Colombiaanse drugsbaron"},
-    {"word": "Peaky Blinders", "hint": "Birmingham gangsters"},
-    {"word": "The Crown", "hint": "Britse koninklijke familie"},
-    {"word": "Bridgerton", "hint": "Regency romance"},
-    {"word": "Het Huis van Papier", "hint": "Rode overalls"},
-    {"word": "Heartstopper", "hint": "Tienerromance"},
-    {"word": "Ted Lasso", "hint": "Coach uit Amerika"},
-    {"word": "Succession", "hint": "Mediamagnaten"},
-    {"word": "Bad Boys", "hint": "Politieduo"},
-    {"word": "Dr. House", "hint": "Diagnose-arts"},
-    {"word": "Grey's Anatomy", "hint": "Ziekenhuisserie"},
-    {"word": "Baywatch", "hint": "Strandwachten"},
-    {"word": "Op Hoop van Zegen", "hint": "Nederlandse soap"},
-    {"word": "Goede Tijden, Slechte Tijden", "hint": "Lange soap"},
-    {"word": "Bassie en Adriaan", "hint": "Kinderserie uit Nederland"}
-  ]},
-  {"id": "muziek", "name": "Muziek", "emoji": "🎵", "words": [
-    {"word": "Gitaar", "hint": "Snaarinstrument"},
-    {"word": "Piano", "hint": "Zwart-witte toetsen"},
-    {"word": "Viool", "hint": "Strijkinstrument"},
-    {"word": "Trompet", "hint": "Koperen blazer"},
-    {"word": "Drums", "hint": "Slagwerkset"},
-    {"word": "Saxofoon", "hint": "Jazzblazer"},
-    {"word": "Harp", "hint": "Engelenmuziek"},
-    {"word": "Accordeon", "hint": "Balg met toetsen"},
-    {"word": "Fluit", "hint": "Dwarse blazer"},
-    {"word": "Cello", "hint": "Grote strijker"},
-    {"word": "Contrabas", "hint": "Grootste strijker"},
-    {"word": "Banjo", "hint": "Vijf snaren"},
-    {"word": "Ukelele", "hint": "Hawaiiaans snaartje"},
-    {"word": "Mondharmonica", "hint": "Blues-instrument"},
-    {"word": "Xylofoon", "hint": "Houten staafjes"},
-    {"word": "Klarinet", "hint": "Rietblazer"},
-    {"word": "Trombone", "hint": "Glijbuis"},
-    {"word": "Tuba", "hint": "Laagste koperen"},
-    {"word": "Triangel", "hint": "Klein metaal"},
-    {"word": "Tamboerijn", "hint": "Schellenring"},
-    {"word": "Kastanjetten", "hint": "Spaanse klikkers"},
-    {"word": "Synthesizer", "hint": "Elektrisch toetsenbord"},
-    {"word": "Orgel", "hint": "Kerkinstrument"},
-    {"word": "Didgeridoo", "hint": "Australisch blaasinstrument"},
-    {"word": "Jazz", "hint": "Improvisatie"},
-    {"word": "Hiphop", "hint": "Rap en beats"},
-    {"word": "Techno", "hint": "Elektronische beat"},
-    {"word": "House", "hint": "Clubritme"},
-    {"word": "Reggae", "hint": "Jamaicaans"},
-    {"word": "Klassiek", "hint": "Orkest"},
-    {"word": "Schlager", "hint": "Duits liedje"},
-    {"word": "Levenslied", "hint": "Verdriet en drank"},
-    {"word": "Rock", "hint": "Gitaarmuziek"},
-    {"word": "Metal", "hint": "Zware gitaren"},
-    {"word": "Punk", "hint": "Rebels"},
-    {"word": "Disco", "hint": "Glitterbal"},
-    {"word": "Salsa", "hint": "Latijns dansritme"},
-    {"word": "Samba", "hint": "Braziliaans"},
-    {"word": "Tango", "hint": "Argentijns dansritme"},
-    {"word": "Country", "hint": "Cowboy"},
-    {"word": "Soul", "hint": "Gevoel"},
-    {"word": "Funk", "hint": "Groove"},
-    {"word": "Blues", "hint": "Diep gevoel"},
-    {"word": "Dance", "hint": "Dansvloer"},
-    {"word": "Gabber", "hint": "Snelle kick, Rotterdam"},
-    {"word": "Hardstyle", "hint": "Zware kick"},
-    {"word": "Trance", "hint": "Hypnotische beat"},
-    {"word": "Ska", "hint": "Jamaicaanse blazers"},
-    {"word": "Folk", "hint": "Volksmuziek"},
-    {"word": "Opera", "hint": "Zang op hoog niveau"},
-    {"word": "Pop", "hint": "Hitparade"},
-    {"word": "Musical", "hint": "Zingen op toneel"},
-    {"word": "Chanson", "hint": "Frans liedje"},
-    {"word": "Queen", "hint": "Britse rockband"},
-    {"word": "ABBA", "hint": "Zweedse popgroep"},
-    {"word": "The Beatles", "hint": "Vier uit Liverpool"},
-    {"word": "The Rolling Stones", "hint": "Tongenlogo"},
-    {"word": "Michael Jackson", "hint": "King of pop"},
-    {"word": "Elvis Presley", "hint": "Rock-'n-rollkoning"},
-    {"word": "Madonna", "hint": "Popkoningin"},
-    {"word": "Prince", "hint": "Paars genie"},
-    {"word": "Adele", "hint": "Britse zangeres"},
-    {"word": "Coldplay", "hint": "Britse popband"},
-    {"word": "Metallica", "hint": "Zware Amerikaanse band"},
-    {"word": "Nirvana", "hint": "Grungeband"},
-    {"word": "Guns N' Roses", "hint": "Hardrockband"},
-    {"word": "U2", "hint": "Ierse band"},
-    {"word": "Bon Jovi", "hint": "Hardrock uit New Jersey"},
-    {"word": "Eminem", "hint": "Rapper uit Detroit"},
-    {"word": "Beyoncé", "hint": "Queen B"},
-    {"word": "Rihanna", "hint": "Zangeres uit Barbados"},
-    {"word": "Ed Sheeran", "hint": "Singer-songwriter"},
-    {"word": "Taylor Swift", "hint": "Countrypop"},
-    {"word": "Lady Gaga", "hint": "Bizarre outfits"},
-    {"word": "Justin Bieber", "hint": "Canadese popster"},
-    {"word": "Kraftwerk", "hint": "Duitse elektro"},
-    {"word": "Tiësto", "hint": "DJ uit Breda"},
-    {"word": "Armin van Buuren", "hint": "Trancedj uit Leiden"},
-    {"word": "André Hazes", "hint": "Levenslied-koning"},
-    {"word": "Marco Borsato", "hint": "Nederlandse zanger"},
-    {"word": "Anouk", "hint": "Rockzangeres"},
-    {"word": "Doe Maar", "hint": "Nederlandse ska"},
-    {"word": "Golden Earring", "hint": "Nederlandse rockband"},
-    {"word": "Bløf", "hint": "Nederlandse rockband"},
-    {"word": "Kensington", "hint": "Nederlandse popgroep"},
-    {"word": "Helmut Lotti", "hint": "Vlaamse crooner"},
-    {"word": "Clouseau", "hint": "Vlaamse popgroep"},
-    {"word": "Stromae", "hint": "Belgische rapper"},
-    {"word": "Gorki", "hint": "Vlaamse rockband"},
-    {"word": "Kate Ryan", "hint": "Belgische zangeres"},
-    {"word": "Shakira", "hint": "Colombiaanse zangeres"},
-    {"word": "Bruno Mars", "hint": "Hawaïaanse popster"},
-    {"word": "Ariana Grande", "hint": "Hoge uithaal"}
-  ]},
-  {"id": "vervoer", "name": "Vervoer", "emoji": "🚗", "words": [
-    {"word": "Fiets", "hint": "Twee wielen en pedalen"},
-    {"word": "Auto", "hint": "Vier wielen"},
-    {"word": "Bus", "hint": "Groot passagiersvoertuig"},
-    {"word": "Trein", "hint": "Rijdt op rails"},
-    {"word": "Tram", "hint": "Stad op rails"},
-    {"word": "Metro", "hint": "Onder de stad"},
-    {"word": "Vliegtuig", "hint": "Vleugels in de lucht"},
-    {"word": "Helikopter", "hint": "Wieken boven"},
-    {"word": "Boot", "hint": "Drijft op water"},
-    {"word": "Motor", "hint": "Tweewieler met gas"},
-    {"word": "Scooter", "hint": "Klein tweewielig"},
-    {"word": "Skateboard", "hint": "Plank op wielen"},
-    {"word": "Caravan", "hint": "Rijdende slaapkamer"},
-    {"word": "Vrachtwagen", "hint": "Zware transporter"},
-    {"word": "Tractor", "hint": "Boerenvoertuig"},
-    {"word": "Ambulance", "hint": "Zwaailicht en sirene"},
-    {"word": "Brandweerauto", "hint": "Rood met ladder"},
-    {"word": "Taxi", "hint": "Auto met meter"},
-    {"word": "Bakfiets", "hint": "Grote bak voorop"},
-    {"word": "Kruiwagen", "hint": "Eén wiel"},
-    {"word": "Heftruck", "hint": "Pallets optillen"},
-    {"word": "Zeppelin", "hint": "Luchtschip met gas"},
-    {"word": "Luchtballon", "hint": "Mand onder doek"},
-    {"word": "Raket", "hint": "Naar de ruimte"},
-    {"word": "Kano", "hint": "Pagaaien op water"},
-    {"word": "Kajak", "hint": "Pagaai en spatschot"},
-    {"word": "Surfplank", "hint": "Golven pakken"},
-    {"word": "Paard en wagen", "hint": "Ouderwets vervoer"},
-    {"word": "Rolstoel", "hint": "Wielen en leuningen"},
-    {"word": "Monorail", "hint": "Eén rail hoog"},
-    {"word": "Gondel", "hint": "Venetiaans bootje"},
-    {"word": "Kabelbaan", "hint": "Hangen in bergen"},
-    {"word": "Hovercraft", "hint": "Zweeft op luchtkussen"},
-    {"word": "Veerpont", "hint": "Oversteek over water"},
-    {"word": "Zeilboot", "hint": "Zeilen met wind"},
-    {"word": "Jetski", "hint": "Motor op water"},
-    {"word": "Quad", "hint": "Vier wielen buiten"},
-    {"word": "Bromfiets", "hint": "Klein gemotoriseerd"},
-    {"word": "Snorfiets", "hint": "Snelheidsbeperkt tweewiel"},
-    {"word": "Driewieler", "hint": "Drie wielen"},
-    {"word": "Step", "hint": "Voet op plank"},
-    {"word": "Trolleybus", "hint": "Draadbus"},
-    {"word": "Vouwfiets", "hint": "Klein opklapbaar"},
-    {"word": "Mountainbike", "hint": "Terreinfiets"},
-    {"word": "Racefiets", "hint": "Dun en snel"},
-    {"word": "Ligfiets", "hint": "Ligzit"},
-    {"word": "Limousine", "hint": "Chauffeur achterin"},
-    {"word": "Ferrari", "hint": "Paard op logo"},
-    {"word": "Tesla", "hint": "Elektrische auto"},
-    {"word": "Porsche", "hint": "Duits sportmerk"},
-    {"word": "Lamborghini", "hint": "Stier op logo"},
-    {"word": "Jeep", "hint": "Militair terreinvoertuig"},
-    {"word": "Mini", "hint": "Klein Brits model"},
-    {"word": "Vespa", "hint": "Italiaanse scooter"},
-    {"word": "Harley-Davidson", "hint": "Amerikaanse motor"},
-    {"word": "Volvo", "hint": "Zweeds veiligheidsmerk"},
-    {"word": "Renault", "hint": "Franse autofabrikant"},
-    {"word": "Toyota", "hint": "Japanse autofabrikant"},
-    {"word": "Cabriolet", "hint": "Dak eraf"},
-    {"word": "Pick-up", "hint": "Open laadbak"},
-    {"word": "Camper", "hint": "Slapen op wielen"},
-    {"word": "Speedboot", "hint": "Snel op water"},
-    {"word": "Stoomtrein", "hint": "Rook en fluit"},
-    {"word": "Tandemfiets", "hint": "Twee zitplaatsen"},
-    {"word": "Elektrische step", "hint": "Stil en elektrisch"},
-    {"word": "Tuktuk", "hint": "Driewielig in Azië"},
-    {"word": "Segway", "hint": "Staand, twee wielen"},
-    {"word": "Hoverboard", "hint": "Zweeft zonder wielen"},
-    {"word": "Motorboot", "hint": "Varen met motor"},
-    {"word": "Pedalo", "hint": "Trapboot"},
-    {"word": "Gokart", "hint": "Kleine racewagen"},
-    {"word": "Bobslee", "hint": "IJsbaan race"},
-    {"word": "Rijtuig", "hint": "Getrokken door paarden"},
-    {"word": "Skilift", "hint": "Stoeltjes omhoog"},
-    {"word": "Fietstaxi", "hint": "Pedalen voor passagier"},
-    {"word": "Cruiseschip", "hint": "Vakantie op zee"},
-    {"word": "Sportwagen", "hint": "Snelle coupé"}
-  ]},
-  {"id": "kleding", "name": "Kleding", "emoji": "👕", "words": [
-    {"word": "T-shirt", "hint": "Korte mouwen"},
-    {"word": "Spijkerbroek", "hint": "Denim broek"},
-    {"word": "Jurk", "hint": "Eendelig kledingstuk"},
-    {"word": "Rok", "hint": "Hangt van de heupen"},
-    {"word": "Blouse", "hint": "Dameshemd"},
-    {"word": "Trui", "hint": "Warm bovenstuk"},
-    {"word": "Vest", "hint": "Mouwloos"},
-    {"word": "Jas", "hint": "Buitenkleding"},
-    {"word": "Regenjas", "hint": "Waterdicht"},
-    {"word": "Pak", "hint": "Colbert en broek"},
-    {"word": "Stropdas", "hint": "Om de hals"},
-    {"word": "Overhemd", "hint": "Knopen voor"},
-    {"word": "Sjaal", "hint": "Om de nek"},
-    {"word": "Muts", "hint": "Hoofdwarmer"},
-    {"word": "Handschoenen", "hint": "Vijf vingers"},
-    {"word": "Sokken", "hint": "Voor de voeten"},
-    {"word": "Pyjama", "hint": "Slaapkleding"},
-    {"word": "Badpak", "hint": "Zwemkleding"},
-    {"word": "Bikini", "hint": "Tweedelig badkleding"},
-    {"word": "Sneakers", "hint": "Sportschoen"},
-    {"word": "Laarzen", "hint": "Hoog schoeisel"},
-    {"word": "Sandalen", "hint": "Open schoenen"},
-    {"word": "Klompen", "hint": "Houten schoenen"},
-    {"word": "Pumps", "hint": "Hoge hakken"},
-    {"word": "Slippers", "hint": "Thuisschoen"},
-    {"word": "Pantoffels", "hint": "Huisschoen"},
-    {"word": "Hoed", "hint": "Met rand"},
-    {"word": "Pet", "hint": "Klep vooraan"},
-    {"word": "Riem", "hint": "Houdt broek op"},
-    {"word": "Shorts", "hint": "Korte broek"},
-    {"word": "Legging", "hint": "Strakke broek"},
-    {"word": "Trainingspak", "hint": "Sportkleding"},
-    {"word": "Hoodie", "hint": "Trui met capuchon"},
-    {"word": "Kimono", "hint": "Japans gewaad"},
-    {"word": "Sari", "hint": "Indiaas gewaad"},
-    {"word": "Kilt", "hint": "Schotse rok"},
-    {"word": "Poncho", "hint": "Doek met gat"},
-    {"word": "Kaftan", "hint": "Lang luchtig gewaad"},
-    {"word": "Smoking", "hint": "Feestpak"},
-    {"word": "Gilet", "hint": "Mouwloos vest"},
-    {"word": "Overall", "hint": "Bovenlijf en broek"},
-    {"word": "Schort", "hint": "Voor keukenwerk"},
-    {"word": "Joggingbroek", "hint": "Sportbroek"},
-    {"word": "Skibroek", "hint": "Winterbroek"},
-    {"word": "Wetsuit", "hint": "Duikpak"},
-    {"word": "Duffelcoat", "hint": "Lange wollen jas"},
-    {"word": "Cape", "hint": "Mantelkleed"},
-    {"word": "Toga", "hint": "Romeins gewaad"},
-    {"word": "Mantel", "hint": "Lange jas"},
-    {"word": "Bolero", "hint": "Kort vestje"},
-    {"word": "Tuniek", "hint": "Lang bovenstuk"},
-    {"word": "Kniekousen", "hint": "Tot de knie"},
-    {"word": "Bretels", "hint": "Over schouders"},
-    {"word": "Vlinderdas", "hint": "Korte strik"},
-    {"word": "Onesie", "hint": "Pak met capuchon"},
-    {"word": "Badjas", "hint": "Na het douchen"},
-    {"word": "Polo", "hint": "Kraagshirt"},
-    {"word": "Haarband", "hint": "Om het hoofd"},
-    {"word": "Oorwarmers", "hint": "Om de oren"},
-    {"word": "Zonnebril", "hint": "Accessoire voor ogen"},
-    {"word": "Spijkerjasje", "hint": "Denim jas"},
-    {"word": "Mouwloze top", "hint": "Schouders bloot"},
-    {"word": "Maillot", "hint": "Wielershirt"},
-    {"word": "Cardigan", "hint": "Vest met knopen"},
-    {"word": "Parka", "hint": "Winterjas capuchon"},
-    {"word": "Windjack", "hint": "Lichte jas"},
-    {"word": "Bodywarmer", "hint": "Mouwloos winterjack"},
-    {"word": "Trenchcoat", "hint": "Lange regenjas"},
-    {"word": "Blazer", "hint": "Colbertjasje"},
-    {"word": "Hemdje", "hint": "Onderhemd"},
-    {"word": "Boxershort", "hint": "Ondergoed"},
-    {"word": "Panty", "hint": "Dunne kousenbroek"},
-    {"word": "Overjas", "hint": "Winterjas"},
-    {"word": "Corset", "hint": "Strak lijfje"},
-    {"word": "Kniebroek", "hint": "Tot de knie"}
-  ]},
-  {"id": "hobbys", "name": "Hobby's", "emoji": "🎨", "words": [
-    {"word": "Tuinieren", "hint": "Planten kweken"},
-    {"word": "Breien", "hint": "Naalden en wol"},
-    {"word": "Haken", "hint": "Garen met haaknaald"},
-    {"word": "Schilderen", "hint": "Verf op doek"},
-    {"word": "Fotograferen", "hint": "Beelden vangen"},
-    {"word": "Koken", "hint": "In de keuken"},
-    {"word": "Bakken", "hint": "Taart en brood"},
-    {"word": "Lezen", "hint": "Verhalen op papier"},
-    {"word": "Puzzelen", "hint": "Stukjes passen"},
-    {"word": "Schaken", "hint": "Zwart-wit bord"},
-    {"word": "Bordspelen", "hint": "Speelavond"},
-    {"word": "Kaarten", "hint": "Troef en harten"},
-    {"word": "Vissen", "hint": "Hengel en water"},
-    {"word": "Wandelen", "hint": "Stevig stappen"},
-    {"word": "Zwemmen", "hint": "Baantjes trekken"},
-    {"word": "Yoga", "hint": "Houdingen en ademhaling"},
-    {"word": "Pilates", "hint": "Core-training"},
-    {"word": "Dansen", "hint": "Bewegen op muziek"},
-    {"word": "Zingen", "hint": "Koor of karaoke"},
-    {"word": "Tekenen", "hint": "Potlood op papier"},
-    {"word": "Beeldhouwen", "hint": "Steen bewerken"},
-    {"word": "Keramiek", "hint": "Klei draaien"},
-    {"word": "Modelbouw", "hint": "Kleine bouwwerken"},
-    {"word": "Knutselen", "hint": "Papier, lijm en schaar"},
-    {"word": "Origami", "hint": "Vouwen zonder knippen"},
-    {"word": "Scrapbooking", "hint": "Foto's in albums"},
-    {"word": "Vogelspotten", "hint": "Verrekijker in het bos"},
-    {"word": "Sterrenkijken", "hint": "Telescoop naar de hemel"},
-    {"word": "Geocaching", "hint": "Schatten zoeken met GPS"},
-    {"word": "Paardrijden", "hint": "Hoefgetrappel"},
-    {"word": "Klimmen", "hint": "Wand omhoog"},
-    {"word": "Duiken", "hint": "Onder water"},
-    {"word": "Surfen", "hint": "Golf pakken"},
-    {"word": "Skiën", "hint": "Lange latten"},
-    {"word": "Schaatsen", "hint": "Op het ijs"},
-    {"word": "Bowlen", "hint": "Kegels omver"},
-    {"word": "Darten", "hint": "Pijltjes gooien"},
-    {"word": "Biljarten", "hint": "Ballen stoten"},
-    {"word": "Golfen", "hint": "Bal in de hole"},
-    {"word": "Tennis", "hint": "Racket en net"},
-    {"word": "Toneelspelen", "hint": "Op de planken"},
-    {"word": "Improvisatie", "hint": "Zonder script"},
-    {"word": "Gamen", "hint": "Joystick"},
-    {"word": "Filmen", "hint": "Video's maken"},
-    {"word": "Podcasten", "hint": "Praten voor microfoon"},
-    {"word": "Bloggen", "hint": "Online dagboek"},
-    {"word": "Dagboek", "hint": "Dagelijks schrijven"},
-    {"word": "Kleurboek", "hint": "Volwassen kleuren"},
-    {"word": "Quilten", "hint": "Lapjes naaien"},
-    {"word": "Borduren", "hint": "Steken op stof"},
-    {"word": "Macramé", "hint": "Knopen en touwen"},
-    {"word": "Vilten", "hint": "Wol en water"},
-    {"word": "Kaarsen maken", "hint": "Was en pit"},
-    {"word": "Zeep maken", "hint": "Schoonmaakproduct"},
-    {"word": "Imkeren", "hint": "Bijen houden"},
-    {"word": "Aquarium", "hint": "Vissen in glas"},
-    {"word": "Duivensport", "hint": "Postduiven"},
-    {"word": "Sudoku", "hint": "Cijfers in vakjes"},
-    {"word": "Kwartetten", "hint": "Kaartspel met vier"},
-    {"word": "Pokeren", "hint": "Fiches en bluf"},
-    {"word": "Bridgen", "hint": "Vier spelers, bieden"},
-    {"word": "Mandala", "hint": "Cirkelpatroon"},
-    {"word": "Houtbewerken", "hint": "Zagen en schuren"},
-    {"word": "Timmeren", "hint": "Hamer en spijkers"},
-    {"word": "Naaien", "hint": "Stof en draad"},
-    {"word": "Hardlopen", "hint": "Conditie opbouwen"},
-    {"word": "Kickboksen", "hint": "Vechtsport met benen"},
-    {"word": "Judo", "hint": "Gooien en worstelen"},
-    {"word": "Karate", "hint": "Vechtsport met gordel"},
-    {"word": "Tai chi", "hint": "Langzame bewegingen"},
-    {"word": "Padel", "hint": "Tennis tegen wanden"},
-    {"word": "Squash", "hint": "Racket en muur"},
-    {"word": "Badminton", "hint": "Shuttle over net"},
-    {"word": "Basketbal", "hint": "Ballen in de mand"},
-    {"word": "Voetballen", "hint": "Ploeg en doel"}
-  ]},
-  {"id": "feest", "name": "Feestdagen & Feest", "emoji": "🎉", "words": [
-    {"word": "Sinterklaas", "hint": "Goedheiligman"},
-    {"word": "Koningsdag", "hint": "Oranjefeest"},
-    {"word": "Carnaval", "hint": "Optochten in februari"},
-    {"word": "Kerstmis", "hint": "Dennenboom en cadeaus"},
-    {"word": "Pasen", "hint": "Eieren zoeken"},
-    {"word": "Halloween", "hint": "Pompoenen"},
-    {"word": "Nieuwjaar", "hint": "Knallen om middernacht"},
-    {"word": "Oud en Nieuw", "hint": "Vuurwerk om middernacht"},
-    {"word": "Valentijnsdag", "hint": "Rode rozen"},
-    {"word": "Moederdag", "hint": "Bloemen voor mama"},
-    {"word": "Vaderdag", "hint": "Cadeau voor pa"},
-    {"word": "Sint-Maarten", "hint": "Lampionnen"},
-    {"word": "Dodenherdenking", "hint": "Twee minuten stilte"},
-    {"word": "Bevrijdingsdag", "hint": "Vrijheidsfeest"},
-    {"word": "Hemelvaart", "hint": "Veertig dagen na Pasen"},
-    {"word": "Pinksteren", "hint": "Vijftig dagen na Pasen"},
-    {"word": "Driekoningen", "hint": "Ster en wijzen"},
-    {"word": "Dia de los Muertos", "hint": "Suikerschedels"},
-    {"word": "Divali", "hint": "Lichtjesfeest"},
-    {"word": "Chanoeka", "hint": "Acht kaarsen"},
-    {"word": "Ramadan", "hint": "Vasten overdag"},
-    {"word": "Eid", "hint": "Suikerfeest"},
-    {"word": "Kwanzaa", "hint": "Zeven dagen"},
-    {"word": "Chinees Nieuwjaar", "hint": "Rode lampionnen"},
-    {"word": "Verjaardag", "hint": "Taart met kaarsjes"},
-    {"word": "Bruiloft", "hint": "Ja-woord"},
-    {"word": "Doopfeest", "hint": "Kerkelijke wijding"},
-    {"word": "Jubileum", "hint": "Ronde jaartelling"},
-    {"word": "Vrijgezellenfeest", "hint": "Bruidegom op stap"},
-    {"word": "Kinderfeestje", "hint": "Spelletjes en zakjes"},
-    {"word": "Barbecue", "hint": "Vlees op rooster"},
-    {"word": "Housewarming", "hint": "Nieuwe woning"},
-    {"word": "Afscheidsfeest", "hint": "Borrel na werk"},
-    {"word": "Babyshower", "hint": "Voor aanstaande moeder"},
-    {"word": "Gender reveal", "hint": "Roze of blauw"},
-    {"word": "Sweet sixteen", "hint": "Zestiende verjaardag"},
-    {"word": "Bal", "hint": "Jurken en dansen"},
-    {"word": "Kermis", "hint": "Draaimolen en suikerspin"},
-    {"word": "Kerstdiner", "hint": "Gezellig tafelen"},
-    {"word": "Paasbrunch", "hint": "Ochtend met eieren"},
-    {"word": "Kerstmarkt", "hint": "Glühwein en lichtjes"},
-    {"word": "Festival", "hint": "Muziek en tenten"},
-    {"word": "Oktoberfest", "hint": "Bierfeest in Beieren"},
-    {"word": "Mardi Gras", "hint": "Parades in New Orleans"},
-    {"word": "Jaarmarkt", "hint": "Kraampjes op plein"},
-    {"word": "Kroning", "hint": "Kroon op het hoofd"},
-    {"word": "Huwelijksverjaardag", "hint": "Jaarlijks ja-woord"},
-    {"word": "Pensioenfeest", "hint": "Vrij van werk"},
-    {"word": "Sinterklaasintocht", "hint": "Stoomboot en paard"},
-    {"word": "Kerstavond", "hint": "Avond voor eerste kerstdag"},
-    {"word": "Oudejaarsavond", "hint": "Oliebollen en vuurwerk"},
-    {"word": "Oliebollen", "hint": "Met poedersuiker"},
-    {"word": "Vastenavond", "hint": "Pannenkoeken en verkleden"},
-    {"word": "Goede Vrijdag", "hint": "Vrijdag voor Pasen"},
-    {"word": "Paasmaandag", "hint": "Dag na Pasen"},
-    {"word": "Allerheiligen", "hint": "Kaarsjes op graven"},
-    {"word": "Allerzielen", "hint": "Dag na Allerheiligen"},
-    {"word": "Sint-Jansdag", "hint": "Vuurfeest in juni"},
-    {"word": "Trouwdag", "hint": "Jaarlijks ja-woord"},
-    {"word": "Luilak", "hint": "Jonge mensen wekken"},
-    {"word": "Bloemencorso", "hint": "Bloemenwagens Bollenstreek"},
-    {"word": "Lentefeest", "hint": "Bloesem en zon"},
-    {"word": "Oogstfeest", "hint": "Dank voor opbrengst"},
-    {"word": "Zomerfeest", "hint": "Tuinfeest met vlaggen"},
-    {"word": "Vuurwerk", "hint": "Knallende lichtshow"},
-    {"word": "Kerstboom", "hint": "Versierde groene plant"},
-    {"word": "Kerststal", "hint": "Herder bij kribbe"},
-    {"word": "Paasontbijt", "hint": "Brood en eieren"},
-    {"word": "Paasvuur", "hint": "Vuur op heuvel"},
-    {"word": "Jaarwisseling", "hint": "Begin nieuw jaar"},
-    {"word": "Nieuwjaarsreceptie", "hint": "Toost met collega's"},
-    {"word": "Reünie", "hint": "Oud klasgenoten"},
-    {"word": "Verlovingsfeest", "hint": "Diamanten ring"},
-    {"word": "Sint-Lucia", "hint": "Lichtjes op het hoofd"}
-  ]},
-  {"id": "fantasie", "name": "Fantasie & Sprookjes", "emoji": "🧙", "words": [
-    {"word": "Harry Potter", "hint": "Tovenaarsschool"},
-    {"word": "Assepoester", "hint": "Glazen muiltje"},
-    {"word": "Sneeuwwitje", "hint": "Zeven dwergen"},
-    {"word": "Doornroosje", "hint": "Honderd jaar slaap"},
-    {"word": "Roodkapje", "hint": "Rood jasje"},
-    {"word": "Hans en Grietje", "hint": "Snoephuisje"},
-    {"word": "Rapunzel", "hint": "Lange haren"},
-    {"word": "Repelsteeltje", "hint": "Stro in goud"},
-    {"word": "Pinokkio", "hint": "Houten jongen"},
-    {"word": "Klein Duimpje", "hint": "Ter grootte van een duim"},
-    {"word": "Het lelijke eendje", "hint": "Zwaan in wording"},
-    {"word": "De Gelaarsde Kat", "hint": "Kat met laarzen"},
-    {"word": "Zeemeermin", "hint": "Halve vis"},
-    {"word": "Alice in Wonderland", "hint": "Konijnenhol"},
-    {"word": "Peter Pan", "hint": "Nooit volwassen"},
-    {"word": "Tinkerbell", "hint": "Kleine fee"},
-    {"word": "Hobbit", "hint": "Klein voetvolk"},
-    {"word": "Gandalf", "hint": "Grijze tovenaar"},
-    {"word": "Frodo", "hint": "Ringdrager"},
-    {"word": "Sauron", "hint": "Donkere heer"},
-    {"word": "Dracula", "hint": "Transsylvanische graaf"},
-    {"word": "Frankenstein", "hint": "Monstermaker"},
-    {"word": "Merlijn", "hint": "Koning Arthurs tovenaar"},
-    {"word": "Excalibur", "hint": "Zwaard in steen"},
-    {"word": "Draak", "hint": "Vuurspuwer"},
-    {"word": "Eenhoorn", "hint": "Met één hoorn"},
-    {"word": "Griffioen", "hint": "Leeuw met vleugels"},
-    {"word": "Centaur", "hint": "Paardmens"},
-    {"word": "Sfinx", "hint": "Raadsels in Egypte"},
-    {"word": "Kraken", "hint": "Zeemonster"},
-    {"word": "Yeti", "hint": "Sneeuwmens"},
-    {"word": "Trol", "hint": "Bruggenwachter"},
-    {"word": "Elfje", "hint": "Puntige oren"},
-    {"word": "Kabouter", "hint": "Tuinbewoner"},
-    {"word": "Heks", "hint": "Bezemsteel"},
-    {"word": "Weerwolf", "hint": "Volle maan"},
-    {"word": "Vampier", "hint": "Bloeddrinker"},
-    {"word": "Zombie", "hint": "Hersenhonger"},
-    {"word": "Geest", "hint": "Doorzichtig wezen"},
-    {"word": "Reus", "hint": "Groot met knuppel"},
-    {"word": "Fee", "hint": "Toverstaf"},
-    {"word": "Tovenaar", "hint": "Staf en hoed"},
-    {"word": "Sirene", "hint": "Lokzang op zee"},
-    {"word": "Pippi Langkous", "hint": "Sterkste meisje"},
-    {"word": "Winnie de Poeh", "hint": "Honingbeer"},
-    {"word": "Gruffalo", "hint": "Griezelbeest"},
-    {"word": "Narnia", "hint": "Kleerkast als deur"},
-    {"word": "Ali Baba", "hint": "Veertig rovers"},
-    {"word": "Aladdin", "hint": "Wensenlamp"},
-    {"word": "Sindbad", "hint": "Zeeman op avontuur"},
-    {"word": "Koning Midas", "hint": "Alles wordt goud"},
-    {"word": "Klaas Vaak", "hint": "Zandmannetje"},
-    {"word": "Ridder", "hint": "Harnas en lans"},
-    {"word": "Prins Charmant", "hint": "Betoverende prins"},
-    {"word": "Heidi", "hint": "Bergmeisje"},
-    {"word": "Gulliver", "hint": "Reiziger bij reuzen"},
-    {"word": "Robin Hood", "hint": "Boogschutter in bos"},
-    {"word": "Goblin", "hint": "Klein groen wezen"},
-    {"word": "Ork", "hint": "Krijger uit Midden-aarde"},
-    {"word": "Kerberos", "hint": "Driekoppige hond"},
-    {"word": "Medusa", "hint": "Slangenhaar"},
-    {"word": "Pegasus", "hint": "Gevleugeld paard"},
-    {"word": "Minotaurus", "hint": "Stiermens"},
-    {"word": "Cycloop", "hint": "Eén oog"},
-    {"word": "Kikkerkoning", "hint": "Prins als kikker"},
-    {"word": "Kapitein Haak", "hint": "Piraat met haak"},
-    {"word": "Atlantis", "hint": "Verzonken stad"},
-    {"word": "Avalon", "hint": "Eiland van Arthur"},
-    {"word": "Toverschool", "hint": "Leerlingen met staf"},
-    {"word": "Dwerg", "hint": "Kleine mijnwerker"},
-    {"word": "Nachtmerrie", "hint": "Enge droom"},
-    {"word": "Spookkasteel", "hint": "Griezelig slot"},
-    {"word": "Magiër", "hint": "Wijze man"},
-    {"word": "Kristalbol", "hint": "Waarzeggerij"},
-    {"word": "Toverspreuk", "hint": "Woorden met kracht"}
-  ]}
+ {
+  "id": "films",
+  "name": "Films & Series",
+  "emoji": "🎬",
+  "words": [
+   {
+    "word": "Titanic",
+    "hint": "Groot schip"
+   },
+   {
+    "word": "Avatar",
+    "hint": "Ruimtemaan"
+   },
+   {
+    "word": "Frozen",
+    "hint": "Noors sprookje"
+   },
+   {
+    "word": "Shrek",
+    "hint": "Mopperende held"
+   },
+   {
+    "word": "The Matrix",
+    "hint": "Zonnebril"
+   },
+   {
+    "word": "Jaws",
+    "hint": "Strandhorror"
+   },
+   {
+    "word": "Gladiator",
+    "hint": "Keizer"
+   },
+   {
+    "word": "Inception",
+    "hint": "Dieper"
+   },
+   {
+    "word": "Interstellar",
+    "hint": "Wormgat"
+   },
+   {
+    "word": "Friends",
+    "hint": "Vriendengroep"
+   },
+   {
+    "word": "Game of Thrones",
+    "hint": "Fantasy-serie"
+   },
+   {
+    "word": "Breaking Bad",
+    "hint": "Docent"
+   },
+   {
+    "word": "Squid Game",
+    "hint": "Zuid-Koreaanse thriller"
+   },
+   {
+    "word": "Stranger Things",
+    "hint": "Jaren tachtig"
+   },
+   {
+    "word": "De Leeuwenkoning",
+    "hint": "Afrikaanse savanne"
+   },
+   {
+    "word": "Toy Story",
+    "hint": "Pixar speelgoed"
+   },
+   {
+    "word": "Finding Nemo",
+    "hint": "Zoektocht"
+   },
+   {
+    "word": "Star Wars",
+    "hint": "Galactisch"
+   },
+   {
+    "word": "Star Trek",
+    "hint": "Verkenning"
+   },
+   {
+    "word": "Pulp Fiction",
+    "hint": "Tarantino"
+   },
+   {
+    "word": "Die Hard",
+    "hint": "Gijzeling"
+   },
+   {
+    "word": "Jurassic Park",
+    "hint": "Genetica"
+   },
+   {
+    "word": "De Peetvader",
+    "hint": "Italiaanse maffia"
+   },
+   {
+    "word": "Forrest Gump",
+    "hint": "Bankje"
+   },
+   {
+    "word": "Casablanca",
+    "hint": "Klassieker"
+   },
+   {
+    "word": "Ghostbusters",
+    "hint": "Paranormaal"
+   },
+   {
+    "word": "Home Alone",
+    "hint": "Kerstkomedie"
+   },
+   {
+    "word": "Mamma Mia",
+    "hint": "Griekse eilanden"
+   },
+   {
+    "word": "Grease",
+    "hint": "Jaren vijftig musical"
+   },
+   {
+    "word": "Dirty Dancing",
+    "hint": "Zomervakantie"
+   },
+   {
+    "word": "Notting Hill",
+    "hint": "Engelse romcom"
+   },
+   {
+    "word": "Love Actually",
+    "hint": "Meerdere verhalen"
+   },
+   {
+    "word": "Bridget Jones",
+    "hint": "Dagboek"
+   },
+   {
+    "word": "Ocean's Eleven",
+    "hint": "Gokstad"
+   },
+   {
+    "word": "Top Gun",
+    "hint": "Marine"
+   },
+   {
+    "word": "Mission Impossible",
+    "hint": "Spionage"
+   },
+   {
+    "word": "James Bond",
+    "hint": "Britse geheime dienst"
+   },
+   {
+    "word": "Indiana Jones",
+    "hint": "Avontuurlijk"
+   },
+   {
+    "word": "Back to the Future",
+    "hint": "Klokkentoren"
+   },
+   {
+    "word": "Pirates of the Caribbean",
+    "hint": "Vloek"
+   },
+   {
+    "word": "Lord of the Rings",
+    "hint": "Epische trilogie"
+   },
+   {
+    "word": "Mary Poppins",
+    "hint": "Gouvernante"
+   },
+   {
+    "word": "The Sound of Music",
+    "hint": "Oude musical"
+   },
+   {
+    "word": "Wall-E",
+    "hint": "Toekomstige aarde"
+   },
+   {
+    "word": "Up",
+    "hint": "Ballonnen en huis"
+   },
+   {
+    "word": "Cars",
+    "hint": "Snelweg"
+   },
+   {
+    "word": "Madagascar",
+    "hint": "Pinguïns"
+   },
+   {
+    "word": "Ice Age",
+    "hint": "Prehistorie"
+   },
+   {
+    "word": "Despicable Me",
+    "hint": "Schurk met kinderen"
+   },
+   {
+    "word": "Spider-Man",
+    "hint": "Tienerheld"
+   },
+   {
+    "word": "Batman",
+    "hint": "Donkere held"
+   },
+   {
+    "word": "Superman",
+    "hint": "Krypton"
+   },
+   {
+    "word": "Iron Man",
+    "hint": "Miljardair in pak"
+   },
+   {
+    "word": "Black Panther",
+    "hint": "Koninklijke held"
+   },
+   {
+    "word": "Thor",
+    "hint": "Goden"
+   },
+   {
+    "word": "The Hunger Games",
+    "hint": "Jeugdthriller"
+   },
+   {
+    "word": "Twilight",
+    "hint": "Forks"
+   },
+   {
+    "word": "Matilda",
+    "hint": "Boeken"
+   },
+   {
+    "word": "The Office",
+    "hint": "Paperclip"
+   },
+   {
+    "word": "Seinfeld",
+    "hint": "Show over niets"
+   },
+   {
+    "word": "Sherlock",
+    "hint": "Modern speuren"
+   },
+   {
+    "word": "Dexter",
+    "hint": "Donker"
+   },
+   {
+    "word": "Narcos",
+    "hint": "Zuid-Amerikaans"
+   },
+   {
+    "word": "Peaky Blinders",
+    "hint": "Naoorlogs"
+   },
+   {
+    "word": "The Crown",
+    "hint": "Koninklijk drama"
+   },
+   {
+    "word": "Bridgerton",
+    "hint": "Historisch drama"
+   },
+   {
+    "word": "Het Huis van Papier",
+    "hint": "Kostuums"
+   },
+   {
+    "word": "Heartstopper",
+    "hint": "Tienerromance"
+   },
+   {
+    "word": "Ted Lasso",
+    "hint": "Sportkomedie"
+   },
+   {
+    "word": "Succession",
+    "hint": "Familiedrama"
+   },
+   {
+    "word": "Bad Boys",
+    "hint": "Politieduo"
+   },
+   {
+    "word": "Dr. House",
+    "hint": "Medisch raadsel"
+   },
+   {
+    "word": "Grey's Anatomy",
+    "hint": "Ziekenhuisserie"
+   },
+   {
+    "word": "Baywatch",
+    "hint": "Slow motion"
+   },
+   {
+    "word": "Op Hoop van Zegen",
+    "hint": "Nederlandse soap"
+   },
+   {
+    "word": "Goede Tijden, Slechte Tijden",
+    "hint": "Lange soap"
+   },
+   {
+    "word": "Bassie en Adriaan",
+    "hint": "Kinderserie uit Nederland"
+   },
+   {
+    "word": "Schindler's List",
+    "hint": "Oorlogsdrama"
+   },
+   {
+    "word": "The Shawshank Redemption",
+    "hint": "Lange vriendschap"
+   },
+   {
+    "word": "Fight Club",
+    "hint": "Ondergronds"
+   },
+   {
+    "word": "Se7en",
+    "hint": "Fincher"
+   },
+   {
+    "word": "The Silence of the Lambs",
+    "hint": "FBI-thriller"
+   },
+   {
+    "word": "Taxi Driver",
+    "hint": "Nachtelijke stad"
+   },
+   {
+    "word": "Rocky",
+    "hint": "Underdog"
+   },
+   {
+    "word": "The Terminator",
+    "hint": "Sciencefiction"
+   },
+   {
+    "word": "Alien",
+    "hint": "Ruimtehorror"
+   },
+   {
+    "word": "Predator",
+    "hint": "Jungle"
+   },
+   {
+    "word": "Ghost",
+    "hint": "Spookliefde"
+   },
+   {
+    "word": "Pretty Woman",
+    "hint": "Hotelromantiek"
+   },
+   {
+    "word": "Aladdin",
+    "hint": "Woestijnsprookje"
+   },
+   {
+    "word": "The Little Mermaid",
+    "hint": "Onderwaterzang"
+   },
+   {
+    "word": "Beauty and the Beast",
+    "hint": "Betovering"
+   },
+   {
+    "word": "Cinderella",
+    "hint": "Middernacht"
+   },
+   {
+    "word": "Snow White",
+    "hint": "Klassiek sprookje"
+   },
+   {
+    "word": "Pinocchio",
+    "hint": "Italiaans sprookje"
+   },
+   {
+    "word": "Bambi",
+    "hint": "Bosdier"
+   },
+   {
+    "word": "Dumbo",
+    "hint": "Vliegend oor"
+   },
+   {
+    "word": "Moana",
+    "hint": "Oceaan"
+   },
+   {
+    "word": "Encanto",
+    "hint": "Familiemagie"
+   },
+   {
+    "word": "Tangled",
+    "hint": "Toren"
+   },
+   {
+    "word": "Coco",
+    "hint": "Mexicaans feest"
+   },
+   {
+    "word": "Inside Out",
+    "hint": "Brein"
+   },
+   {
+    "word": "Monsters, Inc.",
+    "hint": "Schrikkracht"
+   },
+   {
+    "word": "The Incredibles",
+    "hint": "Superfamilie"
+   },
+   {
+    "word": "Ratatouille",
+    "hint": "Keuken"
+   },
+   {
+    "word": "Brave",
+    "hint": "Rood haar"
+   },
+   {
+    "word": "Zootopia",
+    "hint": "Dierenmetropool"
+   },
+   {
+    "word": "Kung Fu Panda",
+    "hint": "Reus met zwart-wit"
+   },
+   {
+    "word": "Megamind",
+    "hint": "Superschurk"
+   },
+   {
+    "word": "Minions",
+    "hint": "Dienaars"
+   },
+   {
+    "word": "Paddington",
+    "hint": "Bruine beer"
+   },
+   {
+    "word": "Harry Potter",
+    "hint": "Jongenstovenaar"
+   },
+   {
+    "word": "The Mummy",
+    "hint": "Oude vloek"
+   },
+   {
+    "word": "Lara Croft",
+    "hint": "Avonturiere"
+   },
+   {
+    "word": "Men in Black",
+    "hint": "Geheime dienst"
+   },
+   {
+    "word": "Independence Day",
+    "hint": "Vuurwerk"
+   },
+   {
+    "word": "Armageddon",
+    "hint": "Wereldeinde"
+   },
+   {
+    "word": "Twister",
+    "hint": "Windhoos"
+   },
+   {
+    "word": "Speed",
+    "hint": "Explosief"
+   },
+   {
+    "word": "Wall Street",
+    "hint": "Hebzucht"
+   },
+   {
+    "word": "Scarface",
+    "hint": "Gangsterklassieker"
+   },
+   {
+    "word": "Goodfellas",
+    "hint": "Scorsese"
+   },
+   {
+    "word": "The Departed",
+    "hint": "Undercover"
+   },
+   {
+    "word": "Heat",
+    "hint": "Politie en boeven"
+   },
+   {
+    "word": "Mrs. Doubtfire",
+    "hint": "Komisch verkleed"
+   },
+   {
+    "word": "Sleepless in Seattle",
+    "hint": "Radio"
+   },
+   {
+    "word": "When Harry Met Sally",
+    "hint": "Vriendschap en liefde"
+   },
+   {
+    "word": "Tootsie",
+    "hint": "Travestie"
+   },
+   {
+    "word": "Life of Brian",
+    "hint": "Britse komedie"
+   },
+   {
+    "word": "Airplane!",
+    "hint": "Parodie"
+   },
+   {
+    "word": "Ferris Bueller's Day Off",
+    "hint": "Spijbelen"
+   },
+   {
+    "word": "The Breakfast Club",
+    "hint": "Schoolgong"
+   },
+   {
+    "word": "Footloose",
+    "hint": "Verboden dansen"
+   },
+   {
+    "word": "Flashdance",
+    "hint": "Lasser"
+   },
+   {
+    "word": "Saturday Night Fever",
+    "hint": "Jaren zeventig"
+   },
+   {
+    "word": "Fame",
+    "hint": "Talentenschool"
+   },
+   {
+    "word": "Gremlins",
+    "hint": "Kleine monsters"
+   },
+   {
+    "word": "The Goonies",
+    "hint": "Schatzkaart"
+   },
+   {
+    "word": "E.T.",
+    "hint": "Vriendschap"
+   },
+   {
+    "word": "Poltergeist",
+    "hint": "Tv-spoken"
+   },
+   {
+    "word": "The Shining",
+    "hint": "Winter"
+   },
+   {
+    "word": "Psycho",
+    "hint": "Hitchcock"
+   },
+   {
+    "word": "Halloween",
+    "hint": "Oktober"
+   },
+   {
+    "word": "Scream",
+    "hint": "Masker"
+   },
+   {
+    "word": "It",
+    "hint": "Kermis"
+   },
+   {
+    "word": "Saw",
+    "hint": "Puzzel"
+   },
+   {
+    "word": "The Ring",
+    "hint": "Dvd"
+   },
+   {
+    "word": "Get Out",
+    "hint": "Satire"
+   },
+   {
+    "word": "Jumanji",
+    "hint": "Spel"
+   },
+   {
+    "word": "Hook",
+    "hint": "Kapitein"
+   },
+   {
+    "word": "Peter Pan",
+    "hint": "Vliegen"
+   },
+   {
+    "word": "The Parent Trap",
+    "hint": "Zomerkamp"
+   },
+   {
+    "word": "Rain Man",
+    "hint": "Broers"
+   },
+   {
+    "word": "Gone with the Wind",
+    "hint": "Zuidelijk"
+   },
+   {
+    "word": "Doctor Zhivago",
+    "hint": "Revolutie"
+   },
+   {
+    "word": "Lawrence of Arabia",
+    "hint": "Engelse officier"
+   },
+   {
+    "word": "Ben-Hur",
+    "hint": "Wagenrace"
+   },
+   {
+    "word": "Spartacus",
+    "hint": "Opstand"
+   },
+   {
+    "word": "300",
+    "hint": "Krijgers"
+   },
+   {
+    "word": "Troy",
+    "hint": "Homerus"
+   },
+   {
+    "word": "Braveheart",
+    "hint": "Vrijheidsstrijd"
+   },
+   {
+    "word": "The Revenant",
+    "hint": "Overleving"
+   },
+   {
+    "word": "The Wolf of Wall Street",
+    "hint": "Excessen"
+   },
+   {
+    "word": "Joker",
+    "hint": "Komiek"
+   },
+   {
+    "word": "The Dark Knight",
+    "hint": "Gotham"
+   },
+   {
+    "word": "The Avengers",
+    "hint": "Superteam"
+   },
+   {
+    "word": "Captain America",
+    "hint": "Oorlogsheld"
+   },
+   {
+    "word": "Guardians of the Galaxy",
+    "hint": "Ruimtebende"
+   },
+   {
+    "word": "Deadpool",
+    "hint": "Antiheld"
+   },
+   {
+    "word": "Logan",
+    "hint": "Mutant"
+   },
+   {
+    "word": "X-Men",
+    "hint": "Helden met krachten"
+   },
+   {
+    "word": "Wonder Woman",
+    "hint": "Vrouwelijke held"
+   },
+   {
+    "word": "Aquaman",
+    "hint": "Zeeheld"
+   },
+   {
+    "word": "The Lego Movie",
+    "hint": "Bouwen"
+   },
+   {
+    "word": "Ant-Man",
+    "hint": "Piepklein"
+   },
+   {
+    "word": "Doctor Strange",
+    "hint": "Spreuken"
+   },
+   {
+    "word": "Gravity",
+    "hint": "Ruimtewandeling"
+   },
+   {
+    "word": "The Martian",
+    "hint": "Rood"
+   },
+   {
+    "word": "Arrival",
+    "hint": "Communicatie"
+   },
+   {
+    "word": "Blade Runner",
+    "hint": "Dystopie"
+   },
+   {
+    "word": "Dune",
+    "hint": "Zandplaneet"
+   },
+   {
+    "word": "Oppenheimer",
+    "hint": "Biografie"
+   },
+   {
+    "word": "Barbie",
+    "hint": "Pop"
+   },
+   {
+    "word": "Mad Max",
+    "hint": "Post-apocalyps"
+   },
+   {
+    "word": "The Pianist",
+    "hint": "Polen"
+   },
+   {
+    "word": "Amélie",
+    "hint": "Kleine dingen"
+   },
+   {
+    "word": "The Intouchables",
+    "hint": "Franse komedie"
+   },
+   {
+    "word": "La La Land",
+    "hint": "Los Angeles"
+   },
+   {
+    "word": "Whiplash",
+    "hint": "Muzikaal drama"
+   },
+   {
+    "word": "Parasite",
+    "hint": "Klassenverschil"
+   },
+   {
+    "word": "Crouching Tiger, Hidden Dragon",
+    "hint": "Vechtfilm"
+   },
+   {
+    "word": "Life Is Beautiful",
+    "hint": "Komedie oorlog"
+   },
+   {
+    "word": "Cinema Paradiso",
+    "hint": "Projector"
+   },
+   {
+    "word": "Bicycle Thieves",
+    "hint": "Neorealisme"
+   },
+   {
+    "word": "Nosferatu",
+    "hint": "Stomme film"
+   },
+   {
+    "word": "Metropolis",
+    "hint": "Expressionisme"
+   },
+   {
+    "word": "Kill Bill",
+    "hint": "Bruid"
+   },
+   {
+    "word": "Django Unchained",
+    "hint": "Western"
+   },
+   {
+    "word": "Inglourious Basterds",
+    "hint": "Oorlogsfilm"
+   },
+   {
+    "word": "Reservoir Dogs",
+    "hint": "Diamantroof"
+   },
+   {
+    "word": "Once Upon a Time in Hollywood",
+    "hint": "Jaren zestig"
+   },
+   {
+    "word": "Lost in Translation",
+    "hint": "Hotel"
+   },
+   {
+    "word": "Eternal Sunshine of the Spotless Mind",
+    "hint": "Vergeten"
+   },
+   {
+    "word": "Her",
+    "hint": "Software"
+   },
+   {
+    "word": "Fargo",
+    "hint": "Koude staat"
+   },
+   {
+    "word": "The Big Lebowski",
+    "hint": "Cohen"
+   },
+   {
+    "word": "No Country for Old Men",
+    "hint": "Westers"
+   },
+   {
+    "word": "Shutter Island",
+    "hint": "Gekkenhuis"
+   },
+   {
+    "word": "Memento",
+    "hint": "Vergeetachtig"
+   },
+   {
+    "word": "The Prestige",
+    "hint": "Tovenaar"
+   },
+   {
+    "word": "Dunkirk",
+    "hint": "Zeeslag"
+   },
+   {
+    "word": "Hacksaw Ridge",
+    "hint": "Dapper"
+   },
+   {
+    "word": "Argo",
+    "hint": "Geheime operatie"
+   },
+   {
+    "word": "The Hangover",
+    "hint": "Kater"
+   },
+   {
+    "word": "Superbad",
+    "hint": "Tieners"
+   },
+   {
+    "word": "Anchorman",
+    "hint": "Nieuwsploeg"
+   },
+   {
+    "word": "Bridesmaids",
+    "hint": "Vriendinnen"
+   },
+   {
+    "word": "Mean Girls",
+    "hint": "Middelbare school"
+   },
+   {
+    "word": "Clueless",
+    "hint": "Tienerkomedie"
+   },
+   {
+    "word": "Legally Blonde",
+    "hint": "Roze"
+   },
+   {
+    "word": "The Devil Wears Prada",
+    "hint": "Modebladen"
+   },
+   {
+    "word": "Sex and the City",
+    "hint": "Serie"
+   },
+   {
+    "word": "Pretty in Pink",
+    "hint": "Tienerdrama"
+   },
+   {
+    "word": "Moulin Rouge",
+    "hint": "Musical"
+   },
+   {
+    "word": "Chicago",
+    "hint": "Showgirls"
+   },
+   {
+    "word": "Les Misérables",
+    "hint": "Franse revolutie"
+   },
+   {
+    "word": "Cats",
+    "hint": "Pluizig"
+   },
+   {
+    "word": "Wicked",
+    "hint": "Spreuk"
+   },
+   {
+    "word": "The Greatest Showman",
+    "hint": "Circus"
+   },
+   {
+    "word": "Bohemian Rhapsody",
+    "hint": "Zanger"
+   },
+   {
+    "word": "Rocketman",
+    "hint": "Biopic"
+   },
+   {
+    "word": "Elvis",
+    "hint": "Rock-biopic"
+   },
+   {
+    "word": "Walk the Line",
+    "hint": "Countryzanger"
+   },
+   {
+    "word": "Ray",
+    "hint": "Muzikant"
+   },
+   {
+    "word": "Lost",
+    "hint": "Mysterie"
+   },
+   {
+    "word": "Prison Break",
+    "hint": "Tatoeage"
+   },
+   {
+    "word": "24",
+    "hint": "Terreur"
+   },
+   {
+    "word": "The Sopranos",
+    "hint": "Therapie"
+   },
+   {
+    "word": "The Wire",
+    "hint": "Baltimore"
+   },
+   {
+    "word": "Mad Men",
+    "hint": "Reclame"
+   },
+   {
+    "word": "Westworld",
+    "hint": "Pretpark"
+   },
+   {
+    "word": "The Walking Dead",
+    "hint": "Apocalyps"
+   },
+   {
+    "word": "Vikings",
+    "hint": "Scandinavisch"
+   },
+   {
+    "word": "The Witcher",
+    "hint": "Monsterjager"
+   },
+   {
+    "word": "Dark",
+    "hint": "Tijdlus"
+   },
+   {
+    "word": "Lupin",
+    "hint": "Parijse detective"
+   },
+   {
+    "word": "Sex Education",
+    "hint": "Brits"
+   },
+   {
+    "word": "Euphoria",
+    "hint": "Tieners"
+   },
+   {
+    "word": "The Last of Us",
+    "hint": "Overleven"
+   },
+   {
+    "word": "House of the Dragon",
+    "hint": "Prequel"
+   },
+   {
+    "word": "Wednesday",
+    "hint": "Gothic"
+   },
+   {
+    "word": "The Mandalorian",
+    "hint": "Huurling"
+   },
+   {
+    "word": "Ozark",
+    "hint": "Familie"
+   },
+   {
+    "word": "Better Call Saul",
+    "hint": "Spin-off"
+   },
+   {
+    "word": "Fleabag",
+    "hint": "Monoloog"
+   },
+   {
+    "word": "Black Mirror",
+    "hint": "Dystopisch"
+   },
+   {
+    "word": "Doctor Who",
+    "hint": "Britse sci-fi"
+   },
+   {
+    "word": "Downton Abbey",
+    "hint": "Adel"
+   },
+   {
+    "word": "How I Met Your Mother",
+    "hint": "Verhalen"
+   },
+   {
+    "word": "The Big Bang Theory",
+    "hint": "Wetenschappers"
+   },
+   {
+    "word": "Frasier",
+    "hint": "Psychiater"
+   },
+   {
+    "word": "Scrubs",
+    "hint": "Komedie"
+   },
+   {
+    "word": "Desperate Housewives",
+    "hint": "Wijk"
+   },
+   {
+    "word": "Gossip Girl",
+    "hint": "Upper East"
+   },
+   {
+    "word": "Glee",
+    "hint": "Koor"
+   },
+   {
+    "word": "Riverdale",
+    "hint": "Stadje"
+   },
+   {
+    "word": "Modern Family",
+    "hint": "Gezin"
+   },
+   {
+    "word": "Parks and Recreation",
+    "hint": "Lokale politiek"
+   },
+   {
+    "word": "Brooklyn Nine-Nine",
+    "hint": "Politiebureau"
+   },
+   {
+    "word": "Community",
+    "hint": "Campus"
+   },
+   {
+    "word": "Curb Your Enthusiasm",
+    "hint": "Improvisatie"
+   },
+   {
+    "word": "Twin Peaks",
+    "hint": "Lynch"
+   },
+   {
+    "word": "The X-Files",
+    "hint": "Paranormaal"
+   },
+   {
+    "word": "Battlestar Galactica",
+    "hint": "Ruimtevloot"
+   },
+   {
+    "word": "Firefly",
+    "hint": "Ruimtewestern"
+   },
+   {
+    "word": "The Bear",
+    "hint": "Chicago"
+   },
+   {
+    "word": "Severance",
+    "hint": "Kantoor"
+   },
+   {
+    "word": "Shogun",
+    "hint": "Edo"
+   },
+   {
+    "word": "Chernobyl",
+    "hint": "Miniserie"
+   },
+   {
+    "word": "Band of Brothers",
+    "hint": "Oorlogsserie"
+   },
+   {
+    "word": "Soldaat van Oranje",
+    "hint": "Verzet"
+   },
+   {
+    "word": "Zwartboek",
+    "hint": "Verhoeven"
+   },
+   {
+    "word": "Ciske de Rat",
+    "hint": "Arbeiderswijk"
+   },
+   {
+    "word": "Turks Fruit",
+    "hint": "Klassieker"
+   },
+   {
+    "word": "Costa!",
+    "hint": "Vakantie"
+   },
+   {
+    "word": "Flikken Maastricht",
+    "hint": "Limburgs"
+   },
+   {
+    "word": "Baantjer",
+    "hint": "Rechercheurs"
+   },
+   {
+    "word": "Penoza",
+    "hint": "Moeder"
+   },
+   {
+    "word": "De Luizenmoeder",
+    "hint": "Komedie"
+   },
+   {
+    "word": "Thuis",
+    "hint": "Dramaserie"
+   },
+   {
+    "word": "Oppassen!!!",
+    "hint": "Nanny"
+   },
+   {
+    "word": "Het Glazen Huis",
+    "hint": "Jeugd"
+   },
+   {
+    "word": "Sesamstraat",
+    "hint": "Kinderprogramma"
+   },
+   {
+    "word": "Het Klokhuis",
+    "hint": "Wetenschap"
+   },
+   {
+    "word": "Dolfje Weerwolfje",
+    "hint": "Kinderboek"
+   }
+  ]
+ },
+ {
+  "id": "muziek",
+  "name": "Muziek",
+  "emoji": "🎵",
+  "words": [
+   {
+    "word": "Gitaar",
+    "hint": "Snaarinstrument"
+   },
+   {
+    "word": "Piano",
+    "hint": "Zwart-witte toetsen"
+   },
+   {
+    "word": "Viool",
+    "hint": "Strijkinstrument"
+   },
+   {
+    "word": "Trompet",
+    "hint": "Koperen blazer"
+   },
+   {
+    "word": "Drums",
+    "hint": "Slagwerkset"
+   },
+   {
+    "word": "Saxofoon",
+    "hint": "Jazzblazer"
+   },
+   {
+    "word": "Harp",
+    "hint": "Engelenmuziek"
+   },
+   {
+    "word": "Accordeon",
+    "hint": "Balg met toetsen"
+   },
+   {
+    "word": "Fluit",
+    "hint": "Dwarse blazer"
+   },
+   {
+    "word": "Cello",
+    "hint": "Grote strijker"
+   },
+   {
+    "word": "Contrabas",
+    "hint": "Grootste strijker"
+   },
+   {
+    "word": "Banjo",
+    "hint": "Vijf snaren"
+   },
+   {
+    "word": "Ukelele",
+    "hint": "Hawaiiaans snaartje"
+   },
+   {
+    "word": "Mondharmonica",
+    "hint": "Blues-instrument"
+   },
+   {
+    "word": "Xylofoon",
+    "hint": "Houten staafjes"
+   },
+   {
+    "word": "Klarinet",
+    "hint": "Rietblazer"
+   },
+   {
+    "word": "Trombone",
+    "hint": "Glijbuis"
+   },
+   {
+    "word": "Tuba",
+    "hint": "Laagste koperen"
+   },
+   {
+    "word": "Triangel",
+    "hint": "Klein metaal"
+   },
+   {
+    "word": "Tamboerijn",
+    "hint": "Schellenring"
+   },
+   {
+    "word": "Kastanjetten",
+    "hint": "Spaanse klikkers"
+   },
+   {
+    "word": "Synthesizer",
+    "hint": "Elektrisch toetsenbord"
+   },
+   {
+    "word": "Orgel",
+    "hint": "Kerkinstrument"
+   },
+   {
+    "word": "Didgeridoo",
+    "hint": "Australisch blaasinstrument"
+   },
+   {
+    "word": "Jazz",
+    "hint": "Improvisatie"
+   },
+   {
+    "word": "Hiphop",
+    "hint": "Rap en beats"
+   },
+   {
+    "word": "Techno",
+    "hint": "Elektronische beat"
+   },
+   {
+    "word": "House",
+    "hint": "Clubritme"
+   },
+   {
+    "word": "Reggae",
+    "hint": "Jamaicaans"
+   },
+   {
+    "word": "Klassiek",
+    "hint": "Orkest"
+   },
+   {
+    "word": "Schlager",
+    "hint": "Duits liedje"
+   },
+   {
+    "word": "Levenslied",
+    "hint": "Verdriet en drank"
+   },
+   {
+    "word": "Rock",
+    "hint": "Gitaarmuziek"
+   },
+   {
+    "word": "Metal",
+    "hint": "Zware gitaren"
+   },
+   {
+    "word": "Punk",
+    "hint": "Rebels"
+   },
+   {
+    "word": "Disco",
+    "hint": "Glitterbal"
+   },
+   {
+    "word": "Salsa",
+    "hint": "Latijns dansritme"
+   },
+   {
+    "word": "Samba",
+    "hint": "Braziliaans"
+   },
+   {
+    "word": "Tango",
+    "hint": "Argentijns dansritme"
+   },
+   {
+    "word": "Country",
+    "hint": "Cowboy"
+   },
+   {
+    "word": "Soul",
+    "hint": "Gevoel"
+   },
+   {
+    "word": "Funk",
+    "hint": "Groove"
+   },
+   {
+    "word": "Blues",
+    "hint": "Diep gevoel"
+   },
+   {
+    "word": "Dance",
+    "hint": "Dansvloer"
+   },
+   {
+    "word": "Gabber",
+    "hint": "Snelle kick, Rotterdam"
+   },
+   {
+    "word": "Hardstyle",
+    "hint": "Zware kick"
+   },
+   {
+    "word": "Trance",
+    "hint": "Hypnotische beat"
+   },
+   {
+    "word": "Ska",
+    "hint": "Jamaicaanse blazers"
+   },
+   {
+    "word": "Folk",
+    "hint": "Volksmuziek"
+   },
+   {
+    "word": "Opera",
+    "hint": "Hoge zang"
+   },
+   {
+    "word": "Pop",
+    "hint": "Hitparade"
+   },
+   {
+    "word": "Musical",
+    "hint": "Zingen op toneel"
+   },
+   {
+    "word": "Chanson",
+    "hint": "Frans liedje"
+   },
+   {
+    "word": "Queen",
+    "hint": "Britse rockband"
+   },
+   {
+    "word": "ABBA",
+    "hint": "Zweedse popgroep"
+   },
+   {
+    "word": "The Beatles",
+    "hint": "Britse invasie"
+   },
+   {
+    "word": "The Rolling Stones",
+    "hint": "Londense rockband"
+   },
+   {
+    "word": "Michael Jackson",
+    "hint": "Jaren tachtig"
+   },
+   {
+    "word": "Elvis Presley",
+    "hint": "Zuidelijke zanger"
+   },
+   {
+    "word": "Madonna",
+    "hint": "Michigan"
+   },
+   {
+    "word": "Prince",
+    "hint": "Minneapolis"
+   },
+   {
+    "word": "Adele",
+    "hint": "Britse zangeres"
+   },
+   {
+    "word": "Coldplay",
+    "hint": "Britse popband"
+   },
+   {
+    "word": "Metallica",
+    "hint": "Zware Amerikaanse band"
+   },
+   {
+    "word": "Nirvana",
+    "hint": "Grungeband"
+   },
+   {
+    "word": "Guns N' Roses",
+    "hint": "Hardrockband"
+   },
+   {
+    "word": "U2",
+    "hint": "Ierse band"
+   },
+   {
+    "word": "Bon Jovi",
+    "hint": "New Jersey"
+   },
+   {
+    "word": "Eminem",
+    "hint": "Hiphopveteraan"
+   },
+   {
+    "word": "Beyoncé",
+    "hint": "Girlgroep-alumna"
+   },
+   {
+    "word": "Rihanna",
+    "hint": "Zangeres uit Barbados"
+   },
+   {
+    "word": "Ed Sheeran",
+    "hint": "Singer-songwriter"
+   },
+   {
+    "word": "Taylor Swift",
+    "hint": "Countrypop"
+   },
+   {
+    "word": "Lady Gaga",
+    "hint": "Bizarre outfits"
+   },
+   {
+    "word": "Justin Bieber",
+    "hint": "Canadese popster"
+   },
+   {
+    "word": "Kraftwerk",
+    "hint": "Duitse elektro"
+   },
+   {
+    "word": "Tiësto",
+    "hint": "DJ uit Breda"
+   },
+   {
+    "word": "Armin van Buuren",
+    "hint": "Trancedj uit Leiden"
+   },
+   {
+    "word": "André Hazes",
+    "hint": "Volkszanger"
+   },
+   {
+    "word": "Marco Borsato",
+    "hint": "Nederlandse zanger"
+   },
+   {
+    "word": "Anouk",
+    "hint": "Rockzangeres"
+   },
+   {
+    "word": "Doe Maar",
+    "hint": "Nederlandse ska"
+   },
+   {
+    "word": "Golden Earring",
+    "hint": "Nederlandse rockband"
+   },
+   {
+    "word": "Bløf",
+    "hint": "Nederlandse rockband"
+   },
+   {
+    "word": "Kensington",
+    "hint": "Nederlandse popgroep"
+   },
+   {
+    "word": "Helmut Lotti",
+    "hint": "Vlaamse crooner"
+   },
+   {
+    "word": "Clouseau",
+    "hint": "Vlaamse popgroep"
+   },
+   {
+    "word": "Stromae",
+    "hint": "Belgische rapper"
+   },
+   {
+    "word": "Gorki",
+    "hint": "Vlaamse rockband"
+   },
+   {
+    "word": "Kate Ryan",
+    "hint": "Belgische zangeres"
+   },
+   {
+    "word": "Shakira",
+    "hint": "Colombiaanse zangeres"
+   },
+   {
+    "word": "Bruno Mars",
+    "hint": "Hawaïaanse popster"
+   },
+   {
+    "word": "Ariana Grande",
+    "hint": "Hoge uithaal"
+   },
+   {
+    "word": "Hobo",
+    "hint": "Dun riet"
+   },
+   {
+    "word": "Keyboard",
+    "hint": "Toetsenbord"
+   },
+   {
+    "word": "Fagot",
+    "hint": "Dubbel riet"
+   },
+   {
+    "word": "Altviool",
+    "hint": "Iets grotere viool"
+   },
+   {
+    "word": "Hoorn",
+    "hint": "Jachtinstrument"
+   },
+   {
+    "word": "Bugel",
+    "hint": "Kleine koperen"
+   },
+   {
+    "word": "Blokfluit",
+    "hint": "Kinderinstrument"
+   },
+   {
+    "word": "Panfluit",
+    "hint": "Peruaans"
+   },
+   {
+    "word": "Doedelzak",
+    "hint": "Schots"
+   },
+   {
+    "word": "Sitar",
+    "hint": "Indiaas"
+   },
+   {
+    "word": "Ocarina",
+    "hint": "Aardewerk"
+   },
+   {
+    "word": "Bouzouki",
+    "hint": "Grieks"
+   },
+   {
+    "word": "Mandoline",
+    "hint": "Klein snaar"
+   },
+   {
+    "word": "Cajon",
+    "hint": "Houten kist"
+   },
+   {
+    "word": "Bongo",
+    "hint": "Twee trommels"
+   },
+   {
+    "word": "Conga",
+    "hint": "Cubaans"
+   },
+   {
+    "word": "Marimba",
+    "hint": "Afrikaans"
+   },
+   {
+    "word": "Vibrafoon",
+    "hint": "Jazzklokjes"
+   },
+   {
+    "word": "Gong",
+    "hint": "Rond metaal"
+   },
+   {
+    "word": "Cimbaal",
+    "hint": "Hongaars"
+   },
+   {
+    "word": "Theremin",
+    "hint": "Zonder aanraking"
+   },
+   {
+    "word": "Basgitaar",
+    "hint": "Vier snaren"
+   },
+   {
+    "word": "Cornet",
+    "hint": "Kleiner dan trompet"
+   },
+   {
+    "word": "Bariton",
+    "hint": "Middelste koper"
+   },
+   {
+    "word": "Balalaika",
+    "hint": "Russisch driehoekig"
+   },
+   {
+    "word": "Kalimba",
+    "hint": "Duimpiano"
+   },
+   {
+    "word": "Steelpan",
+    "hint": "Trinidad"
+   },
+   {
+    "word": "Viola da gamba",
+    "hint": "Oude strijker"
+   },
+   {
+    "word": "Bodhrán",
+    "hint": "Ierse trommel"
+   },
+   {
+    "word": "Harmonium",
+    "hint": "Kerkje"
+   },
+   {
+    "word": "Bekkens",
+    "hint": "Glimmend metaal"
+   },
+   {
+    "word": "Pauken",
+    "hint": "Orkest"
+   },
+   {
+    "word": "Mondtrom",
+    "hint": "Trilling"
+   },
+   {
+    "word": "Hang",
+    "hint": "Zwitsers"
+   },
+   {
+    "word": "Lier",
+    "hint": "Oud snaarinstrument"
+   },
+   {
+    "word": "Gospel",
+    "hint": "Kerkzang"
+   },
+   {
+    "word": "Rap",
+    "hint": "Rijmen"
+   },
+   {
+    "word": "Drum-and-bass",
+    "hint": "Snelle breaks"
+   },
+   {
+    "word": "Dubstep",
+    "hint": "Wobbelbas"
+   },
+   {
+    "word": "Ambient",
+    "hint": "Rustig"
+   },
+   {
+    "word": "Lo-fi",
+    "hint": "Warm geruis"
+   },
+   {
+    "word": "Grunge",
+    "hint": "Seattle"
+   },
+   {
+    "word": "Indie",
+    "hint": "Onafhankelijk"
+   },
+   {
+    "word": "Reggaeton",
+    "hint": "Puerto Rico"
+   },
+   {
+    "word": "Bossa nova",
+    "hint": "Zachte gitaar"
+   },
+   {
+    "word": "Flamenco",
+    "hint": "Hartstochtelijk"
+   },
+   {
+    "word": "Fado",
+    "hint": "Weemoed"
+   },
+   {
+    "word": "Polka",
+    "hint": "Dansend"
+   },
+   {
+    "word": "Calypso",
+    "hint": "Vrolijk Caribisch"
+   },
+   {
+    "word": "Bolero",
+    "hint": "Langzaam ritme"
+   },
+   {
+    "word": "Rumba",
+    "hint": "Kubaans"
+   },
+   {
+    "word": "Merengue",
+    "hint": "Dominicaans"
+   },
+   {
+    "word": "Cumbia",
+    "hint": "Colombiaans"
+   },
+   {
+    "word": "Bluegrass",
+    "hint": "Banjo-muziek"
+   },
+   {
+    "word": "Rockabilly",
+    "hint": "Vijftiger"
+   },
+   {
+    "word": "Swing",
+    "hint": "Big band"
+   },
+   {
+    "word": "Bebop",
+    "hint": "Snelle jazz"
+   },
+   {
+    "word": "Dixieland",
+    "hint": "New Orleans"
+   },
+   {
+    "word": "Synthpop",
+    "hint": "Jaren tachtig"
+   },
+   {
+    "word": "Shoegaze",
+    "hint": "Staren"
+   },
+   {
+    "word": "Trip-hop",
+    "hint": "Bristol"
+   },
+   {
+    "word": "Industrial",
+    "hint": "Machinerie"
+   },
+   {
+    "word": "Hardcore",
+    "hint": "Snel en luid"
+   },
+   {
+    "word": "Nederhop",
+    "hint": "Nederlandstalig"
+   },
+   {
+    "word": "Carnavalsmuziek",
+    "hint": "Feesttent"
+   },
+   {
+    "word": "Smartlap",
+    "hint": "Kroeg"
+   },
+   {
+    "word": "Motown",
+    "hint": "Detroit"
+   },
+   {
+    "word": "Afrobeat",
+    "hint": "Nigeriaans"
+   },
+   {
+    "word": "Klezmer",
+    "hint": "Joods"
+   },
+   {
+    "word": "Boogie-woogie",
+    "hint": "Blues-piano"
+   },
+   {
+    "word": "Bob Marley",
+    "hint": "Jamaicaanse legende"
+   },
+   {
+    "word": "Bob Dylan",
+    "hint": "Protestzanger"
+   },
+   {
+    "word": "The Beach Boys",
+    "hint": "Surfmuziek"
+   },
+   {
+    "word": "Pink Floyd",
+    "hint": "Prisma"
+   },
+   {
+    "word": "Led Zeppelin",
+    "hint": "Britse hardrock"
+   },
+   {
+    "word": "AC/DC",
+    "hint": "Blikseminslag"
+   },
+   {
+    "word": "Deep Purple",
+    "hint": "Hammond"
+   },
+   {
+    "word": "The Doors",
+    "hint": "Zanger in leer"
+   },
+   {
+    "word": "Pearl Jam",
+    "hint": "Seattle"
+   },
+   {
+    "word": "Red Hot Chili Peppers",
+    "hint": "Californische funk"
+   },
+   {
+    "word": "Radiohead",
+    "hint": "Britse alternatieve"
+   },
+   {
+    "word": "Oasis",
+    "hint": "Britpop"
+   },
+   {
+    "word": "Blur",
+    "hint": "Britpop-rivaal"
+   },
+   {
+    "word": "The Cure",
+    "hint": "Make-up"
+   },
+   {
+    "word": "Depeche Mode",
+    "hint": "Synthesizer"
+   },
+   {
+    "word": "Whitney Houston",
+    "hint": "Hoogste stem"
+   },
+   {
+    "word": "Celine Dion",
+    "hint": "Canadese diva"
+   },
+   {
+    "word": "Phil Collins",
+    "hint": "Drummer"
+   },
+   {
+    "word": "Genesis",
+    "hint": "Progrock"
+   },
+   {
+    "word": "Elton John",
+    "hint": "Brillen"
+   },
+   {
+    "word": "Frank Sinatra",
+    "hint": "Crooner"
+   },
+   {
+    "word": "Ella Fitzgerald",
+    "hint": "Scat"
+   },
+   {
+    "word": "Louis Armstrong",
+    "hint": "Jazztrompettist"
+   },
+   {
+    "word": "Miles Davis",
+    "hint": "Bebop-trompet"
+   },
+   {
+    "word": "John Coltrane",
+    "hint": "Jazzsax"
+   },
+   {
+    "word": "Nina Simone",
+    "hint": "Soulzangeres"
+   },
+   {
+    "word": "Aretha Franklin",
+    "hint": "Memphis"
+   },
+   {
+    "word": "Jimi Hendrix",
+    "hint": "Gitaarlegende"
+   },
+   {
+    "word": "Janis Joplin",
+    "hint": "Blues-rock"
+   },
+   {
+    "word": "Shania Twain",
+    "hint": "Canadese countryzangeres"
+   },
+   {
+    "word": "Johnny Cash",
+    "hint": "Countrylegende"
+   },
+   {
+    "word": "Dolly Parton",
+    "hint": "Country-diva"
+   },
+   {
+    "word": "Willie Nelson",
+    "hint": "Cowboyzanger"
+   },
+   {
+    "word": "Eagles",
+    "hint": "Californische band"
+   },
+   {
+    "word": "The Police",
+    "hint": "Engelse trio"
+   },
+   {
+    "word": "Sting",
+    "hint": "Bassist"
+   },
+   {
+    "word": "Bruce Springsteen",
+    "hint": "Hardwerkende rocker"
+   },
+   {
+    "word": "Tina Turner",
+    "hint": "Rocklegende"
+   },
+   {
+    "word": "The Supremes",
+    "hint": "Motown-groep"
+   },
+   {
+    "word": "Earth, Wind & Fire",
+    "hint": "Discofunk"
+   },
+   {
+    "word": "Village People",
+    "hint": "Feestgroep"
+   },
+   {
+    "word": "Bee Gees",
+    "hint": "Gebroeders"
+   },
+   {
+    "word": "Lenny Kravitz",
+    "hint": "Rockster met dreads"
+   },
+   {
+    "word": "Amy Winehouse",
+    "hint": "Londense soul"
+   },
+   {
+    "word": "Norah Jones",
+    "hint": "Jazzy"
+   },
+   {
+    "word": "Michael Bublé",
+    "hint": "Crooner uit Canada"
+   },
+   {
+    "word": "Justin Timberlake",
+    "hint": "Boybandlid"
+   },
+   {
+    "word": "Robbie Williams",
+    "hint": "Ex-Take That"
+   },
+   {
+    "word": "Take That",
+    "hint": "Britse boyband"
+   },
+   {
+    "word": "Westlife",
+    "hint": "Ierse boyband"
+   },
+   {
+    "word": "One Direction",
+    "hint": "Boyband"
+   },
+   {
+    "word": "Backstreet Boys",
+    "hint": "Boybandklassieker"
+   },
+   {
+    "word": "Britney Spears",
+    "hint": "Popprinses"
+   },
+   {
+    "word": "Christina Aguilera",
+    "hint": "Hoge stem"
+   },
+   {
+    "word": "Spice Girls",
+    "hint": "Girlpower"
+   },
+   {
+    "word": "Billie Eilish",
+    "hint": "Jonge zangeres"
+   },
+   {
+    "word": "Dua Lipa",
+    "hint": "Britse popzangeres"
+   },
+   {
+    "word": "Sam Smith",
+    "hint": "Engelse soul"
+   },
+   {
+    "word": "Harry Styles",
+    "hint": "Ex-boybandlid"
+   },
+   {
+    "word": "Arctic Monkeys",
+    "hint": "Britse indie"
+   },
+   {
+    "word": "Muse",
+    "hint": "Britse rock"
+   },
+   {
+    "word": "Imagine Dragons",
+    "hint": "Amerikaanse band"
+   },
+   {
+    "word": "Foo Fighters",
+    "hint": "Grunge-nazaat"
+   },
+   {
+    "word": "Linkin Park",
+    "hint": "Nu-metal"
+   },
+   {
+    "word": "Green Day",
+    "hint": "Punkrock uit Californië"
+   },
+   {
+    "word": "Kings of Leon",
+    "hint": "Amerikaanse rock"
+   },
+   {
+    "word": "Jay-Z",
+    "hint": "Hiphopmiljardair"
+   },
+   {
+    "word": "Kanye West",
+    "hint": "Hiphopproducer"
+   },
+   {
+    "word": "Drake",
+    "hint": "Canadese rapper"
+   },
+   {
+    "word": "Dr. Dre",
+    "hint": "West Coast"
+   },
+   {
+    "word": "Snoop Dogg",
+    "hint": "West Coast rapper"
+   },
+   {
+    "word": "Tupac",
+    "hint": "Hiphoplegende"
+   },
+   {
+    "word": "Kendrick Lamar",
+    "hint": "Compton"
+   },
+   {
+    "word": "Bad Bunny",
+    "hint": "Puerto Ricaanse rapper"
+   },
+   {
+    "word": "Enrique Iglesias",
+    "hint": "Spaanse popster"
+   },
+   {
+    "word": "Julio Iglesias",
+    "hint": "Spaanse crooner"
+   },
+   {
+    "word": "Rosalía",
+    "hint": "Flamenco-pop"
+   },
+   {
+    "word": "Gipsy Kings",
+    "hint": "Flamencogroep"
+   },
+   {
+    "word": "Gloria Estefan",
+    "hint": "Miami"
+   },
+   {
+    "word": "Santana",
+    "hint": "Latijns gitaar"
+   },
+   {
+    "word": "David Bowie",
+    "hint": "Glamrocker"
+   },
+   {
+    "word": "Freddie Mercury",
+    "hint": "Snor"
+   },
+   {
+    "word": "Lou Reed",
+    "hint": "New Yorkse rocker"
+   },
+   {
+    "word": "Patti Smith",
+    "hint": "Dichteres"
+   },
+   {
+    "word": "Joni Mitchell",
+    "hint": "Folkzangeres"
+   },
+   {
+    "word": "Carole King",
+    "hint": "Songschrijfster"
+   },
+   {
+    "word": "Lionel Richie",
+    "hint": "Commodores"
+   },
+   {
+    "word": "Celia Cruz",
+    "hint": "Cubaanse diva"
+   },
+   {
+    "word": "Ray Charles",
+    "hint": "Blinde pianist"
+   },
+   {
+    "word": "Herman Brood",
+    "hint": "Chaotische rocker"
+   },
+   {
+    "word": "Ramses Shaffy",
+    "hint": "Chansonnier"
+   },
+   {
+    "word": "Vader Abraham",
+    "hint": "Kinderliedjes"
+   },
+   {
+    "word": "Frans Bauer",
+    "hint": "Levenslied"
+   },
+   {
+    "word": "Gerard Joling",
+    "hint": "Presentator en zanger"
+   },
+   {
+    "word": "Danny Vera",
+    "hint": "Blues en soul"
+   },
+   {
+    "word": "Trijntje Oosterhuis",
+    "hint": "Jazzzangeres"
+   },
+   {
+    "word": "Jan Smit",
+    "hint": "Vrolijke zanger"
+   },
+   {
+    "word": "Guus Meeuwis",
+    "hint": "Nederlandse popzanger"
+   },
+   {
+    "word": "Frank Boeijen",
+    "hint": "Nederlandse popmuzikant"
+   },
+   {
+    "word": "Shocking Blue",
+    "hint": "Jaren zestig"
+   },
+   {
+    "word": "Focus",
+    "hint": "Progrock uit Nederland"
+   },
+   {
+    "word": "BZN",
+    "hint": "Jaren zeventig"
+   },
+   {
+    "word": "Earth and Fire",
+    "hint": "Nederlandse popgroep"
+   },
+   {
+    "word": "Cuby + Blizzards",
+    "hint": "Jaren zestig band"
+   },
+   {
+    "word": "Di-rect",
+    "hint": "Nederlandse rockgroep"
+   },
+   {
+    "word": "Within Temptation",
+    "hint": "Symfonische metal"
+   },
+   {
+    "word": "Epica",
+    "hint": "Symfonische metal"
+   },
+   {
+    "word": "2 Unlimited",
+    "hint": "Eurodance"
+   },
+   {
+    "word": "Technotronic",
+    "hint": "Belgische techno"
+   },
+   {
+    "word": "Hooverphonic",
+    "hint": "Vlaamse trip-hop"
+   },
+   {
+    "word": "dEUS",
+    "hint": "Vlaamse alternatieve band"
+   },
+   {
+    "word": "Arno",
+    "hint": "Vlaamse rocker"
+   },
+   {
+    "word": "Jacques Brel",
+    "hint": "Chansonnier uit Brussel"
+   },
+   {
+    "word": "Lara Fabian",
+    "hint": "Belgische zangeres"
+   },
+   {
+    "word": "Milk Inc.",
+    "hint": "Vlaamse dance"
+   },
+   {
+    "word": "Will Tura",
+    "hint": "Vlaamse schlagerzanger"
+   },
+   {
+    "word": "Vaya Con Dios",
+    "hint": "Belgische band"
+   },
+   {
+    "word": "Laura Lynn",
+    "hint": "Vlaams levenslied"
+   },
+   {
+    "word": "Ozark Henry",
+    "hint": "Belgische band"
+   }
+  ]
+ },
+ {
+  "id": "vervoer",
+  "name": "Vervoer",
+  "emoji": "🚗",
+  "words": [
+   {
+    "word": "Fiets",
+    "hint": "Trappen"
+   },
+   {
+    "word": "Auto",
+    "hint": "Dagelijks gebruik"
+   },
+   {
+    "word": "Bus",
+    "hint": "Veel mensen tegelijk"
+   },
+   {
+    "word": "Trein",
+    "hint": "Lange rij wagons"
+   },
+   {
+    "word": "Tram",
+    "hint": "Stadsritje"
+   },
+   {
+    "word": "Metro",
+    "hint": "Ondergronds snel"
+   },
+   {
+    "word": "Vliegtuig",
+    "hint": "Luchtreis"
+   },
+   {
+    "word": "Helikopter",
+    "hint": "Hoog en stil"
+   },
+   {
+    "word": "Boot",
+    "hint": "Haven en zee"
+   },
+   {
+    "word": "Motor",
+    "hint": "Snel tweewielig"
+   },
+   {
+    "word": "Scooter",
+    "hint": "Stadsrijder"
+   },
+   {
+    "word": "Skateboard",
+    "hint": "Parkrijden"
+   },
+   {
+    "word": "Caravan",
+    "hint": "Achter de auto"
+   },
+   {
+    "word": "Vrachtwagen",
+    "hint": "Lading op weg"
+   },
+   {
+    "word": "Tractor",
+    "hint": "Boerenvoertuig"
+   },
+   {
+    "word": "Ambulance",
+    "hint": "Haast met sirene"
+   },
+   {
+    "word": "Brandweerauto",
+    "hint": "Spoed bij vuur"
+   },
+   {
+    "word": "Taxi",
+    "hint": "Ritje op aanvraag"
+   },
+   {
+    "word": "Bakfiets",
+    "hint": "Veel plaats voorin"
+   },
+   {
+    "word": "Kruiwagen",
+    "hint": "Tuinwerk"
+   },
+   {
+    "word": "Heftruck",
+    "hint": "Magazijnwerk"
+   },
+   {
+    "word": "Zeppelin",
+    "hint": "Groot en log"
+   },
+   {
+    "word": "Luchtballon",
+    "hint": "Zweven zonder motor"
+   },
+   {
+    "word": "Raket",
+    "hint": "Hoog weg"
+   },
+   {
+    "word": "Kano",
+    "hint": "Peddelen"
+   },
+   {
+    "word": "Kajak",
+    "hint": "Gesloten zitje"
+   },
+   {
+    "word": "Surfplank",
+    "hint": "Golven pakken"
+   },
+   {
+    "word": "Paard en wagen",
+    "hint": "Ouderwets vervoer"
+   },
+   {
+    "word": "Rolstoel",
+    "hint": "Mobiliteitshulp"
+   },
+   {
+    "word": "Monorail",
+    "hint": "Eén spoor"
+   },
+   {
+    "word": "Gondel",
+    "hint": "Italiaans kanaal"
+   },
+   {
+    "word": "Kabelbaan",
+    "hint": "Hangend omhoog"
+   },
+   {
+    "word": "Hovercraft",
+    "hint": "Zweeft over land"
+   },
+   {
+    "word": "Veerpont",
+    "hint": "Heen en weer"
+   },
+   {
+    "word": "Zeilboot",
+    "hint": "Zeilt op wind"
+   },
+   {
+    "word": "Jetski",
+    "hint": "Spuit en snelheid"
+   },
+   {
+    "word": "Quad",
+    "hint": "Terrein en stof"
+   },
+   {
+    "word": "Bromfiets",
+    "hint": "Klein gemotoriseerd"
+   },
+   {
+    "word": "Snorfiets",
+    "hint": "Snelheidsbeperkt"
+   },
+   {
+    "word": "Driewieler",
+    "hint": "Stabiel voor kinderen"
+   },
+   {
+    "word": "Step",
+    "hint": "Eén been trapt"
+   },
+   {
+    "word": "Trolleybus",
+    "hint": "Stroom van boven"
+   },
+   {
+    "word": "Vouwfiets",
+    "hint": "Compact en klein"
+   },
+   {
+    "word": "Mountainbike",
+    "hint": "Terreinfiets"
+   },
+   {
+    "word": "Racefiets",
+    "hint": "Dun en snel"
+   },
+   {
+    "word": "Ligfiets",
+    "hint": "Ligzit"
+   },
+   {
+    "word": "Limousine",
+    "hint": "Luxe lang"
+   },
+   {
+    "word": "Ferrari",
+    "hint": "Italiaans prestige"
+   },
+   {
+    "word": "Tesla",
+    "hint": "Stroom en innovatie"
+   },
+   {
+    "word": "Porsche",
+    "hint": "Duits prestige"
+   },
+   {
+    "word": "Lamborghini",
+    "hint": "Italiaans, fel"
+   },
+   {
+    "word": "Jeep",
+    "hint": "Militair terreinvoertuig"
+   },
+   {
+    "word": "Mini",
+    "hint": "Kleintje uit Engeland"
+   },
+   {
+    "word": "Vespa",
+    "hint": "Italiaans en vintage"
+   },
+   {
+    "word": "Harley-Davidson",
+    "hint": "Amerikaans, luid"
+   },
+   {
+    "word": "Volvo",
+    "hint": "Zweeds en stevig"
+   },
+   {
+    "word": "Renault",
+    "hint": "Frans merk"
+   },
+   {
+    "word": "Toyota",
+    "hint": "Japans, betrouwbaar"
+   },
+   {
+    "word": "Cabriolet",
+    "hint": "Zomers rijden"
+   },
+   {
+    "word": "Pick-up",
+    "hint": "Open achterkant"
+   },
+   {
+    "word": "Camper",
+    "hint": "Overnachten onderweg"
+   },
+   {
+    "word": "Speedboot",
+    "hint": "Snelle vaart"
+   },
+   {
+    "word": "Stoomtrein",
+    "hint": "Oude locomotief"
+   },
+   {
+    "word": "Tandemfiets",
+    "hint": "Samen trappen"
+   },
+   {
+    "word": "Elektrische step",
+    "hint": "Stil en elektrisch"
+   },
+   {
+    "word": "Tuktuk",
+    "hint": "Driewielig in Azië"
+   },
+   {
+    "word": "Segway",
+    "hint": "Staand rijden"
+   },
+   {
+    "word": "Hoverboard",
+    "hint": "Balanceren"
+   },
+   {
+    "word": "Motorboot",
+    "hint": "Gasvaart op water"
+   },
+   {
+    "word": "Pedalo",
+    "hint": "Zonnig meer"
+   },
+   {
+    "word": "Gokart",
+    "hint": "Vrijetijds racen"
+   },
+   {
+    "word": "Bobslee",
+    "hint": "IJsbaan race"
+   },
+   {
+    "word": "Rijtuig",
+    "hint": "Ouderwets rijden"
+   },
+   {
+    "word": "Skilift",
+    "hint": "Stoeltjes omhoog"
+   },
+   {
+    "word": "Fietstaxi",
+    "hint": "Stad en toerist"
+   },
+   {
+    "word": "Cruiseschip",
+    "hint": "Vakantie op zee"
+   },
+   {
+    "word": "Sportwagen",
+    "hint": "Vlot en laag"
+   },
+   {
+    "word": "Wiel",
+    "hint": "Rond en rubber"
+   },
+   {
+    "word": "Stuur",
+    "hint": "Handen draaien"
+   },
+   {
+    "word": "Koplamp",
+    "hint": "Schijnt vooruit"
+   },
+   {
+    "word": "Achterlicht",
+    "hint": "Rood achter"
+   },
+   {
+    "word": "Richtingaanwijzer",
+    "hint": "Knipperlicht"
+   },
+   {
+    "word": "Ruitenwisser",
+    "hint": "Regen weg"
+   },
+   {
+    "word": "Claxon",
+    "hint": "Luid geluid"
+   },
+   {
+    "word": "Kofferbak",
+    "hint": "Ruimte achterin"
+   },
+   {
+    "word": "Zadel",
+    "hint": "Zitplek op twee"
+   },
+   {
+    "word": "Bel",
+    "hint": "Tikje op stuur"
+   },
+   {
+    "word": "Spatbord",
+    "hint": "Modder tegenhouden"
+   },
+   {
+    "word": "Band",
+    "hint": "Rubber rondje"
+   },
+   {
+    "word": "Ketting",
+    "hint": "Om de nek"
+   },
+   {
+    "word": "Pedaal",
+    "hint": "Voetenwerk"
+   },
+   {
+    "word": "Versnelling",
+    "hint": "Schakelen"
+   },
+   {
+    "word": "Koppeling",
+    "hint": "Schakelen in auto"
+   },
+   {
+    "word": "Accu",
+    "hint": "Stroomvoorraad"
+   },
+   {
+    "word": "Kentekenplaat",
+    "hint": "Nummer en letters"
+   },
+   {
+    "word": "Dashboard",
+    "hint": "Meters voor bestuurder"
+   },
+   {
+    "word": "Airbag",
+    "hint": "Zakje bij klap"
+   },
+   {
+    "word": "Veiligheidsgordel",
+    "hint": "Klik en strak"
+   },
+   {
+    "word": "Achteruitkijkspiegel",
+    "hint": "Blik naar achteren"
+   },
+   {
+    "word": "Uitlaat",
+    "hint": "Rook achter"
+   },
+   {
+    "word": "Tank",
+    "hint": "Brandstof bewaren"
+   },
+   {
+    "word": "Schokdemper",
+    "hint": "Stoot opvangen"
+   },
+   {
+    "word": "Bagagedrager",
+    "hint": "Spullen achterop"
+   },
+   {
+    "word": "Fietsslot",
+    "hint": "Ketting om wiel"
+   },
+   {
+    "word": "Fietshelm",
+    "hint": "Hoofdbescherming"
+   },
+   {
+    "word": "Fietspomp",
+    "hint": "Band oppompen"
+   },
+   {
+    "word": "Zijspan",
+    "hint": "Motor met extra"
+   },
+   {
+    "word": "Stuurwiel",
+    "hint": "Rond in handen"
+   },
+   {
+    "word": "Gaspedaal",
+    "hint": "Voet naar vloer"
+   },
+   {
+    "word": "Motorkap",
+    "hint": "Metaal boven motor"
+   },
+   {
+    "word": "Remschijf",
+    "hint": "Stopt het wiel"
+   },
+   {
+    "word": "Brandstof",
+    "hint": "Benzine of stroom"
+   },
+   {
+    "word": "Motorblok",
+    "hint": "Hart motor"
+   },
+   {
+    "word": "Carburateur",
+    "hint": "Oud mengstuk"
+   },
+   {
+    "word": "Verkeerslicht",
+    "hint": "Rood, geel, groen"
+   },
+   {
+    "word": "Zebrapad",
+    "hint": "Witte strepen"
+   },
+   {
+    "word": "Fietspad",
+    "hint": "Rood asfalt"
+   },
+   {
+    "word": "Snelweg",
+    "hint": "Veel haast"
+   },
+   {
+    "word": "Rotonde",
+    "hint": "Rondje rijden"
+   },
+   {
+    "word": "Verkeersbord",
+    "hint": "Vorm en kleur"
+   },
+   {
+    "word": "Parkeerplaats",
+    "hint": "Auto's blijven staan"
+   },
+   {
+    "word": "Parkeermeter",
+    "hint": "Geld voor tijd"
+   },
+   {
+    "word": "Tolpoort",
+    "hint": "Betalen onderweg"
+   },
+   {
+    "word": "File",
+    "hint": "Lang wachten"
+   },
+   {
+    "word": "Brug",
+    "hint": "Over het water"
+   },
+   {
+    "word": "Tunnel",
+    "hint": "Onder de berg"
+   },
+   {
+    "word": "Spoorovergang",
+    "hint": "Bel en slagboom"
+   },
+   {
+    "word": "Haven",
+    "hint": "Schepen aanmeren"
+   },
+   {
+    "word": "Vliegveld",
+    "hint": "Startbaan"
+   },
+   {
+    "word": "Station",
+    "hint": "Perron en klok"
+   },
+   {
+    "word": "Halte",
+    "hint": "Wachten op lijn"
+   },
+   {
+    "word": "Busbaan",
+    "hint": "Alleen voor grote"
+   },
+   {
+    "word": "Stoplicht",
+    "hint": "Wachten bij oranje"
+   },
+   {
+    "word": "Wegwerkzaamheden",
+    "hint": "Oranje hekken"
+   },
+   {
+    "word": "Verkeersdrempel",
+    "hint": "Stuiterend"
+   },
+   {
+    "word": "Kruispunt",
+    "hint": "Vier richtingen"
+   },
+   {
+    "word": "Voetgangersoversteek",
+    "hint": "Lopers eerst"
+   },
+   {
+    "word": "Afrit",
+    "hint": "Links of rechts"
+   },
+   {
+    "word": "Carpool",
+    "hint": "Samen rijden"
+   },
+   {
+    "word": "Verkeersregelaar",
+    "hint": "Hand in lucht"
+   },
+   {
+    "word": "Parkeergarage",
+    "hint": "Ondergronds parkeren"
+   },
+   {
+    "word": "Autoweg",
+    "hint": "Snelle baan"
+   },
+   {
+    "word": "Trambaan",
+    "hint": "Rails in straat"
+   },
+   {
+    "word": "Vluchtheuvel",
+    "hint": "Midden op weg"
+   },
+   {
+    "word": "Stoep",
+    "hint": "Hoog langs weg"
+   },
+   {
+    "word": "Fietsenrek",
+    "hint": "Staand metaal"
+   },
+   {
+    "word": "Veerdienst",
+    "hint": "Heen en weer"
+   },
+   {
+    "word": "Chauffeur",
+    "hint": "Achter het stuur"
+   },
+   {
+    "word": "Conducteur",
+    "hint": "Kaartjes knippen"
+   },
+   {
+    "word": "Machinist",
+    "hint": "Stuurt de trein"
+   },
+   {
+    "word": "Piloot",
+    "hint": "Stuurt in lucht"
+   },
+   {
+    "word": "Kapitein",
+    "hint": "Staat op brug"
+   },
+   {
+    "word": "Stewardess",
+    "hint": "Veiligheidsdemonstratie"
+   },
+   {
+    "word": "Koerier",
+    "hint": "Snelle bezorger"
+   },
+   {
+    "word": "Bezorger",
+    "hint": "Pakketje op stoep"
+   },
+   {
+    "word": "Matroos",
+    "hint": "Dek schrobben"
+   },
+   {
+    "word": "Loods",
+    "hint": "Brengt schepen binnen"
+   },
+   {
+    "word": "Bestelbus",
+    "hint": "Busje voor pakjes"
+   },
+   {
+    "word": "Oplegger",
+    "hint": "Achter de trekker"
+   },
+   {
+    "word": "Trekker",
+    "hint": "Trekt de oplegger"
+   },
+   {
+    "word": "Shuttle",
+    "hint": "Heen en weer"
+   },
+   {
+    "word": "Monstertruck",
+    "hint": "Enorme banden"
+   },
+   {
+    "word": "Terreinwagen",
+    "hint": "Grof terrein"
+   },
+   {
+    "word": "Pendelbus",
+    "hint": "Naar het werk"
+   },
+   {
+    "word": "Nachtbus",
+    "hint": "Laat op pad"
+   },
+   {
+    "word": "Sneltrein",
+    "hint": "Stopt weinig"
+   },
+   {
+    "word": "Intercity",
+    "hint": "Groot tussen steden"
+   },
+   {
+    "word": "Goederentrein",
+    "hint": "Lange lading"
+   },
+   {
+    "word": "Ijsbreker",
+    "hint": "Vaart door ijs"
+   },
+   {
+    "word": "Veerboot",
+    "hint": "Auto's aan dek"
+   },
+   {
+    "word": "Ruimteshuttle",
+    "hint": "Gaat naar boven"
+   },
+   {
+    "word": "Drone",
+    "hint": "Zoemt boven"
+   },
+   {
+    "word": "Kinderwagen",
+    "hint": "Rijdend bed"
+   },
+   {
+    "word": "Buggy",
+    "hint": "Wandelwagen"
+   },
+   {
+    "word": "Fietskar",
+    "hint": "Kinderen achterop"
+   },
+   {
+    "word": "Scootmobiel",
+    "hint": "Voor minder mobiel"
+   },
+   {
+    "word": "Brommer",
+    "hint": "Zoemt zacht"
+   },
+   {
+    "word": "Gyrocopter",
+    "hint": "Propeller bovenop"
+   },
+   {
+    "word": "Zweefvliegtuig",
+    "hint": "Zonder motor"
+   },
+   {
+    "word": "Vrachtschip",
+    "hint": "Lading over zee"
+   },
+   {
+    "word": "Tanker",
+    "hint": "Vloeibare lading"
+   },
+   {
+    "word": "Containerschip",
+    "hint": "Stapels blik"
+   },
+   {
+    "word": "Duwboot",
+    "hint": "Duwt bakken"
+   },
+   {
+    "word": "Sleepboot",
+    "hint": "Trekt schepen"
+   },
+   {
+    "word": "Binnenvaartschip",
+    "hint": "Op de rivier"
+   },
+   {
+    "word": "Roeiboot",
+    "hint": "Riemen en stil"
+   },
+   {
+    "word": "Sloep",
+    "hint": "Klein bootje"
+   },
+   {
+    "word": "Ponton",
+    "hint": "Vlak en drijvend"
+   },
+   {
+    "word": "Catamaran",
+    "hint": "Twee rompen"
+   },
+   {
+    "word": "Koets",
+    "hint": "Paarden voor"
+   },
+   {
+    "word": "Hondenslee",
+    "hint": "Sneeuwvervoer"
+   },
+   {
+    "word": "Roltrap",
+    "hint": "Trapt zichzelf"
+   },
+   {
+    "word": "Lift",
+    "hint": "Op en neer"
+   },
+   {
+    "word": "Schoener",
+    "hint": "Oud zeiltuig"
+   },
+   {
+    "word": "Kanaalboot",
+    "hint": "Traag en breed"
+   },
+   {
+    "word": "Aak",
+    "hint": "Oud vrachtschip"
+   },
+   {
+    "word": "Peugeot",
+    "hint": "Frans en betrouwbaar"
+   },
+   {
+    "word": "BMW",
+    "hint": "Duits rijden"
+   },
+   {
+    "word": "Mercedes",
+    "hint": "Ster en rijk"
+   },
+   {
+    "word": "Audi",
+    "hint": "Duits en vierkant"
+   },
+   {
+    "word": "Volkswagen",
+    "hint": "Oude kever"
+   },
+   {
+    "word": "Fiat",
+    "hint": "Italiaans en klein"
+   },
+   {
+    "word": "Skoda",
+    "hint": "Tsjechisch merk"
+   },
+   {
+    "word": "Opel",
+    "hint": "Duits merk"
+   },
+   {
+    "word": "Kia",
+    "hint": "Koreaans, veel garantie"
+   },
+   {
+    "word": "Ducati",
+    "hint": "Italiaanse racer"
+   },
+   {
+    "word": "Yamaha",
+    "hint": "Japanse tweewieler"
+   },
+   {
+    "word": "Honda",
+    "hint": "Japans en klein"
+   },
+   {
+    "word": "Suzuki",
+    "hint": "Japans, compact"
+   },
+   {
+    "word": "Kawasaki",
+    "hint": "Groene racer"
+   },
+   {
+    "word": "Ford",
+    "hint": "Amerikaans en blauw"
+   },
+   {
+    "word": "Citroën",
+    "hint": "Frans, bolle vorm"
+   },
+   {
+    "word": "Seat",
+    "hint": "Spaans merk"
+   },
+   {
+    "word": "Dacia",
+    "hint": "Roemeens en voordelig"
+   },
+   {
+    "word": "Mazda",
+    "hint": "Japans, veel fans"
+   },
+   {
+    "word": "Nissan",
+    "hint": "Japans in vorm"
+   },
+   {
+    "word": "Boeing",
+    "hint": "Amerikaanse jets"
+   },
+   {
+    "word": "Airbus",
+    "hint": "Europese jets"
+   },
+   {
+    "word": "Fokker",
+    "hint": "Nederlands vliegtuig"
+   },
+   {
+    "word": "Brompton",
+    "hint": "Brits en opvouwbaar"
+   },
+   {
+    "word": "Fietsmand",
+    "hint": "Mand voorop"
+   },
+   {
+    "word": "Kinderzitje",
+    "hint": "Klein achterin"
+   },
+   {
+    "word": "Wegenwacht",
+    "hint": "Helpt bij pech"
+   },
+   {
+    "word": "Elektrische fiets",
+    "hint": "Trapt met hulp"
+   },
+   {
+    "word": "Stadsfiets",
+    "hint": "Mand en bel"
+   },
+   {
+    "word": "Motorfiets",
+    "hint": "Zwaar tweewiel"
+   },
+   {
+    "word": "Nachttrein",
+    "hint": "Slaaptrein"
+   },
+   {
+    "word": "Hogesnelheidstrein",
+    "hint": "Super snel"
+   },
+   {
+    "word": "Bakkie",
+    "hint": "Kleine laadbak"
+   },
+   {
+    "word": "Hybride",
+    "hint": "Benzine en stroom"
+   }
+  ]
+ },
+ {
+  "id": "kleding",
+  "name": "Kleding",
+  "emoji": "👕",
+  "words": [
+   {
+    "word": "T-shirt",
+    "hint": "Zomers basic"
+   },
+   {
+    "word": "Spijkerbroek",
+    "hint": "Blauw katoen"
+   },
+   {
+    "word": "Jurk",
+    "hint": "Vrouwelijke stijl"
+   },
+   {
+    "word": "Rok",
+    "hint": "Van de heupen"
+   },
+   {
+    "word": "Blouse",
+    "hint": "Dames bovendeel"
+   },
+   {
+    "word": "Trui",
+    "hint": "Winters bovenstuk"
+   },
+   {
+    "word": "Vest",
+    "hint": "Geen mouwen"
+   },
+   {
+    "word": "Jas",
+    "hint": "Over de rest"
+   },
+   {
+    "word": "Regenjas",
+    "hint": "Bij buien"
+   },
+   {
+    "word": "Pak",
+    "hint": "Voor het kantoor"
+   },
+   {
+    "word": "Stropdas",
+    "hint": "Kantoor en knoop"
+   },
+   {
+    "word": "Overhemd",
+    "hint": "Kraag en knopen"
+   },
+   {
+    "word": "Sjaal",
+    "hint": "Winter accessoire"
+   },
+   {
+    "word": "Muts",
+    "hint": "Koud hoofd"
+   },
+   {
+    "word": "Handschoenen",
+    "hint": "Koude handen"
+   },
+   {
+    "word": "Sokken",
+    "hint": "Onder de schoen"
+   },
+   {
+    "word": "Pyjama",
+    "hint": "Bed en nacht"
+   },
+   {
+    "word": "Badpak",
+    "hint": "Water en zon"
+   },
+   {
+    "word": "Bikini",
+    "hint": "Strandtenue"
+   },
+   {
+    "word": "Sneakers",
+    "hint": "Stadsschoen"
+   },
+   {
+    "word": "Laarzen",
+    "hint": "Regen en modder"
+   },
+   {
+    "word": "Sandalen",
+    "hint": "Zomerse voet"
+   },
+   {
+    "word": "Klompen",
+    "hint": "Boerenschoen"
+   },
+   {
+    "word": "Pumps",
+    "hint": "Avondschoen"
+   },
+   {
+    "word": "Slippers",
+    "hint": "Lui op vloer"
+   },
+   {
+    "word": "Pantoffels",
+    "hint": "Huiselijk zacht"
+   },
+   {
+    "word": "Hoed",
+    "hint": "Zon en stijl"
+   },
+   {
+    "word": "Pet",
+    "hint": "Sport en zon"
+   },
+   {
+    "word": "Riem",
+    "hint": "Gesp en gat"
+   },
+   {
+    "word": "Shorts",
+    "hint": "Warm weer"
+   },
+   {
+    "word": "Legging",
+    "hint": "Sport en yoga"
+   },
+   {
+    "word": "Trainingspak",
+    "hint": "Bank en sport"
+   },
+   {
+    "word": "Hoodie",
+    "hint": "Zachte kap"
+   },
+   {
+    "word": "Kimono",
+    "hint": "Oosterse stijl"
+   },
+   {
+    "word": "Sari",
+    "hint": "Zuid-Aziatisch"
+   },
+   {
+    "word": "Kilt",
+    "hint": "Hooglands"
+   },
+   {
+    "word": "Poncho",
+    "hint": "Mexicaans"
+   },
+   {
+    "word": "Kaftan",
+    "hint": "Warm klimaat"
+   },
+   {
+    "word": "Smoking",
+    "hint": "Galabal"
+   },
+   {
+    "word": "Gilet",
+    "hint": "Geklede vest"
+   },
+   {
+    "word": "Overall",
+    "hint": "Werkkleding"
+   },
+   {
+    "word": "Schort",
+    "hint": "Bij het fornuis"
+   },
+   {
+    "word": "Joggingbroek",
+    "hint": "Zachte zit"
+   },
+   {
+    "word": "Skibroek",
+    "hint": "Bergen en sneeuw"
+   },
+   {
+    "word": "Wetsuit",
+    "hint": "Neopreen"
+   },
+   {
+    "word": "Duffelcoat",
+    "hint": "Stoere wollen"
+   },
+   {
+    "word": "Cape",
+    "hint": "Heldendracht"
+   },
+   {
+    "word": "Toga",
+    "hint": "Oudheid"
+   },
+   {
+    "word": "Mantel",
+    "hint": "Vorstelijk"
+   },
+   {
+    "word": "Bolero",
+    "hint": "Spaanse stijl"
+   },
+   {
+    "word": "Tuniek",
+    "hint": "Uniform stijl"
+   },
+   {
+    "word": "Kniekousen",
+    "hint": "Hoge sokken"
+   },
+   {
+    "word": "Bretels",
+    "hint": "Broekophouder"
+   },
+   {
+    "word": "Vlinderdas",
+    "hint": "Feestelijke strik"
+   },
+   {
+    "word": "Onesie",
+    "hint": "Lounge dag"
+   },
+   {
+    "word": "Badjas",
+    "hint": "Na het douchen"
+   },
+   {
+    "word": "Polo",
+    "hint": "Clubtenue"
+   },
+   {
+    "word": "Haarband",
+    "hint": "Retro haar"
+   },
+   {
+    "word": "Oorwarmers",
+    "hint": "Vorstbescherming"
+   },
+   {
+    "word": "Zonnebril",
+    "hint": "Zomerse stijl"
+   },
+   {
+    "word": "Spijkerjasje",
+    "hint": "Blauwe jas"
+   },
+   {
+    "word": "Mouwloze top",
+    "hint": "Zomers bovenstuk"
+   },
+   {
+    "word": "Maillot",
+    "hint": "Peloton"
+   },
+   {
+    "word": "Cardigan",
+    "hint": "Gebreid vest"
+   },
+   {
+    "word": "Parka",
+    "hint": "Noordelijk"
+   },
+   {
+    "word": "Windjack",
+    "hint": "Vlot tegen wind"
+   },
+   {
+    "word": "Bodywarmer",
+    "hint": "Warm en kort"
+   },
+   {
+    "word": "Trenchcoat",
+    "hint": "Detectivestijl"
+   },
+   {
+    "word": "Blazer",
+    "hint": "Kantoorstijl"
+   },
+   {
+    "word": "Hemdje",
+    "hint": "Onder het shirt"
+   },
+   {
+    "word": "Boxershort",
+    "hint": "Onder de broek"
+   },
+   {
+    "word": "Panty",
+    "hint": "Dun en zacht"
+   },
+   {
+    "word": "Overjas",
+    "hint": "Lang en dik"
+   },
+   {
+    "word": "Corset",
+    "hint": "Historisch"
+   },
+   {
+    "word": "Kniebroek",
+    "hint": "Halve broek"
+   },
+   {
+    "word": "Ring",
+    "hint": "Om de vinger"
+   },
+   {
+    "word": "Ketting",
+    "hint": "Om de nek"
+   },
+   {
+    "word": "Armband",
+    "hint": "Om de pols"
+   },
+   {
+    "word": "Oorbel",
+    "hint": "Aan het oor"
+   },
+   {
+    "word": "Broche",
+    "hint": "Speld op jas"
+   },
+   {
+    "word": "Horloge",
+    "hint": "Tikt aan pols"
+   },
+   {
+    "word": "Tas",
+    "hint": "Spullen meenemen"
+   },
+   {
+    "word": "Rugzak",
+    "hint": "Stevig op rug"
+   },
+   {
+    "word": "Handtas",
+    "hint": "Kleine tas"
+   },
+   {
+    "word": "Haarspeld",
+    "hint": "Klein klemmetje"
+   },
+   {
+    "word": "Haarelastiek",
+    "hint": "Staart vastzetten"
+   },
+   {
+    "word": "Scrunchie",
+    "hint": "Retro haarding"
+   },
+   {
+    "word": "Manchetknopen",
+    "hint": "Voor de mouw"
+   },
+   {
+    "word": "Dasspeld",
+    "hint": "Klein op stropdas"
+   },
+   {
+    "word": "Wanten",
+    "hint": "Dikke handschoen"
+   },
+   {
+    "word": "Kousen",
+    "hint": "Dun om been"
+   },
+   {
+    "word": "Beha",
+    "hint": "Onder het shirt"
+   },
+   {
+    "word": "Slip",
+    "hint": "Onderste laag"
+   },
+   {
+    "word": "Onderbroek",
+    "hint": "Warm eronder"
+   },
+   {
+    "word": "Singlet",
+    "hint": "Sport onder shirt"
+   },
+   {
+    "word": "Lingerie",
+    "hint": "Mooie onderkleding"
+   },
+   {
+    "word": "Stola",
+    "hint": "Schouderwarmer"
+   },
+   {
+    "word": "Hoofddoek",
+    "hint": "Gewikkeld om haar"
+   },
+   {
+    "word": "Tulband",
+    "hint": "Gewikkeld op hoofd"
+   },
+   {
+    "word": "Bandana",
+    "hint": "Driehoek om hals"
+   },
+   {
+    "word": "Pochette",
+    "hint": "Klein feestelijk"
+   },
+   {
+    "word": "Sjerp",
+    "hint": "Band om taille"
+   },
+   {
+    "word": "Kepi",
+    "hint": "Platte klep"
+   },
+   {
+    "word": "Baret",
+    "hint": "Rond, platte kop"
+   },
+   {
+    "word": "Cowboyhoed",
+    "hint": "Westerns"
+   },
+   {
+    "word": "Bivakmuts",
+    "hint": "Tegen de kou"
+   },
+   {
+    "word": "Zonnehoed",
+    "hint": "Brede rand"
+   },
+   {
+    "word": "Vissershoed",
+    "hint": "Stoffen hoed"
+   },
+   {
+    "word": "Schoenen",
+    "hint": "Beschermt de voet"
+   },
+   {
+    "word": "Veterschoen",
+    "hint": "Met strikjes"
+   },
+   {
+    "word": "Loafers",
+    "hint": "Zonder veters"
+   },
+   {
+    "word": "Mocassins",
+    "hint": "Zachte instap"
+   },
+   {
+    "word": "Gympen",
+    "hint": "Rubberen zool"
+   },
+   {
+    "word": "Espadrilles",
+    "hint": "Touw onder"
+   },
+   {
+    "word": "Ballerina's",
+    "hint": "Platte instap"
+   },
+   {
+    "word": "Stilettos",
+    "hint": "Dunne hak"
+   },
+   {
+    "word": "Muiltjes",
+    "hint": "Open achter"
+   },
+   {
+    "word": "Plateauzolen",
+    "hint": "Dikke zool"
+   },
+   {
+    "word": "Derby",
+    "hint": "Veters voor"
+   },
+   {
+    "word": "Rijlaarzen",
+    "hint": "Hoog met hak"
+   },
+   {
+    "word": "Enkellaarzen",
+    "hint": "Tot de enkel"
+   },
+   {
+    "word": "Waterschoenen",
+    "hint": "Voor het strand"
+   },
+   {
+    "word": "Teenslippers",
+    "hint": "Klepper aan voet"
+   },
+   {
+    "word": "Wandelschoenen",
+    "hint": "Voor de bergen"
+   },
+   {
+    "word": "Voetbalschoenen",
+    "hint": "Noppen onder"
+   },
+   {
+    "word": "Skischoenen",
+    "hint": "Stijf en warm"
+   },
+   {
+    "word": "Sloffen",
+    "hint": "Thuis en lui"
+   },
+   {
+    "word": "Katoen",
+    "hint": "Zacht en ademend"
+   },
+   {
+    "word": "Wol",
+    "hint": "Van de schapen"
+   },
+   {
+    "word": "Zijde",
+    "hint": "Glanst licht"
+   },
+   {
+    "word": "Linnen",
+    "hint": "Luchtig en krokant"
+   },
+   {
+    "word": "Fluweel",
+    "hint": "Zacht en dik"
+   },
+   {
+    "word": "Satijn",
+    "hint": "Glanzend zacht"
+   },
+   {
+    "word": "Kant",
+    "hint": "Doorzichtig patroon"
+   },
+   {
+    "word": "Tweed",
+    "hint": "Ruw geweven"
+   },
+   {
+    "word": "Corduroy",
+    "hint": "Geribbeld"
+   },
+   {
+    "word": "Denim",
+    "hint": "Blauwe stof"
+   },
+   {
+    "word": "Fleece",
+    "hint": "Pluizig en warm"
+   },
+   {
+    "word": "Velours",
+    "hint": "Fluweelachtig"
+   },
+   {
+    "word": "Chiffon",
+    "hint": "Doorzichtig licht"
+   },
+   {
+    "word": "Organza",
+    "hint": "Stijf en transparant"
+   },
+   {
+    "word": "Tule",
+    "hint": "Netjes en zacht"
+   },
+   {
+    "word": "Kasjmier",
+    "hint": "Zacht en duur"
+   },
+   {
+    "word": "Leer",
+    "hint": "Huid van dieren"
+   },
+   {
+    "word": "Suède",
+    "hint": "Zacht, geschuurd"
+   },
+   {
+    "word": "Nylon",
+    "hint": "Glanzend synthetisch"
+   },
+   {
+    "word": "Polyester",
+    "hint": "Synthetisch"
+   },
+   {
+    "word": "Viscose",
+    "hint": "Glanzend nagemaakt"
+   },
+   {
+    "word": "Jersey",
+    "hint": "Rekt goed"
+   },
+   {
+    "word": "Flanel",
+    "hint": "Warm en geruit"
+   },
+   {
+    "word": "Brokaat",
+    "hint": "Met gouddraad"
+   },
+   {
+    "word": "Gabardine",
+    "hint": "Stevig en glad"
+   },
+   {
+    "word": "Popeline",
+    "hint": "Strak geweven"
+   },
+   {
+    "word": "Batist",
+    "hint": "Fijn en luchtig"
+   },
+   {
+    "word": "Madras",
+    "hint": "Geruit uit India"
+   },
+   {
+    "word": "Jumpsuit",
+    "hint": "Jurk en broek"
+   },
+   {
+    "word": "Playsuit",
+    "hint": "Kort en heel"
+   },
+   {
+    "word": "Maxi-jurk",
+    "hint": "Tot de enkels"
+   },
+   {
+    "word": "Minirok",
+    "hint": "Heel kort"
+   },
+   {
+    "word": "Plooirok",
+    "hint": "Gevouwen rok"
+   },
+   {
+    "word": "Cocktailjurk",
+    "hint": "Feestelijk, kort"
+   },
+   {
+    "word": "Trouwjurk",
+    "hint": "Voor de plechtigheid"
+   },
+   {
+    "word": "Avondjurk",
+    "hint": "Lang en statig"
+   },
+   {
+    "word": "Kimonojurk",
+    "hint": "Wikkelmodel"
+   },
+   {
+    "word": "Tuinbroek",
+    "hint": "Bib met pijpen"
+   },
+   {
+    "word": "Pofbroek",
+    "hint": "Wijde pijpen"
+   },
+   {
+    "word": "Cargobroek",
+    "hint": "Zakken aan zijkant"
+   },
+   {
+    "word": "Chino",
+    "hint": "Katoenen broek"
+   },
+   {
+    "word": "Skinny",
+    "hint": "Strak om been"
+   },
+   {
+    "word": "Bomberjack",
+    "hint": "Vliegeniersjas"
+   },
+   {
+    "word": "Motorjack",
+    "hint": "Leer voor rit"
+   },
+   {
+    "word": "Leren jack",
+    "hint": "Stoer leer"
+   },
+   {
+    "word": "Kostuum",
+    "hint": "Driedelig"
+   },
+   {
+    "word": "Smokingjasje",
+    "hint": "Zwart met revers"
+   },
+   {
+    "word": "Visserstrui",
+    "hint": "Dikke kabels"
+   },
+   {
+    "word": "Fleecetrui",
+    "hint": "Pluizig bovenstuk"
+   },
+   {
+    "word": "Coltrui",
+    "hint": "Hoge kraag"
+   },
+   {
+    "word": "Croptop",
+    "hint": "Kort bovenstuk"
+   },
+   {
+    "word": "Tanktop",
+    "hint": "Dunne bandjes"
+   },
+   {
+    "word": "Sweater",
+    "hint": "Losse trui"
+   },
+   {
+    "word": "Gebreide trui",
+    "hint": "Handwerk"
+   },
+   {
+    "word": "Doorzichtig bovenstuk",
+    "hint": "Lichtdoorlatend"
+   },
+   {
+    "word": "Uniform",
+    "hint": "Dienst of school"
+   },
+   {
+    "word": "Pyjamashort",
+    "hint": "Zomers slapen"
+   },
+   {
+    "word": "Nachthemd",
+    "hint": "Lang slaapgoed"
+   },
+   {
+    "word": "Badmuts",
+    "hint": "Haar droog"
+   },
+   {
+    "word": "Zwemslip",
+    "hint": "Strak voor zwemmen"
+   },
+   {
+    "word": "Zwembroek",
+    "hint": "Bij het water"
+   },
+   {
+    "word": "Sportbh",
+    "hint": "Stevig in beweging"
+   },
+   {
+    "word": "Dirndl",
+    "hint": "Beierse jurk"
+   },
+   {
+    "word": "Lederhosen",
+    "hint": "Beiers en lederen"
+   },
+   {
+    "word": "Klederdracht",
+    "hint": "Feestelijk regionaal"
+   },
+   {
+    "word": "Djellaba",
+    "hint": "Noord-Afrikaans gewaad"
+   },
+   {
+    "word": "Hanbok",
+    "hint": "Koreaanse jurk"
+   },
+   {
+    "word": "Dashiki",
+    "hint": "Kleurig Afrikaans"
+   },
+   {
+    "word": "Kurta",
+    "hint": "Indiase tuniek"
+   },
+   {
+    "word": "Abaya",
+    "hint": "Lange mantel"
+   },
+   {
+    "word": "Bustier",
+    "hint": "Strak bovenstuk"
+   },
+   {
+    "word": "Overslagjurk",
+    "hint": "Wikkel en knoop"
+   },
+   {
+    "word": "Harembroek",
+    "hint": "Wijde zit"
+   },
+   {
+    "word": "Stretchbroek",
+    "hint": "Rekt mee"
+   },
+   {
+    "word": "Sweatshirt",
+    "hint": "Zachte trui"
+   },
+   {
+    "word": "Zomerjurk",
+    "hint": "Licht en luchtig"
+   },
+   {
+    "word": "Regenlaarzen",
+    "hint": "Rubber om been"
+   },
+   {
+    "word": "Slobbertrui",
+    "hint": "Ruim en warm"
+   },
+   {
+    "word": "Blouson",
+    "hint": "Korte jas"
+   },
+   {
+    "word": "Clutch",
+    "hint": "Feestelijk klein"
+   },
+   {
+    "word": "Schoudertas",
+    "hint": "Over de schouder"
+   },
+   {
+    "word": "Heuptasje",
+    "hint": "Om de heup"
+   },
+   {
+    "word": "Sneeuwbroek",
+    "hint": "Warm buiten"
+   },
+   {
+    "word": "Thermokleding",
+    "hint": "Lagen en warmte"
+   },
+   {
+    "word": "Onderlaag",
+    "hint": "Dun eronder"
+   }
+  ]
+ },
+ {
+  "id": "hobbys",
+  "name": "Hobby's",
+  "emoji": "🎨",
+  "words": [
+   {
+    "word": "Tuinieren",
+    "hint": "Groene vingers"
+   },
+   {
+    "word": "Breien",
+    "hint": "Warme spullen"
+   },
+   {
+    "word": "Haken",
+    "hint": "Lussen trekken"
+   },
+   {
+    "word": "Schilderen",
+    "hint": "Kwast en kleur"
+   },
+   {
+    "word": "Fotograferen",
+    "hint": "Lens en licht"
+   },
+   {
+    "word": "Koken",
+    "hint": "Pannen en vuur"
+   },
+   {
+    "word": "Bakken",
+    "hint": "Oven warm"
+   },
+   {
+    "word": "Lezen",
+    "hint": "Stille avond"
+   },
+   {
+    "word": "Puzzelen",
+    "hint": "Stukken samen"
+   },
+   {
+    "word": "Schaken",
+    "hint": "Koningsspel"
+   },
+   {
+    "word": "Bordspelen",
+    "hint": "Dobbelsteen en pion"
+   },
+   {
+    "word": "Kaarten",
+    "hint": "Stapel en schuiven"
+   },
+   {
+    "word": "Vissen",
+    "hint": "Geduld op oever"
+   },
+   {
+    "word": "Wandelen",
+    "hint": "Rustig lopen"
+   },
+   {
+    "word": "Zwemmen",
+    "hint": "Bad en slag"
+   },
+   {
+    "word": "Yoga",
+    "hint": "Ademhalen en rekken"
+   },
+   {
+    "word": "Pilates",
+    "hint": "Rekken en controle"
+   },
+   {
+    "word": "Dansen",
+    "hint": "Ritme en voeten"
+   },
+   {
+    "word": "Zingen",
+    "hint": "Stem en microfoon"
+   },
+   {
+    "word": "Tekenen",
+    "hint": "Lijn en schets"
+   },
+   {
+    "word": "Beeldhouwen",
+    "hint": "Vorm uit blok"
+   },
+   {
+    "word": "Keramiek",
+    "hint": "Oven en glazuur"
+   },
+   {
+    "word": "Modelbouw",
+    "hint": "Kleine schaal"
+   },
+   {
+    "word": "Knutselen",
+    "hint": "Plakken en knippen"
+   },
+   {
+    "word": "Origami",
+    "hint": "Vouwwerk"
+   },
+   {
+    "word": "Scrapbooking",
+    "hint": "Herinneringen plakken"
+   },
+   {
+    "word": "Vogelspotten",
+    "hint": "Stil en geduldig"
+   },
+   {
+    "word": "Sterrenkijken",
+    "hint": "Donkere nacht"
+   },
+   {
+    "word": "Geocaching",
+    "hint": "Verstopte vondst"
+   },
+   {
+    "word": "Paardrijden",
+    "hint": "Zadel en teugel"
+   },
+   {
+    "word": "Klimmen",
+    "hint": "Grepen en touw"
+   },
+   {
+    "word": "Duiken",
+    "hint": "Zuurstof op rug"
+   },
+   {
+    "word": "Surfen",
+    "hint": "Plank op golven"
+   },
+   {
+    "word": "Skiën",
+    "hint": "Berghang"
+   },
+   {
+    "word": "Schaatsen",
+    "hint": "Kou en snelheid"
+   },
+   {
+    "word": "Bowlen",
+    "hint": "Lange baan"
+   },
+   {
+    "word": "Darten",
+    "hint": "Roos op bord"
+   },
+   {
+    "word": "Biljarten",
+    "hint": "Groen laken"
+   },
+   {
+    "word": "Golfen",
+    "hint": "Groen en stil"
+   },
+   {
+    "word": "Tennis",
+    "hint": "Gras of klei"
+   },
+   {
+    "word": "Toneelspelen",
+    "hint": "Rollen en repetitie"
+   },
+   {
+    "word": "Improvisatie",
+    "hint": "Zonder voorbereiding"
+   },
+   {
+    "word": "Gamen",
+    "hint": "Scherm en knoppen"
+   },
+   {
+    "word": "Filmen",
+    "hint": "Opname en knip"
+   },
+   {
+    "word": "Podcasten",
+    "hint": "Mic en gesprek"
+   },
+   {
+    "word": "Bloggen",
+    "hint": "Woorden op web"
+   },
+   {
+    "word": "Dagboek",
+    "hint": "Gedachten vastleggen"
+   },
+   {
+    "word": "Kleurboek",
+    "hint": "Kleuren binnen lijntjes"
+   },
+   {
+    "word": "Quilten",
+    "hint": "Lappendeken"
+   },
+   {
+    "word": "Borduren",
+    "hint": "Hoepel en garen"
+   },
+   {
+    "word": "Macramé",
+    "hint": "Knopenkunst"
+   },
+   {
+    "word": "Vilten",
+    "hint": "Nat en warm"
+   },
+   {
+    "word": "Kaarsen maken",
+    "hint": "Geur en vorm"
+   },
+   {
+    "word": "Zeep maken",
+    "hint": "Geurig bad"
+   },
+   {
+    "word": "Imkeren",
+    "hint": "Honing en kast"
+   },
+   {
+    "word": "Aquarium",
+    "hint": "Glazen wereld"
+   },
+   {
+    "word": "Duivensport",
+    "hint": "Vlucht en klok"
+   },
+   {
+    "word": "Sudoku",
+    "hint": "Negen bij negen"
+   },
+   {
+    "word": "Kwartetten",
+    "hint": "Plaatjes verzamelen"
+   },
+   {
+    "word": "Pokeren",
+    "hint": "Inzet en gezicht"
+   },
+   {
+    "word": "Bridgen",
+    "hint": "Paar tegen paar"
+   },
+   {
+    "word": "Mandala",
+    "hint": "Kleurrijk rond"
+   },
+   {
+    "word": "Houtbewerken",
+    "hint": "Spanen en schaaf"
+   },
+   {
+    "word": "Timmeren",
+    "hint": "Bouwplaats en hamer"
+   },
+   {
+    "word": "Naaien",
+    "hint": "Patroon en pasvorm"
+   },
+   {
+    "word": "Hardlopen",
+    "hint": "Rondje om wijk"
+   },
+   {
+    "word": "Kickboksen",
+    "hint": "Trappen en slaan"
+   },
+   {
+    "word": "Judo",
+    "hint": "Zachte val"
+   },
+   {
+    "word": "Karate",
+    "hint": "Kata en kreet"
+   },
+   {
+    "word": "Tai chi",
+    "hint": "Park, ochtend"
+   },
+   {
+    "word": "Padel",
+    "hint": "Glazen wand"
+   },
+   {
+    "word": "Squash",
+    "hint": "Snelle rally"
+   },
+   {
+    "word": "Badminton",
+    "hint": "Veertjes in lucht"
+   },
+   {
+    "word": "Basketbal",
+    "hint": "Lengte en dribbel"
+   },
+   {
+    "word": "Voetballen",
+    "hint": "Grasveld en ploeg"
+   },
+   {
+    "word": "Hockey",
+    "hint": "Stick en bal"
+   },
+   {
+    "word": "Handbal",
+    "hint": "Gooien en vangen"
+   },
+   {
+    "word": "Volleybal",
+    "hint": "Net en bal"
+   },
+   {
+    "word": "Rugby",
+    "hint": "Ovale bal"
+   },
+   {
+    "word": "Cricket",
+    "hint": "Wicket en bat"
+   },
+   {
+    "word": "Honkbal",
+    "hint": "Slag en diamant"
+   },
+   {
+    "word": "Softbal",
+    "hint": "Zachte variant"
+   },
+   {
+    "word": "Waterpolo",
+    "hint": "Bal in bad"
+   },
+   {
+    "word": "Schermen",
+    "hint": "Degen en masker"
+   },
+   {
+    "word": "Boogschieten",
+    "hint": "Spanning en mikpunt"
+   },
+   {
+    "word": "Freerunning",
+    "hint": "Stad als speeltuin"
+   },
+   {
+    "word": "Parkour",
+    "hint": "Hindernissen rennen"
+   },
+   {
+    "word": "Skaten",
+    "hint": "Rail en plank"
+   },
+   {
+    "word": "Snowboarden",
+    "hint": "Plank in sneeuw"
+   },
+   {
+    "word": "Skeeleren",
+    "hint": "Wielen onder schoen"
+   },
+   {
+    "word": "Roeien",
+    "hint": "Riemen en ritme"
+   },
+   {
+    "word": "Kanoën",
+    "hint": "Peddel en stroom"
+   },
+   {
+    "word": "Zeilen",
+    "hint": "Wind in zeil"
+   },
+   {
+    "word": "Windsurfen",
+    "hint": "Plank met zeil"
+   },
+   {
+    "word": "Kitesurfen",
+    "hint": "Vlieger en board"
+   },
+   {
+    "word": "Paragliden",
+    "hint": "Zweven onder doek"
+   },
+   {
+    "word": "Wakeboarden",
+    "hint": "Kabel en plank"
+   },
+   {
+    "word": "Mountainbiken",
+    "hint": "Modder op berg"
+   },
+   {
+    "word": "Wielrennen",
+    "hint": "Peloton en pedalen"
+   },
+   {
+    "word": "Triatlon",
+    "hint": "Drie disciplines"
+   },
+   {
+    "word": "Marathon",
+    "hint": "Veel kilometers"
+   },
+   {
+    "word": "Spinning",
+    "hint": "Fiets zonder weg"
+   },
+   {
+    "word": "Zumba",
+    "hint": "Latijnse ritmes"
+   },
+   {
+    "word": "Crossfit",
+    "hint": "Hard en gevarieerd"
+   },
+   {
+    "word": "Aerobics",
+    "hint": "Pompen op muziek"
+   },
+   {
+    "word": "Fitness",
+    "hint": "Zaal en gewichten"
+   },
+   {
+    "word": "Gewichtheffen",
+    "hint": "Zware stangen"
+   },
+   {
+    "word": "Boksen",
+    "hint": "Handschoenen en ring"
+   },
+   {
+    "word": "Worstelen",
+    "hint": "Matje en houdgreep"
+   },
+   {
+    "word": "Aikido",
+    "hint": "Zachte techniek"
+   },
+   {
+    "word": "Taekwondo",
+    "hint": "Koreaanse trappen"
+   },
+   {
+    "word": "Capoeira",
+    "hint": "Dans en vechten"
+   },
+   {
+    "word": "Jiu-jitsu",
+    "hint": "Grip en hefboom"
+   },
+   {
+    "word": "Kendo",
+    "hint": "Bamboe zwaard"
+   },
+   {
+    "word": "Motorcross",
+    "hint": "Modder en sprongen"
+   },
+   {
+    "word": "Autosport",
+    "hint": "Circuit en snelheid"
+   },
+   {
+    "word": "Rolschaatsen",
+    "hint": "Vier wielen onder"
+   },
+   {
+    "word": "IJshockey",
+    "hint": "Puck over ijs"
+   },
+   {
+    "word": "Curling",
+    "hint": "Stenen op ijs"
+   },
+   {
+    "word": "Jeu de boules",
+    "hint": "Kogels op zand"
+   },
+   {
+    "word": "Sjoelen",
+    "hint": "Schijven en bakken"
+   },
+   {
+    "word": "Petanque",
+    "hint": "Kogels naar cirkel"
+   },
+   {
+    "word": "Minigolf",
+    "hint": "Kleine baan"
+   },
+   {
+    "word": "Frisbeegolf",
+    "hint": "Schijf in mand"
+   },
+   {
+    "word": "Kaatsen",
+    "hint": "Bal met hand"
+   },
+   {
+    "word": "Korfbal",
+    "hint": "Mand en team"
+   },
+   {
+    "word": "Tafeltennis",
+    "hint": "Klein balletje"
+   },
+   {
+    "word": "Vliegeren",
+    "hint": "Staart in wind"
+   },
+   {
+    "word": "Modelvliegen",
+    "hint": "Afstandsbediening in lucht"
+   },
+   {
+    "word": "Sportschieten",
+    "hint": "Doel op afstand"
+   },
+   {
+    "word": "Aquarelleren",
+    "hint": "Water en pigment"
+   },
+   {
+    "word": "Pasteltekenen",
+    "hint": "Krijtjes zacht"
+   },
+   {
+    "word": "Graveren",
+    "hint": "Metaal krassen"
+   },
+   {
+    "word": "Linosnede",
+    "hint": "Snijden in plaat"
+   },
+   {
+    "word": "Zeefdruk",
+    "hint": "Stencil en inkt"
+   },
+   {
+    "word": "Glasbewerking",
+    "hint": "Hitte en vorm"
+   },
+   {
+    "word": "Glas-in-lood",
+    "hint": "Gekleurde ruit"
+   },
+   {
+    "word": "Mozaïek",
+    "hint": "Steentjes lijmen"
+   },
+   {
+    "word": "Stempelen",
+    "hint": "Stempels en inkt"
+   },
+   {
+    "word": "Kalligrafie",
+    "hint": "Mooi schrift"
+   },
+   {
+    "word": "Handlettering",
+    "hint": "Letters met kwast"
+   },
+   {
+    "word": "Patchwork",
+    "hint": "Lapjes ineen"
+   },
+   {
+    "word": "Kruissteek",
+    "hint": "Geteld borduurwerk"
+   },
+   {
+    "word": "Spinnen",
+    "hint": "Draad maken"
+   },
+   {
+    "word": "Weven",
+    "hint": "Draden in rooster"
+   },
+   {
+    "word": "Lederbewerking",
+    "hint": "Huid vormen"
+   },
+   {
+    "word": "Sieraden maken",
+    "hint": "Draad en kralen"
+   },
+   {
+    "word": "Kralenwerk",
+    "hint": "Stukjes rijgen"
+   },
+   {
+    "word": "Bloemschikken",
+    "hint": "Stengel en vaas"
+   },
+   {
+    "word": "Taartdecoreren",
+    "hint": "Spuitzak en glazuur"
+   },
+   {
+    "word": "Chocolade maken",
+    "hint": "Smelten en vormen"
+   },
+   {
+    "word": "Wijn maken",
+    "hint": "Druiven in vat"
+   },
+   {
+    "word": "Bier brouwen",
+    "hint": "Hop en gist"
+   },
+   {
+    "word": "Fermenteren",
+    "hint": "Zuur en tijd"
+   },
+   {
+    "word": "Kruiden kweken",
+    "hint": "Potje op vensterbank"
+   },
+   {
+    "word": "Bonsai",
+    "hint": "Kleine boom"
+   },
+   {
+    "word": "Orchideeën kweken",
+    "hint": "Vensterbankbloemen"
+   },
+   {
+    "word": "Cactussen",
+    "hint": "Stekels in pot"
+   },
+   {
+    "word": "Vogelhouderij",
+    "hint": "Kooi en zang"
+   },
+   {
+    "word": "Pluimvee houden",
+    "hint": "Kippen op erf"
+   },
+   {
+    "word": "Paddenstoelen zoeken",
+    "hint": "Bos en vocht"
+   },
+   {
+    "word": "Ganzenbord",
+    "hint": "Oud dobbelspel"
+   },
+   {
+    "word": "Triominos",
+    "hint": "Driehoekige stenen"
+   },
+   {
+    "word": "Rummikub",
+    "hint": "Cijfers en reeks"
+   },
+   {
+    "word": "Dammen",
+    "hint": "Schijven schuin"
+   },
+   {
+    "word": "Go",
+    "hint": "Oosters bordspel"
+   },
+   {
+    "word": "Mens-erger-je-niet",
+    "hint": "Pion en dobbel"
+   },
+   {
+    "word": "Escape room",
+    "hint": "Op tijd buiten"
+   },
+   {
+    "word": "Quizzen",
+    "hint": "Vragen en teams"
+   },
+   {
+    "word": "Live-rollenspel",
+    "hint": "Verkleed en acteren"
+   },
+   {
+    "word": "Dungeons en draken",
+    "hint": "Avonturen met dobbelstenen"
+   },
+   {
+    "word": "Miniaturen schilderen",
+    "hint": "Kleine figuurtjes"
+   },
+   {
+    "word": "Legoën",
+    "hint": "Blokjes bouwen"
+   },
+   {
+    "word": "Kruiswoordpuzzel",
+    "hint": "Hokjes en letters"
+   },
+   {
+    "word": "Woordzoeker",
+    "hint": "Letters zoeken"
+   },
+   {
+    "word": "Breinbreker",
+    "hint": "Hersenkraker"
+   },
+   {
+    "word": "Gitaar spelen",
+    "hint": "Snaren en akkoorden"
+   },
+   {
+    "word": "Pianospelen",
+    "hint": "Toetsen en pedaal"
+   },
+   {
+    "word": "Drummen",
+    "hint": "Stokken en vel"
+   },
+   {
+    "word": "Blokfluit",
+    "hint": "Vingers en gaatjes"
+   },
+   {
+    "word": "Muziek maken",
+    "hint": "Klanken bouwen"
+   },
+   {
+    "word": "DJ-en",
+    "hint": "Mix en draaitafel"
+   },
+   {
+    "word": "Beatboxen",
+    "hint": "Mond als drumstel"
+   },
+   {
+    "word": "Rappen",
+    "hint": "Woorden op beat"
+   },
+   {
+    "word": "Songwriting",
+    "hint": "Tekst en melodie"
+   },
+   {
+    "word": "Hiken",
+    "hint": "Rugzak en pad"
+   },
+   {
+    "word": "Kamperen",
+    "hint": "Tent in bos"
+   },
+   {
+    "word": "Trektocht",
+    "hint": "Dagen onderweg"
+   },
+   {
+    "word": "Speurtocht",
+    "hint": "Opdrachten in stad"
+   },
+   {
+    "word": "Stadswandeling",
+    "hint": "Gids en route"
+   },
+   {
+    "word": "Speleologie",
+    "hint": "Grotten in"
+   },
+   {
+    "word": "Bergbeklimmen",
+    "hint": "Top op hoogte"
+   },
+   {
+    "word": "Ballonvaren",
+    "hint": "Vuur en hoogte"
+   },
+   {
+    "word": "Hondensport",
+    "hint": "Hindernis en fluit"
+   },
+   {
+    "word": "Hondentraining",
+    "hint": "Zitten en blijven"
+   },
+   {
+    "word": "Oldtimers restaureren",
+    "hint": "Roest en onderdelen"
+   },
+   {
+    "word": "Modeltreinen",
+    "hint": "Rails op tafel"
+   },
+   {
+    "word": "Radioamateur",
+    "hint": "Zenden op frequentie"
+   },
+   {
+    "word": "Vloggen",
+    "hint": "Filmen voor kanaal"
+   },
+   {
+    "word": "Stopmotion",
+    "hint": "Beeld voor beeld"
+   },
+   {
+    "word": "Cosplay",
+    "hint": "Kostuum van held"
+   },
+   {
+    "word": "Kaasmaken",
+    "hint": "Melk en wei"
+   },
+   {
+    "word": "Koffie roosteren",
+    "hint": "Bonen op vuur"
+   },
+   {
+    "word": "Series kijken",
+    "hint": "Avondje bank"
+   },
+   {
+    "word": "Theater bezoeken",
+    "hint": "Stoelen en pauze"
+   },
+   {
+    "word": "Museumbezoek",
+    "hint": "Rondje langs zalen"
+   },
+   {
+    "word": "Concert bezoeken",
+    "hint": "Muziek live"
+   },
+   {
+    "word": "Festivalgaan",
+    "hint": "Tent en modder"
+   },
+   {
+    "word": "Poëzie schrijven",
+    "hint": "Rijm en ritme"
+   },
+   {
+    "word": "Fietstochten",
+    "hint": "Toertocht in groep"
+   },
+   {
+    "word": "Jongleren",
+    "hint": "Ballen in lucht"
+   },
+   {
+    "word": "Goochelen",
+    "hint": "Truc in mouw"
+   },
+   {
+    "word": "Balletdansen",
+    "hint": "Spitzen en barre"
+   },
+   {
+    "word": "Stepdansen",
+    "hint": "Klikken op vloer"
+   }
+  ]
+ },
+ {
+  "id": "feest",
+  "name": "Feestdagen & Feest",
+  "emoji": "🎉",
+  "words": [
+   {
+    "word": "Sinterklaas",
+    "hint": "Mijter en staf"
+   },
+   {
+    "word": "Koningsdag",
+    "hint": "Vrije markt"
+   },
+   {
+    "word": "Carnaval",
+    "hint": "Verkleed rondlopen"
+   },
+   {
+    "word": "Kerstmis",
+    "hint": "Gezinsfeest december"
+   },
+   {
+    "word": "Pasen",
+    "hint": "Lenteweekend"
+   },
+   {
+    "word": "Halloween",
+    "hint": "Enge verkleedavond"
+   },
+   {
+    "word": "Nieuwjaar",
+    "hint": "Aftellen om twaalf"
+   },
+   {
+    "word": "Oud en Nieuw",
+    "hint": "Avond vol vonken"
+   },
+   {
+    "word": "Valentijnsdag",
+    "hint": "Verliefd in februari"
+   },
+   {
+    "word": "Moederdag",
+    "hint": "Bloemen en bedankjes"
+   },
+   {
+    "word": "Vaderdag",
+    "hint": "Dag van pa"
+   },
+   {
+    "word": "Sint-Maarten",
+    "hint": "Lichtjes in november"
+   },
+   {
+    "word": "Dodenherdenking",
+    "hint": "Stille avond"
+   },
+   {
+    "word": "Bevrijdingsdag",
+    "hint": "Vieren na oorlog"
+   },
+   {
+    "word": "Hemelvaart",
+    "hint": "Vrije donderdag"
+   },
+   {
+    "word": "Pinksteren",
+    "hint": "Lang weekend"
+   },
+   {
+    "word": "Driekoningen",
+    "hint": "Zingen aan deuren"
+   },
+   {
+    "word": "Dia de los Muertos",
+    "hint": "Kleurrijke altaren"
+   },
+   {
+    "word": "Divali",
+    "hint": "Olielampjes in huis"
+   },
+   {
+    "word": "Chanoeka",
+    "hint": "Gouden kandelaar"
+   },
+   {
+    "word": "Ramadan",
+    "hint": "Maand van bezinning"
+   },
+   {
+    "word": "Eid",
+    "hint": "Familie en gebak"
+   },
+   {
+    "word": "Kwanzaa",
+    "hint": "Zeven dagen"
+   },
+   {
+    "word": "Chinees Nieuwjaar",
+    "hint": "Dansende draak"
+   },
+   {
+    "word": "Verjaardag",
+    "hint": "Jaarlijks feestje"
+   },
+   {
+    "word": "Bruiloft",
+    "hint": "Feest in wit"
+   },
+   {
+    "word": "Doopfeest",
+    "hint": "Eerste kerkgang"
+   },
+   {
+    "word": "Jubileum",
+    "hint": "Mijlpaal bereikt"
+   },
+   {
+    "word": "Vrijgezellenfeest",
+    "hint": "Laatste avond vrij"
+   },
+   {
+    "word": "Kinderfeestje",
+    "hint": "Kleine gasten"
+   },
+   {
+    "word": "Barbecue",
+    "hint": "Rook boven tuin"
+   },
+   {
+    "word": "Housewarming",
+    "hint": "Eerste bezoek"
+   },
+   {
+    "word": "Afscheidsfeest",
+    "hint": "Laatste werkdag"
+   },
+   {
+    "word": "Babyshower",
+    "hint": "Kleine kleertjes"
+   },
+   {
+    "word": "Gender reveal",
+    "hint": "Verborgen kleur"
+   },
+   {
+    "word": "Sweet sixteen",
+    "hint": "Net volwassen"
+   },
+   {
+    "word": "Bal",
+    "hint": "Dansvloer en walsen"
+   },
+   {
+    "word": "Kermis",
+    "hint": "Lawaai en lichtjes"
+   },
+   {
+    "word": "Kerstdiner",
+    "hint": "Tafel vol gerechten"
+   },
+   {
+    "word": "Paasbrunch",
+    "hint": "Lang ontbijten"
+   },
+   {
+    "word": "Kerstmarkt",
+    "hint": "Kraampjes in winter"
+   },
+   {
+    "word": "Festival",
+    "hint": "Muziek op weiland"
+   },
+   {
+    "word": "Oktoberfest",
+    "hint": "Herfst met bier"
+   },
+   {
+    "word": "Mardi Gras",
+    "hint": "Kralen en paraderen"
+   },
+   {
+    "word": "Jaarmarkt",
+    "hint": "Kraampjes en koopjes"
+   },
+   {
+    "word": "Kroning",
+    "hint": "Plechtig in kerk"
+   },
+   {
+    "word": "Huwelijksverjaardag",
+    "hint": "Samen jaren"
+   },
+   {
+    "word": "Pensioenfeest",
+    "hint": "Laatste werkdag"
+   },
+   {
+    "word": "Sinterklaasintocht",
+    "hint": "Kinderen langs kade"
+   },
+   {
+    "word": "Kerstavond",
+    "hint": "Vooravond van feest"
+   },
+   {
+    "word": "Oudejaarsavond",
+    "hint": "Laatste avond jaar"
+   },
+   {
+    "word": "Oliebollen",
+    "hint": "Gefrituurd gebak"
+   },
+   {
+    "word": "Vastenavond",
+    "hint": "Verkleed met pannenkoek"
+   },
+   {
+    "word": "Goede Vrijdag",
+    "hint": "Donkere kerkdag"
+   },
+   {
+    "word": "Paasmaandag",
+    "hint": "Vrije lentemaandag"
+   },
+   {
+    "word": "Allerheiligen",
+    "hint": "Kerkhofbezoek"
+   },
+   {
+    "word": "Allerzielen",
+    "hint": "Herinneren aan dierbaren"
+   },
+   {
+    "word": "Sint-Jansdag",
+    "hint": "Vlammen in juni"
+   },
+   {
+    "word": "Trouwdag",
+    "hint": "Ring met datum"
+   },
+   {
+    "word": "Luilak",
+    "hint": "Lawaai bij zonsopgang"
+   },
+   {
+    "word": "Bloemencorso",
+    "hint": "Parade met kleur"
+   },
+   {
+    "word": "Lentefeest",
+    "hint": "Zonnige ontwaking"
+   },
+   {
+    "word": "Oogstfeest",
+    "hint": "Dank om opbrengst"
+   },
+   {
+    "word": "Zomerfeest",
+    "hint": "Tuinfeest met parasols"
+   },
+   {
+    "word": "Vuurwerk",
+    "hint": "Knal en gloed"
+   },
+   {
+    "word": "Kerstboom",
+    "hint": "Groen met slingers"
+   },
+   {
+    "word": "Kerststal",
+    "hint": "Beeldjes in stal"
+   },
+   {
+    "word": "Paasontbijt",
+    "hint": "Vroeg aan tafel"
+   },
+   {
+    "word": "Paasvuur",
+    "hint": "Vlammen op heuvel"
+   },
+   {
+    "word": "Jaarwisseling",
+    "hint": "Einde van jaar"
+   },
+   {
+    "word": "Nieuwjaarsreceptie",
+    "hint": "Zakelijke borrel"
+   },
+   {
+    "word": "Reünie",
+    "hint": "Oude vrienden terug"
+   },
+   {
+    "word": "Verlovingsfeest",
+    "hint": "Belofte vooraf"
+   },
+   {
+    "word": "Sint-Lucia",
+    "hint": "Lichtjes in december"
+   },
+   {
+    "word": "Pakjesavond",
+    "hint": "Geschenken na donker"
+   },
+   {
+    "word": "Schoen zetten",
+    "hint": "Vóór de haard"
+   },
+   {
+    "word": "Pepernoten",
+    "hint": "Kruidige bolletjes"
+   },
+   {
+    "word": "Speculaas",
+    "hint": "Houten vorm"
+   },
+   {
+    "word": "Taai-taai",
+    "hint": "Zachte kruidkoek"
+   },
+   {
+    "word": "Kruidnoten",
+    "hint": "Klein en hard"
+   },
+   {
+    "word": "Kerstkrans",
+    "hint": "Rond op deur"
+   },
+   {
+    "word": "Adventskrans",
+    "hint": "Aftellen naar kerst"
+   },
+   {
+    "word": "Advent",
+    "hint": "Weken voor kerst"
+   },
+   {
+    "word": "Kerstlied",
+    "hint": "Zingen met koor"
+   },
+   {
+    "word": "Kerstpakket",
+    "hint": "Van de werkgever"
+   },
+   {
+    "word": "Kerstbal",
+    "hint": "Hangt aan takken"
+   },
+   {
+    "word": "Kerstkaart",
+    "hint": "Wintergroet per post"
+   },
+   {
+    "word": "Kerstlichtjes",
+    "hint": "Gloeiend in tuin"
+   },
+   {
+    "word": "Kerstmuts",
+    "hint": "Witte pompon"
+   },
+   {
+    "word": "Surprise",
+    "hint": "Met een rijmpje"
+   },
+   {
+    "word": "Nieuwjaarsduik",
+    "hint": "Huiveren in zee"
+   },
+   {
+    "word": "Vuurpijl",
+    "hint": "Hoog de lucht"
+   },
+   {
+    "word": "Sterretje",
+    "hint": "Vonken in hand"
+   },
+   {
+    "word": "Confetti",
+    "hint": "Kleine papiertjes"
+   },
+   {
+    "word": "Serpentine",
+    "hint": "Gekrulde strook"
+   },
+   {
+    "word": "Slingers",
+    "hint": "Hangen aan muur"
+   },
+   {
+    "word": "Ballonnen",
+    "hint": "Zweven boven tafel"
+   },
+   {
+    "word": "Feesthoed",
+    "hint": "Gekleurde kegel"
+   },
+   {
+    "word": "Pinata",
+    "hint": "Gevuld met snoep"
+   },
+   {
+    "word": "Fopneus",
+    "hint": "Grappig op gezicht"
+   },
+   {
+    "word": "Kaarsje",
+    "hint": "Wensen en blazen"
+   },
+   {
+    "word": "Taart",
+    "hint": "Met slagroom"
+   },
+   {
+    "word": "Cupcake",
+    "hint": "Klein gebakje"
+   },
+   {
+    "word": "Punchkom",
+    "hint": "Drank voor velen"
+   },
+   {
+    "word": "Kaasplankje",
+    "hint": "Hapjes op hout"
+   },
+   {
+    "word": "Gastenboek",
+    "hint": "Persoonlijke boodschappen"
+   },
+   {
+    "word": "Uitnodiging",
+    "hint": "Verzoek om komst"
+   },
+   {
+    "word": "Traktatie",
+    "hint": "Uitdeelcadeau"
+   },
+   {
+    "word": "Kadopapier",
+    "hint": "Om het geschenk"
+   },
+   {
+    "word": "Strik",
+    "hint": "Bovenop het pakje"
+   },
+   {
+    "word": "Tuut",
+    "hint": "Blaasding met veer"
+   },
+   {
+    "word": "Champagne",
+    "hint": "Bruisend in glazen"
+   },
+   {
+    "word": "Stoelendans",
+    "hint": "Rondjes om rij"
+   },
+   {
+    "word": "Flessentrekken",
+    "hint": "Draaien op tafel"
+   },
+   {
+    "word": "Pakjesspel",
+    "hint": "Laag voor laag"
+   },
+   {
+    "word": "Sjoelen",
+    "hint": "Schijven en punten"
+   },
+   {
+    "word": "Karaoke",
+    "hint": "Tekst op scherm"
+   },
+   {
+    "word": "Pubquiz",
+    "hint": "Kroegvragen"
+   },
+   {
+    "word": "Escaperoom",
+    "hint": "Puzzelen met tijd"
+   },
+   {
+    "word": "Bowlingavond",
+    "hint": "Strikes op baan"
+   },
+   {
+    "word": "Lasergamen",
+    "hint": "Donker en neonlicht"
+   },
+   {
+    "word": "Kroegentocht",
+    "hint": "Rondje langs bars"
+   },
+   {
+    "word": "Gourmetten",
+    "hint": "Koken aan tafel"
+   },
+   {
+    "word": "Fondueavond",
+    "hint": "Kaasdompelen"
+   },
+   {
+    "word": "Speurtocht",
+    "hint": "Zoeken met kaart"
+   },
+   {
+    "word": "Playbackshow",
+    "hint": "Lipsynchroon podium"
+   },
+   {
+    "word": "Dansvloer",
+    "hint": "Ruimte voor bewegen"
+   },
+   {
+    "word": "Fotobooth",
+    "hint": "Verkleed kiekje"
+   },
+   {
+    "word": "Quizavond",
+    "hint": "Vragen en antwoorden"
+   },
+   {
+    "word": "Filmavond",
+    "hint": "Donker met kussen"
+   },
+   {
+    "word": "Pokeravond",
+    "hint": "Fiches op tafel"
+   },
+   {
+    "word": "Themafeest",
+    "hint": "Verplicht verkleed"
+   },
+   {
+    "word": "Maskerbal",
+    "hint": "Gemaskerd dansen"
+   },
+   {
+    "word": "Gala",
+    "hint": "Chique avond"
+   },
+   {
+    "word": "Afterparty",
+    "hint": "Na middernacht verder"
+   },
+   {
+    "word": "Kinderdisco",
+    "hint": "Kleine dansvloer"
+   },
+   {
+    "word": "Receptie",
+    "hint": "Staand met hapjes"
+   },
+   {
+    "word": "Borrel",
+    "hint": "Na werktijd"
+   },
+   {
+    "word": "Pride",
+    "hint": "Regenboogvlaggen"
+   },
+   {
+    "word": "Gentse Feesten",
+    "hint": "Tien dagen plezier"
+   },
+   {
+    "word": "Nationale feestdag",
+    "hint": "Vlaggen en parade"
+   },
+   {
+    "word": "Dag van de Arbeid",
+    "hint": "Spandoeken en vrij"
+   },
+   {
+    "word": "Wereldvrouwendag",
+    "hint": "Gelijke rechten"
+   },
+   {
+    "word": "Sint-Joris",
+    "hint": "Heilige op paard"
+   },
+   {
+    "word": "Oudejaarsconference",
+    "hint": "Komiek bij jaarwissel"
+   },
+   {
+    "word": "Vastelaovend",
+    "hint": "Limburgse vrolijkheid"
+   },
+   {
+    "word": "Prinsenbal",
+    "hint": "Vorstelijk dansen"
+   },
+   {
+    "word": "Tweede Kerstdag",
+    "hint": "Rustige feestdag"
+   },
+   {
+    "word": "Eerste Paasdag",
+    "hint": "Lentezondag"
+   },
+   {
+    "word": "Witte Donderdag",
+    "hint": "Avondmaal in kerk"
+   },
+   {
+    "word": "Palmpasen",
+    "hint": "Takjes en stoet"
+   },
+   {
+    "word": "Aswoensdag",
+    "hint": "Kruisje op voorhoofd"
+   },
+   {
+    "word": "Mariä Hemelvaart",
+    "hint": "Kerkdag in augustus"
+   },
+   {
+    "word": "Kermesse",
+    "hint": "Stadsfeest met kramen"
+   },
+   {
+    "word": "Ommegang",
+    "hint": "Oude stoet"
+   },
+   {
+    "word": "Schoolfeest",
+    "hint": "Ouders op bezoek"
+   },
+   {
+    "word": "Sportdag",
+    "hint": "Medailles en rennen"
+   },
+   {
+    "word": "Eindfeest",
+    "hint": "Na het examen"
+   },
+   {
+    "word": "Studentenfeest",
+    "hint": "Kamer vol mensen"
+   },
+   {
+    "word": "Bruidsboeket",
+    "hint": "Gebonden bloemen"
+   },
+   {
+    "word": "Bruidstaart",
+    "hint": "Lagen en versiering"
+   },
+   {
+    "word": "Trouwring",
+    "hint": "Ring om vinger"
+   },
+   {
+    "word": "Gouden bruiloft",
+    "hint": "Samen half eeuw"
+   },
+   {
+    "word": "Zilveren bruiloft",
+    "hint": "Samen kwart eeuw"
+   },
+   {
+    "word": "Diamanten bruiloft",
+    "hint": "Zestig jaar samen"
+   },
+   {
+    "word": "Huldiging",
+    "hint": "Applaus en speech"
+   },
+   {
+    "word": "Lintjesregen",
+    "hint": "Speld op borst"
+   },
+   {
+    "word": "Dankdag",
+    "hint": "Kalkoen op tafel"
+   },
+   {
+    "word": "Kermisattractie",
+    "hint": "Snel en hoog"
+   },
+   {
+    "word": "Vlooienmarkt",
+    "hint": "Tweedehands schatten"
+   },
+   {
+    "word": "Rommelmarkt",
+    "hint": "Spullen voor weinig"
+   },
+   {
+    "word": "Braderie",
+    "hint": "Straat vol koopjes"
+   },
+   {
+    "word": "Dorpsfeest",
+    "hint": "Heel het dorp"
+   },
+   {
+    "word": "Buurtbarbecue",
+    "hint": "Buren aan vuur"
+   },
+   {
+    "word": "Opening",
+    "hint": "Schaar en lint"
+   },
+   {
+    "word": "Jaarfeest",
+    "hint": "Personeel viert"
+   },
+   {
+    "word": "Kerstborrel",
+    "hint": "Glazen op werk"
+   },
+   {
+    "word": "Teambuilding",
+    "hint": "Opdrachten met collega's"
+   },
+   {
+    "word": "Tombola",
+    "hint": "Lootjes trekken"
+   },
+   {
+    "word": "Veiling",
+    "hint": "Hoogste bod"
+   },
+   {
+    "word": "Ballonvaart",
+    "hint": "Mand onder bol"
+   },
+   {
+    "word": "Kampvuur",
+    "hint": "Liedjes bij vlammen"
+   },
+   {
+    "word": "Picknick",
+    "hint": "Deken op gras"
+   },
+   {
+    "word": "Huwelijksaanzoek",
+    "hint": "Vraag met ring"
+   },
+   {
+    "word": "Vrijgezellendag",
+    "hint": "Vrienden op pad"
+   },
+   {
+    "word": "Kerstspel",
+    "hint": "Toneel in kerk"
+   },
+   {
+    "word": "Kerstnacht",
+    "hint": "Late mis"
+   },
+   {
+    "word": "Carnavalsstoet",
+    "hint": "Wagens op weg"
+   },
+   {
+    "word": "Sinterklaasliedje",
+    "hint": "Refrein bij cadeaus"
+   },
+   {
+    "word": "Pannenkoekenfeest",
+    "hint": "Stapel op bord"
+   },
+   {
+    "word": "Paasei",
+    "hint": "Gekleurde schaal"
+   },
+   {
+    "word": "Paashaas",
+    "hint": "Lentedier met mandje"
+   },
+   {
+    "word": "Midwinterfeest",
+    "hint": "Langste nacht"
+   },
+   {
+    "word": "Zonnewende",
+    "hint": "Langste dag"
+   },
+   {
+    "word": "Nieuwjaarswens",
+    "hint": "Voornemens op papier"
+   },
+   {
+    "word": "Felicitatie",
+    "hint": "Lieve woorden"
+   },
+   {
+    "word": "Taartenbuffet",
+    "hint": "Zoet op rij"
+   },
+   {
+    "word": "Hapjesbuffet",
+    "hint": "Kleine bordjes"
+   },
+   {
+    "word": "Schuimparty",
+    "hint": "Witte bellen"
+   },
+   {
+    "word": "Hollandse Nieuwe",
+    "hint": "Haring en uitjes"
+   },
+   {
+    "word": "Vogelschieten",
+    "hint": "Vogel op paal"
+   },
+   {
+    "word": "Bruidsschat",
+    "hint": "Spullen voor huwelijk"
+   },
+   {
+    "word": "Bruidsmeisje",
+    "hint": "Naast de bruid"
+   },
+   {
+    "word": "Getuige",
+    "hint": "Naast bruidegom"
+   },
+   {
+    "word": "Nieuwjaarsbal",
+    "hint": "Dans in januari"
+   },
+   {
+    "word": "Herfstfeest",
+    "hint": "Blad en wind"
+   },
+   {
+    "word": "Winterfeest",
+    "hint": "Sneeuw en kachels"
+   },
+   {
+    "word": "Zomerbal",
+    "hint": "Lichte kleding"
+   },
+   {
+    "word": "Strandfeest",
+    "hint": "Zand en vuurtje"
+   },
+   {
+    "word": "Kerstwandeling",
+    "hint": "Lichtjes in donker"
+   },
+   {
+    "word": "Carnavalsprins",
+    "hint": "Vorst van stoet"
+   },
+   {
+    "word": "Diner",
+    "hint": "Lang gedekte tafel"
+   },
+   {
+    "word": "Koffietafel",
+    "hint": "Koffie en gebak"
+   }
+  ]
+ },
+ {
+  "id": "fantasie",
+  "name": "Fantasie & Sprookjes",
+  "emoji": "🧙",
+  "words": [
+   {
+    "word": "Harry Potter",
+    "hint": "Bril en bliksem"
+   },
+   {
+    "word": "Assepoester",
+    "hint": "Klok op twaalf"
+   },
+   {
+    "word": "Sneeuwwitje",
+    "hint": "Rode lippen"
+   },
+   {
+    "word": "Doornroosje",
+    "hint": "Lange rust"
+   },
+   {
+    "word": "Roodkapje",
+    "hint": "Boodschappen doen"
+   },
+   {
+    "word": "Hans en Grietje",
+    "hint": "Verdwaald in bos"
+   },
+   {
+    "word": "Rapunzel",
+    "hint": "Hoge toren"
+   },
+   {
+    "word": "Repelsteeltje",
+    "hint": "Naam raden"
+   },
+   {
+    "word": "Pinokkio",
+    "hint": "Vertelt leugens"
+   },
+   {
+    "word": "Klein Duimpje",
+    "hint": "Kleine held"
+   },
+   {
+    "word": "Het lelijke eendje",
+    "hint": "Buitenbeentje"
+   },
+   {
+    "word": "De Gelaarsde Kat",
+    "hint": "Slimme poes"
+   },
+   {
+    "word": "Zeemeermin",
+    "hint": "Lokt zeelieden"
+   },
+   {
+    "word": "Alice in Wonderland",
+    "hint": "Diep gat"
+   },
+   {
+    "word": "Peter Pan",
+    "hint": "Eeuwig jong"
+   },
+   {
+    "word": "Tinkerbell",
+    "hint": "Lichtgevend wezen"
+   },
+   {
+    "word": "Hobbit",
+    "hint": "Stevig ontbijt"
+   },
+   {
+    "word": "Gandalf",
+    "hint": "Staf en vuurwerk"
+   },
+   {
+    "word": "Frodo",
+    "hint": "Gevaarlijke reis"
+   },
+   {
+    "word": "Sauron",
+    "hint": "Gevreesde heerser"
+   },
+   {
+    "word": "Dracula",
+    "hint": "Vleermuizen en kist"
+   },
+   {
+    "word": "Frankenstein",
+    "hint": "Lab in kelder"
+   },
+   {
+    "word": "Merlijn",
+    "hint": "Raadgever aan hof"
+   },
+   {
+    "word": "Excalibur",
+    "hint": "Heldenwapen"
+   },
+   {
+    "word": "Draak",
+    "hint": "Schatbewaker"
+   },
+   {
+    "word": "Eenhoorn",
+    "hint": "Wit en magisch"
+   },
+   {
+    "word": "Griffioen",
+    "hint": "Koninklijk wezen"
+   },
+   {
+    "word": "Centaur",
+    "hint": "Boog en galop"
+   },
+   {
+    "word": "Sfinx",
+    "hint": "Raadselachtig beeld"
+   },
+   {
+    "word": "Kraken",
+    "hint": "Tentakels in golven"
+   },
+   {
+    "word": "Yeti",
+    "hint": "Berg en vacht"
+   },
+   {
+    "word": "Trol",
+    "hint": "Lomp onder brug"
+   },
+   {
+    "word": "Elfje",
+    "hint": "Bloemenbewoner"
+   },
+   {
+    "word": "Kabouter",
+    "hint": "Puntmuts in tuin"
+   },
+   {
+    "word": "Heks",
+    "hint": "Ketel en kat"
+   },
+   {
+    "word": "Weerwolf",
+    "hint": "Huilen in nacht"
+   },
+   {
+    "word": "Vampier",
+    "hint": "Bleek en nachtelijk"
+   },
+   {
+    "word": "Zombie",
+    "hint": "Traag en hongerig"
+   },
+   {
+    "word": "Geest",
+    "hint": "Ongrijpbaar in huis"
+   },
+   {
+    "word": "Reus",
+    "hint": "Hoog en lomp"
+   },
+   {
+    "word": "Fee",
+    "hint": "Glitter en vleugels"
+   },
+   {
+    "word": "Tovenaar",
+    "hint": "Grijze baard"
+   },
+   {
+    "word": "Sirene",
+    "hint": "Zangeres op rots"
+   },
+   {
+    "word": "Pippi Langkous",
+    "hint": "Rode vlechten"
+   },
+   {
+    "word": "Winnie de Poeh",
+    "hint": "Rode shirt"
+   },
+   {
+    "word": "Gruffalo",
+    "hint": "Muis en bos"
+   },
+   {
+    "word": "Narnia",
+    "hint": "Achter de jassen"
+   },
+   {
+    "word": "Ali Baba",
+    "hint": "Spreuk bij grot"
+   },
+   {
+    "word": "Aladdin",
+    "hint": "Straatjongen rijk"
+   },
+   {
+    "word": "Sindbad",
+    "hint": "Golven en eilanden"
+   },
+   {
+    "word": "Koning Midas",
+    "hint": "Gierige vorst"
+   },
+   {
+    "word": "Klaas Vaak",
+    "hint": "Slaapzand in ogen"
+   },
+   {
+    "word": "Ridder",
+    "hint": "Ijzeren pak"
+   },
+   {
+    "word": "Prins Charmant",
+    "hint": "Galante vrijer"
+   },
+   {
+    "word": "Heidi",
+    "hint": "Geiten en bergen"
+   },
+   {
+    "word": "Gulliver",
+    "hint": "Verloren op eiland"
+   },
+   {
+    "word": "Robin Hood",
+    "hint": "Vogelvrij in bos"
+   },
+   {
+    "word": "Goblin",
+    "hint": "Griezelig en slim"
+   },
+   {
+    "word": "Ork",
+    "hint": "Ruwe strijder"
+   },
+   {
+    "word": "Kerberos",
+    "hint": "Hond aan poort"
+   },
+   {
+    "word": "Medusa",
+    "hint": "Blik die verstijft"
+   },
+   {
+    "word": "Pegasus",
+    "hint": "Hemels rijdier"
+   },
+   {
+    "word": "Minotaurus",
+    "hint": "Doolhof en monster"
+   },
+   {
+    "word": "Cycloop",
+    "hint": "Blik vanaf berg"
+   },
+   {
+    "word": "Kikkerkoning",
+    "hint": "Gouden bal"
+   },
+   {
+    "word": "Kapitein Haak",
+    "hint": "Krokodil en zee"
+   },
+   {
+    "word": "Atlantis",
+    "hint": "Onder de golven"
+   },
+   {
+    "word": "Avalon",
+    "hint": "Mistig eiland"
+   },
+   {
+    "word": "Toverschool",
+    "hint": "Lessen in spreuken"
+   },
+   {
+    "word": "Dwerg",
+    "hint": "Bijl en baard"
+   },
+   {
+    "word": "Nachtmerrie",
+    "hint": "Schrikslaap"
+   },
+   {
+    "word": "Spookkasteel",
+    "hint": "Ruïne in mist"
+   },
+   {
+    "word": "Magiër",
+    "hint": "Sterren en wijsheid"
+   },
+   {
+    "word": "Kristalbol",
+    "hint": "Glazen toekomst"
+   },
+   {
+    "word": "Toverspreuk",
+    "hint": "Gefluisterde formule"
+   },
+   {
+    "word": "Prinses op de erwt",
+    "hint": "Dikke matrassen"
+   },
+   {
+    "word": "De nieuwe kleren van de keizer",
+    "hint": "Modeshow in paleis"
+   },
+   {
+    "word": "De Sneeuwkoningin",
+    "hint": "Ijzige vorstin"
+   },
+   {
+    "word": "Jan en de Bonenstaak",
+    "hint": "Wolkenklimmer"
+   },
+   {
+    "word": "Het meisje met de zwavelstokjes",
+    "hint": "Vuurtje in kou"
+   },
+   {
+    "word": "Duimelijn",
+    "hint": "Bloemenbootje"
+   },
+   {
+    "word": "De Bremer Stadsmuzikanten",
+    "hint": "Dieren op reis"
+   },
+   {
+    "word": "Vrouw Holle",
+    "hint": "Sneeuw in kussens"
+   },
+   {
+    "word": "De Gouden Gans",
+    "hint": "Goud in veren"
+   },
+   {
+    "word": "Schoonheid en het Beest",
+    "hint": "Ongewone liefde"
+   },
+   {
+    "word": "De boze stiefmoeder",
+    "hint": "Jaloerse vrouw"
+   },
+   {
+    "word": "De Drie Biggetjes",
+    "hint": "Huizen van bouwmateriaal"
+   },
+   {
+    "word": "De Zeven Geitjes",
+    "hint": "Wolf in vermomming"
+   },
+   {
+    "word": "Rode Schoentjes",
+    "hint": "Dansen tot stop"
+   },
+   {
+    "word": "De Vliegende Hollander",
+    "hint": "Spookschip zonder haven"
+   },
+   {
+    "word": "Scheherazade",
+    "hint": "Verhalenvertelster"
+   },
+   {
+    "word": "Wonderlamp",
+    "hint": "Geest in fles"
+   },
+   {
+    "word": "Pandora",
+    "hint": "Gesloten kistje"
+   },
+   {
+    "word": "Goudlokje",
+    "hint": "Stiekem in huis"
+   },
+   {
+    "word": "Geppetto",
+    "hint": "Houtsnijder"
+   },
+   {
+    "word": "Jiminy Cricket",
+    "hint": "Geweten met hoed"
+   },
+   {
+    "word": "Bambi",
+    "hint": "Herten in bos"
+   },
+   {
+    "word": "Simba",
+    "hint": "Koning der savanne"
+   },
+   {
+    "word": "Mowgli",
+    "hint": "Jongen uit bos"
+   },
+   {
+    "word": "Baloe",
+    "hint": "Beer met lied"
+   },
+   {
+    "word": "Dumbo",
+    "hint": "Grote oren"
+   },
+   {
+    "word": "De Kleine Prins",
+    "hint": "Ster met roos"
+   },
+   {
+    "word": "Vuurvogel",
+    "hint": "Gloeiende veren"
+   },
+   {
+    "word": "De Vier Muzikanten",
+    "hint": "Ezel en haan"
+   },
+   {
+    "word": "Sprookjeskasteel",
+    "hint": "Torens en wallen"
+   },
+   {
+    "word": "Zeus",
+    "hint": "Opperste der goden"
+   },
+   {
+    "word": "Athene",
+    "hint": "Uil op schouder"
+   },
+   {
+    "word": "Poseidon",
+    "hint": "Drietand en golven"
+   },
+   {
+    "word": "Hades",
+    "hint": "Donker rijk"
+   },
+   {
+    "word": "Orpheus",
+    "hint": "Lier en zang"
+   },
+   {
+    "word": "Achilles",
+    "hint": "Zwakke hiel"
+   },
+   {
+    "word": "Trojaans paard",
+    "hint": "Houten geschenk"
+   },
+   {
+    "word": "Odysseus",
+    "hint": "Lange zeereis"
+   },
+   {
+    "word": "Prometheus",
+    "hint": "Vuurdief"
+   },
+   {
+    "word": "Ikarus",
+    "hint": "Te hoog gevlogen"
+   },
+   {
+    "word": "Feniks",
+    "hint": "Uit de as"
+   },
+   {
+    "word": "Basilisk",
+    "hint": "Blik die doodt"
+   },
+   {
+    "word": "Harpij",
+    "hint": "Vogelvrouw"
+   },
+   {
+    "word": "Hydra",
+    "hint": "Nieuwe koppen"
+   },
+   {
+    "word": "Chimera",
+    "hint": "Mix van beesten"
+   },
+   {
+    "word": "Satyr",
+    "hint": "Bokkenpoten"
+   },
+   {
+    "word": "Nimf",
+    "hint": "Bos en water"
+   },
+   {
+    "word": "Walkure",
+    "hint": "Strijdmaagd"
+   },
+   {
+    "word": "Asgard",
+    "hint": "Hemelse woning"
+   },
+   {
+    "word": "Thor",
+    "hint": "Hamerzwaaier"
+   },
+   {
+    "word": "Odin",
+    "hint": "Ravenvriend"
+   },
+   {
+    "word": "Loki",
+    "hint": "Ondeugende god"
+   },
+   {
+    "word": "Ragnarok",
+    "hint": "Eindstrijd"
+   },
+   {
+    "word": "Kelpie",
+    "hint": "Waterpaard"
+   },
+   {
+    "word": "Banshee",
+    "hint": "Huilende vrouw"
+   },
+   {
+    "word": "Leprechaun",
+    "hint": "Schatten in regenboog"
+   },
+   {
+    "word": "Kitsune",
+    "hint": "Vossengeest"
+   },
+   {
+    "word": "Gremlin",
+    "hint": "Techniek saboteur"
+   },
+   {
+    "word": "Kobold",
+    "hint": "Mijnkabouter"
+   },
+   {
+    "word": "Mummie",
+    "hint": "Gewikkeld in doek"
+   },
+   {
+    "word": "Poltergeist",
+    "hint": "Rumoer in huis"
+   },
+   {
+    "word": "Wendigo",
+    "hint": "Winters monster"
+   },
+   {
+    "word": "Oger",
+    "hint": "Groen en lomp"
+   },
+   {
+    "word": "Zeeslang",
+    "hint": "Lange slang"
+   },
+   {
+    "word": "Dryade",
+    "hint": "Bewoonster van eik"
+   },
+   {
+    "word": "Najade",
+    "hint": "Waterfee"
+   },
+   {
+    "word": "Luchtgeest",
+    "hint": "Fluistert in wind"
+   },
+   {
+    "word": "Gnoom",
+    "hint": "Berggeest"
+   },
+   {
+    "word": "Vleermuismens",
+    "hint": "Nachtvlieger"
+   },
+   {
+    "word": "Demon",
+    "hint": "Helse gedaante"
+   },
+   {
+    "word": "Engel",
+    "hint": "Witte vleugels"
+   },
+   {
+    "word": "Duivel",
+    "hint": "Helse heer"
+   },
+   {
+    "word": "Spookridder",
+    "hint": "Klinkt met harnas"
+   },
+   {
+    "word": "Golem",
+    "hint": "Kleifiguur"
+   },
+   {
+    "word": "Skelet",
+    "hint": "Gebeente zonder vlees"
+   },
+   {
+    "word": "Pan",
+    "hint": "Speelse herder"
+   },
+   {
+    "word": "Hermes",
+    "hint": "Gevleugelde bode"
+   },
+   {
+    "word": "Ares",
+    "hint": "Bloedige god"
+   },
+   {
+    "word": "Aphrodite",
+    "hint": "Liefdesgodin"
+   },
+   {
+    "word": "Demeter",
+    "hint": "Oogstgodin"
+   },
+   {
+    "word": "Dionysos",
+    "hint": "Wijnheer"
+   },
+   {
+    "word": "Charon",
+    "hint": "Veerman op rivier"
+   },
+   {
+    "word": "Gaia",
+    "hint": "Moeder aarde"
+   },
+   {
+    "word": "Olympus",
+    "hint": "Berg der goden"
+   },
+   {
+    "word": "Titanen",
+    "hint": "Oude goden"
+   },
+   {
+    "word": "Freya",
+    "hint": "Godin van liefde"
+   },
+   {
+    "word": "Baldur",
+    "hint": "Licht der goden"
+   },
+   {
+    "word": "Valhalla",
+    "hint": "Zaal van helden"
+   },
+   {
+    "word": "Yggdrasil",
+    "hint": "Wereldboom"
+   },
+   {
+    "word": "Hippogriff",
+    "hint": "Paard met adelaar"
+   },
+   {
+    "word": "Ondine",
+    "hint": "Waterwezen"
+   },
+   {
+    "word": "Salamander",
+    "hint": "Vuurhagedis"
+   },
+   {
+    "word": "Ent",
+    "hint": "Boom die loopt"
+   },
+   {
+    "word": "Pixie",
+    "hint": "Klein vliegend wezen"
+   },
+   {
+    "word": "Dwergenkoning",
+    "hint": "Koning der mijnen"
+   },
+   {
+    "word": "Bigfoot",
+    "hint": "Voetafdrukken in bos"
+   },
+   {
+    "word": "Toverstaf",
+    "hint": "Wand met kracht"
+   },
+   {
+    "word": "Toverdrank",
+    "hint": "Bruist en gloeit"
+   },
+   {
+    "word": "Amulet",
+    "hint": "Hangt om hals"
+   },
+   {
+    "word": "Runen",
+    "hint": "Tekens op steen"
+   },
+   {
+    "word": "Vloek",
+    "hint": "Kwaad woord"
+   },
+   {
+    "word": "Bezwering",
+    "hint": "Opdracht aan geesten"
+   },
+   {
+    "word": "Verdwijnmantel",
+    "hint": "Ongezien op pad"
+   },
+   {
+    "word": "Tijdmachine",
+    "hint": "Terug in tijd"
+   },
+   {
+    "word": "Levenselixer",
+    "hint": "Lang leven"
+   },
+   {
+    "word": "Toverspiegel",
+    "hint": "Vraagt wie mooist"
+   },
+   {
+    "word": "Ring van macht",
+    "hint": "Gevaarlijk sieraad"
+   },
+   {
+    "word": "Vliegend tapijt",
+    "hint": "Hoog boven grond"
+   },
+   {
+    "word": "Wensput",
+    "hint": "Munt in water"
+   },
+   {
+    "word": "Tovenaarsleerling",
+    "hint": "Bezem gaat los"
+   },
+   {
+    "word": "Verdwijntruc",
+    "hint": "Ogenschijnlijk weg"
+   },
+   {
+    "word": "Betovering",
+    "hint": "Verlamd door toverij"
+   },
+   {
+    "word": "Heksenketel",
+    "hint": "Borrelend mengsel"
+   },
+   {
+    "word": "Gollum",
+    "hint": "Zwerver in grot"
+   },
+   {
+    "word": "Bilbo",
+    "hint": "Oude avonturier"
+   },
+   {
+    "word": "Aragorn",
+    "hint": "Verborgen koning"
+   },
+   {
+    "word": "Legolas",
+    "hint": "Scherpe blik"
+   },
+   {
+    "word": "Saruman",
+    "hint": "Hoge tovenaar"
+   },
+   {
+    "word": "Smaug",
+    "hint": "Schatbewaker"
+   },
+   {
+    "word": "Mordor",
+    "hint": "Land van schaduw"
+   },
+   {
+    "word": "Zweinstein",
+    "hint": "Trappen die bewegen"
+   },
+   {
+    "word": "Voldemort",
+    "hint": "Zwarte tovenaar"
+   },
+   {
+    "word": "Dobby",
+    "hint": "Huiself"
+   },
+   {
+    "word": "Hermelien",
+    "hint": "Slimme vriendin"
+   },
+   {
+    "word": "Hagrid",
+    "hint": "Groot en warm"
+   },
+   {
+    "word": "Dumbledore",
+    "hint": "Lange baard"
+   },
+   {
+    "word": "Kapitein Nemo",
+    "hint": "Schipper zonder land"
+   },
+   {
+    "word": "Jack Sparrow",
+    "hint": "Zwervende zeeschurk"
+   },
+   {
+    "word": "Shrek",
+    "hint": "Groen en mopperig"
+   },
+   {
+    "word": "Pikachu",
+    "hint": "Bliksemmuis"
+   },
+   {
+    "word": "Pokémon",
+    "hint": "Vangen en trainen"
+   },
+   {
+    "word": "Geralt",
+    "hint": "Heksenjager"
+   },
+   {
+    "word": "Samwise",
+    "hint": "Trouwe tuinman"
+   },
+   {
+    "word": "Thorin",
+    "hint": "Dwergenleider"
+   },
+   {
+    "word": "Galadriel",
+    "hint": "Schoonheid in bos"
+   },
+   {
+    "word": "Dorothy",
+    "hint": "Vliegend huis"
+   },
+   {
+    "word": "Ariel",
+    "hint": "Duikt naar boven"
+   },
+   {
+    "word": "Jasmijn",
+    "hint": "Woestijnprinses"
+   },
+   {
+    "word": "Olaf",
+    "hint": "Praat over zomer"
+   },
+   {
+    "word": "Elsa",
+    "hint": "Blauwe prinses"
+   },
+   {
+    "word": "Gargamel",
+    "hint": "Boze alchemist"
+   },
+   {
+    "word": "Smurf",
+    "hint": "Witte muts"
+   },
+   {
+    "word": "Asterix",
+    "hint": "Toverdrank drinker"
+   },
+   {
+    "word": "Obelix",
+    "hint": "Groot en dik"
+   },
+   {
+    "word": "Dolfje Weerwolfje",
+    "hint": "Zachte maanbeest"
+   },
+   {
+    "word": "De Zwarte Ridder",
+    "hint": "Mysterieus harnas"
+   },
+   {
+    "word": "Baron Münchhausen",
+    "hint": "Verzonnen avonturen"
+   },
+   {
+    "word": "Morgana",
+    "hint": "Kwaadaardige zus"
+   },
+   {
+    "word": "Gargantua",
+    "hint": "Reus met mond"
+   }
+  ]
+ }
 ]
