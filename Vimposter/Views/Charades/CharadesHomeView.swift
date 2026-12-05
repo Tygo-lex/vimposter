@@ -4,6 +4,8 @@ struct CharadesHomeView: View {
     @Environment(\.dismiss) private var dismiss
     @AppStorage("charades.duration") private var duration = 60
     @AppStorage("charades.tilt") private var tiltEnabled = true
+    @AppStorage("charades.camera") private var cameraEnabled = false
+    @State private var cameraDenied = false
     @State private var selected: CharadesCategory?
 
     private let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
@@ -51,7 +53,8 @@ struct CharadesHomeView: View {
             }
         }
         .fullScreenCover(item: $selected) { category in
-            CharadesPlayView(game: CharadesGame(category: category, duration: duration), tiltEnabled: tiltEnabled) {
+            CharadesPlayView(game: CharadesGame(category: category, duration: duration), tiltEnabled: tiltEnabled,
+                             cameraEnabled: cameraEnabled && CameraRecorder.isAvailable) {
                 selected = nil
             }
         }
@@ -92,6 +95,27 @@ struct CharadesHomeView: View {
                 }
             }
             .tint(Theme.civilian)
+            Divider().overlay(Theme.cardStroke)
+            Toggle(isOn: $cameraEnabled) {
+                HStack(spacing: 10) {
+                    Text("🎥").font(.system(size: 22))
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Camera opnemen").font(.system(size: 17, weight: .bold, design: .rounded))
+                        Text(cameraDenied ? "Geen toegang. Zet de camera aan bij Instellingen > Vimposter."
+                                          : "Film je vrienden tijdens het uitbeelden en kijk het terug.")
+                            .font(.system(size: 13, weight: .medium, design: .rounded))
+                            .foregroundStyle(cameraDenied ? Theme.orange : Theme.secondaryText)
+                    }
+                }
+            }
+            .tint(Theme.civilian)
+            .onChange(of: cameraEnabled) { _, on in
+                guard on else { return }
+                CameraRecorder.requestPermissions { granted in
+                    cameraDenied = !granted
+                    if !granted { cameraEnabled = false }
+                }
+            }
         }
         .cardStyle()
     }

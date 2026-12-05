@@ -1,19 +1,26 @@
 import SwiftUI
 import UIKit
 import AudioToolbox
+import AVKit
 
 struct CharadesPlayView: View {
     @State private var game: CharadesGame
     let tiltEnabled: Bool
+    let cameraEnabled: Bool
     let onExit: () -> Void
 
     @State private var detector = TiltDetector()
+    @State private var recorder = CameraRecorder()
+    @State private var cameraState: CameraRecorder.State = .idle
+    @State private var videoURL: URL?
+    @State private var showVideo = false
     @State private var newBest = false
     private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
 
-    init(game: CharadesGame, tiltEnabled: Bool, onExit: @escaping () -> Void) {
+    init(game: CharadesGame, tiltEnabled: Bool, cameraEnabled: Bool, onExit: @escaping () -> Void) {
         _game = State(initialValue: game)
         self.tiltEnabled = tiltEnabled
+        self.cameraEnabled = cameraEnabled
         self.onExit = onExit
     }
 
@@ -34,7 +41,13 @@ struct CharadesPlayView: View {
         .persistentSystemOverlays(.hidden)
         .onAppear {
             OrientationLock.set(.landscape)
-            UIApplication.shared.isIdleTimerDisabled = true
+            if cameraEnabled {
+                recorder.onStateChange = { state in
+                    cameraState = state
+                    if case .finished(let url) = state { videoURL = url }
+                }
+                recorder.prepare()
+            }
             detector.onTilt = { event in
                 guard tiltEnabled else { return }
                 register(event)
@@ -43,10 +56,13 @@ struct CharadesPlayView: View {
         }
         .onDisappear {
             detector.stop()
-            UIApplication.shared.isIdleTimerDisabled = false
+            recorder.shutdown()
             OrientationLock.set(.portrait)
         }
         .onReceive(ticker) { _ in tick() }
+        .fullScreenCover(isPresented: $showVideo) {
+            if let videoURL { VideoReplayView(url: videoURL) }
+        }
         .animation(.spring(response: 0.35, dampingFraction: 0.8), value: game.phase)
     }
 
@@ -76,6 +92,12 @@ struct CharadesPlayView: View {
                     .font(.system(size: 18, weight: .semibold, design: .rounded))
                     .multilineTextAlignment(.center)
                     .opacity(0.9)
+                if cameraEnabled {
+                    Label(cameraStatusText, systemImage: "video.fill")
+                        .font(.system(size: 15, weight: .bold, design: .rounded))
+                        .padding(.horizontal, 12).padding(.vertical, 6)
+                        .background(.black.opacity(0.2), in: Capsule())
+                }
                 Text("Tik om te starten")
                     .font(.system(size: 22, weight: .heavy, design: .rounded))
                     .padding(.horizontal, 28).padding(.vertical, 14)
@@ -140,9 +162,19 @@ struct CharadesPlayView: View {
                     .id(game.current)
                     .transition(.asymmetric(insertion: .scale(scale: 0.7).combined(with: .opacity), removal: .opacity))
                 Spacer()
-                Text("Score: \(game.score)")
-                    .font(.system(size: 17, weight: .heavy, design: .rounded))
-                    .opacity(0.85)
+                HStack(spacing: 10) {
+                    if cameraState == .recording {
+                        HStack(spacing: 6) {
+                            Circle().fill(.red).frame(width: 10, height: 10)
+                            Text("REC").font(.system(size: 13, weight: .heavy))
+                        }
+                        .padding(.horizontal, 10).padding(.vertical, 5)
+                        .background(.black.opacity(0.25), in: Capsule())
+                    }
+                    Text("Score: \(game.score)")
+                        .font(.system(size: 17, weight: .heavy, design: .rounded))
+                        .opacity(0.85)
+                }
             }
             .foregroundStyle(.white)
             .padding(20)
@@ -184,9 +216,20 @@ struct CharadesPlayView: View {
                         .foregroundStyle(Theme.gold)
                 }
                 Spacer(minLength: 8)
+                if videoURL != nil {
+                    Button {
+                        showVideo = true
+                    } label: {
+                        Label("Bekijk filmpje", systemImage: "play.rectangle.fill")
+                    }
+                    .buttonStyle(BigButtonStyle())
+                } else if cameraEnabled, case .recording = cameraState {
+                    ProgressView("Filmpje opslaan…").tint(.white)
+                }
                 Button {
                     Haptics.medium()
                     newBest = false
+                    videoURL = nil
                     game.restart()
                 } label: {
                     Label("Opnieuw", systemImage: "arrow.clockwise")
@@ -222,6 +265,14 @@ struct CharadesPlayView: View {
         .padding(24)
     }
 
+    private var cameraStatusText: String {
+        switch cameraState {
+        case .idle: return "Camera starten…"
+        case .ready, .recording, .finished: return "Camera neemt de ronde op"
+        case .failed(let message): return message
+        }
+    }
+
     // MARK: Logica
 
     private func startCountdown() {
@@ -239,6 +290,7 @@ struct CharadesPlayView: View {
                 AudioServicesPlaySystemSound(1104)
             } else {
                 game.phase = .playing
+                if cameraEnabled { recorder.start() }
                 Haptics.heavy()
                 AudioServicesPlaySystemSound(1113)
             }
@@ -252,6 +304,7 @@ struct CharadesPlayView: View {
             if game.remaining == 0 {
                 game.flash = nil
                 game.phase = .finished
+                recorder.stop()
                 newBest = game.saveBest()
                 Haptics.warning()
                 AudioServicesPlaySystemSound(1005)
@@ -274,5 +327,59 @@ struct CharadesPlayView: View {
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) {
             withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) { game.finishFlash() }
         }
+    }
+}
+
+// MARK: - Filmpje terugkijken
+
+struct VideoReplayView: View {
+    let url: URL
+    @Environment(\.dismiss) private var dismiss
+    @State private var player: AVPlayer?
+    @State private var saveMessage: String?
+
+    var body: some View {
+        ZStack(alignment: .top) {
+            Color.black.ignoresSafeArea()
+            if let player {
+                VideoPlayer(player: player).ignoresSafeArea()
+            }
+            HStack(spacing: 10) {
+                CloseButton(light: true) { dismiss() }
+                Spacer()
+                if let saveMessage {
+                    Text(saveMessage)
+                        .font(.system(size: 14, weight: .bold))
+                        .padding(.horizontal, 12).padding(.vertical, 8)
+                        .background(.black.opacity(0.5), in: Capsule())
+                }
+                Button {
+                    CameraRecorder.saveToPhotos(url) { ok in
+                        saveMessage = ok ? "Opgeslagen in Foto's" : "Geen toegang tot Foto's"
+                    }
+                } label: {
+                    Image(systemName: "square.and.arrow.down")
+                        .font(.system(size: 16, weight: .bold))
+                        .frame(width: 42, height: 42)
+                        .background(Color.white.opacity(0.2), in: Circle())
+                }
+                .accessibilityLabel("Opslaan in Foto's")
+                ShareLink(item: url) {
+                    Image(systemName: "square.and.arrow.up")
+                        .font(.system(size: 16, weight: .bold))
+                        .frame(width: 42, height: 42)
+                        .background(Color.white.opacity(0.2), in: Circle())
+                }
+                .accessibilityLabel("Delen")
+            }
+            .foregroundStyle(.white)
+            .padding(16)
+        }
+        .onAppear {
+            let p = AVPlayer(url: url)
+            player = p
+            p.play()
+        }
+        .onDisappear { player?.pause() }
     }
 }

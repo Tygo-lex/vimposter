@@ -22,12 +22,18 @@ enum OrientationLock {
 @main
 struct VimposterApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
         WindowGroup {
             HomeView()
                 .preferredColorScheme(.dark)
                 .fontDesign(.rounded)
+                .onAppear { UIApplication.shared.isIdleTimerDisabled = true }
+                .onChange(of: scenePhase) { _, phase in
+                    // Scherm blijft aan zolang de app open is.
+                    UIApplication.shared.isIdleTimerDisabled = phase == .active
+                }
         }
     }
 }
