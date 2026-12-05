@@ -188,7 +188,7 @@ final class ImposterMatch {
     private(set) var lastResult: RoundResult?
     private(set) var finished = false
     var screen: ImposterScreen = .reveal
-    /// Resterende discussietijd; loopt door als je vanuit stemmen teruggaat.
+    /// Resterende discussietijd; loopt de hele ronde door, ook na een stemming.
     var discussionRemaining = 0
 
     init(config: ImposterConfig, players: [Player]) {
@@ -288,7 +288,6 @@ final class ImposterMatch {
     /// Na het resultaatscherm.
     func continueAfterResult() {
         if case .continueGame = lastResult {
-            discussionRemaining = config.duration
             screen = .discussion
         } else if config.useRounds {
             screen = .leaderboard
