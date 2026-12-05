@@ -1,6 +1,5 @@
 import SwiftUI
 import UIKit
-import AudioToolbox
 import AVKit
 
 struct CharadesPlayView: View {
@@ -12,15 +11,7 @@ struct CharadesPlayView: View {
     @State private var detector = TiltDetector()
     @State private var recorder = CameraRecorder()
     @State private var cameraState: CameraRecorder.State = .idle
-    @State private var events: [WordEvent] = []
-    @State private var recordingStart: Date?
-    @State private var roundEnd: Date?
     @State private var videoURL: URL?
-    @State private var composing = false
-    @State private var overlayProgress: Double = 0
-    @State private var overlayDone = false
-    @State private var overlayError: String?
-    @State private var roundToken = UUID()
     @State private var showVideo = false
     @State private var newBest = false
     private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
@@ -65,11 +56,11 @@ struct CharadesPlayView: View {
             register(event)
         }
         detector.start()
+        SoundPlayer.shared.activate(recording: cameraEnabled)
         guard cameraEnabled else { return }
-        recorder.onRecordingStarted = { date in recordingStart = date }
         recorder.onStateChange = { state in
             cameraState = state
-            if case .finished(let url) = state { makeVideo(from: url) }
+            if case .finished(let url) = state { videoURL = url }
         }
         recorder.prepare()
     }
@@ -270,19 +261,10 @@ struct CharadesPlayView: View {
             if cameraState == .recording {
                 HStack(spacing: 8) {
                     ProgressView().tint(.white)
-                    Text("Opname afronden…")
+                    Text("Filmpje opslaan…")
                 }
-            } else if composing {
-                HStack(spacing: 8) {
-                    ProgressView(value: overlayProgress).tint(Theme.green).frame(width: 90)
-                    Text("Woorden toevoegen \(Int(overlayProgress * 100))%")
-                }
-            } else if let overlayError {
-                Text("Filmpje zonder woorden: \(overlayError)").foregroundStyle(Theme.orange)
             } else if case .failed(let message) = cameraState {
                 Text(message).foregroundStyle(Theme.orange)
-            } else if overlayDone {
-                Text("Met woorden in beeld ✓").foregroundStyle(Theme.green)
             }
         }
         .font(.system(size: 13, weight: .semibold))
@@ -302,7 +284,7 @@ struct CharadesPlayView: View {
     private func startCountdown() {
         Haptics.medium()
         game.phase = .countdown(3)
-        AudioServicesPlaySystemSound(1104)
+        SoundPlayer.shared.play(.tick)
     }
 
     private func tick() {
@@ -311,32 +293,32 @@ struct CharadesPlayView: View {
             if n > 1 {
                 game.phase = .countdown(n - 1)
                 Haptics.medium()
-                AudioServicesPlaySystemSound(1104)
+                SoundPlayer.shared.play(.tick)
             } else {
                 game.phase = .playing
-                events = [WordEvent(word: game.current, shownAt: Date())]
                 if cameraEnabled {
                     let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene
-                    recorder.start(interfaceOrientation: scene?.interfaceOrientation ?? .landscapeRight)
+                    recorder.setOverlay(word: game.current, result: nil)
+                    recorder.start(interfaceOrientation: scene?.interfaceOrientation ?? .landscapeRight,
+                                   category: game.category.name)
                 }
                 Haptics.heavy()
-                AudioServicesPlaySystemSound(1113)
+                SoundPlayer.shared.play(.go)
             }
         case .playing:
             guard game.remaining > 0 else { return }
             game.remaining -= 1
             if game.remaining <= 5 && game.remaining > 0 {
                 Haptics.tap()
-                AudioServicesPlaySystemSound(1103)
+                SoundPlayer.shared.play(.warning)
             }
             if game.remaining == 0 {
                 game.flash = nil
                 game.phase = .finished
-                roundEnd = Date()
                 recorder.stop()
                 newBest = game.saveBest()
                 Haptics.warning()
-                AudioServicesPlaySystemSound(1005)
+                SoundPlayer.shared.play(.end)
             }
         default:
             break
@@ -346,58 +328,25 @@ struct CharadesPlayView: View {
     private func register(_ event: TiltEvent) {
         guard game.phase == .playing, game.flash == nil else { return }
         withAnimation(.easeOut(duration: 0.15)) { game.register(event) }
-        if !events.isEmpty {
-            events[events.count - 1].resultAt = Date()
-            events[events.count - 1].correct = event == .correct
-        }
+        recorder.setOverlay(word: game.results.last?.word, result: event == .correct)
         if event == .correct {
             Haptics.success()
-            AudioServicesPlaySystemSound(1057)
+            SoundPlayer.shared.play(.correct)
         } else {
             Haptics.warning()
-            AudioServicesPlaySystemSound(1053)
+            SoundPlayer.shared.play(.pass)
         }
-        DispatchQueue.main.asyncAfter(deadline: .now() + VideoOverlayComposer.flashDuration) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) {
             withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) { game.finishFlash() }
             if game.phase == .playing {
-                events.append(WordEvent(word: game.current, shownAt: Date()))
-            }
-        }
-    }
-
-    private func makeVideo(from raw: URL) {
-        // Het ruwe filmpje is meteen te bekijken; de woorden komen er daarna bij.
-        videoURL = raw
-        guard let start = recordingStart, !events.isEmpty else { return }
-        composing = true
-        overlayProgress = 0
-        overlayError = nil
-        let token = roundToken
-        VideoOverlayComposer.compose(source: raw, events: events, recordingStart: start,
-                                     roundEnd: roundEnd ?? Date(), categoryName: game.category.name,
-                                     progress: { if token == roundToken { overlayProgress = $0 } }) { result in
-            guard token == roundToken else { return }
-            composing = false
-            switch result {
-            case .success(let url):
-                videoURL = url
-                overlayDone = true
-            case .failure(let error):
-                overlayError = error.localizedDescription
+                recorder.setOverlay(word: game.current, result: nil)
             }
         }
     }
 
     private func resetRound() {
         newBest = false
-        roundToken = UUID()
         videoURL = nil
-        composing = false
-        overlayDone = false
-        overlayError = nil
-        events = []
-        recordingStart = nil
-        roundEnd = nil
     }
 }
 

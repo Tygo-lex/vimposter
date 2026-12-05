@@ -138,8 +138,11 @@ private struct RevealHatchView: View {
                 Theme.bg
 
                 // Onder het luik: de rol
+                // Midden in de ruimte tussen het opgeschoven luik en de doorgeef-tekst
                 roleView
-                    .padding(.top, fullHeight * minFraction + 24)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: max(120, restHeight - minHeight))
+                    .padding(.top, minHeight)
                     .padding(.horizontal, 20)
                     .opacity(height < restHeight - 30 ? 1 : 0)
 
@@ -202,7 +205,7 @@ private struct RevealHatchView: View {
                 .minimumScaleFactor(0.5)
                 .padding(.top, 10)
             Text("🕵️‍♂️")
-                .font(.system(size: 120))
+                .font(.system(size: 170))
                 .frame(maxHeight: .infinity)
             if !seen {
                 Text("Sleep het luik omhoog om je woord te onthullen. Zorg ervoor dat niemand anders het ziet. 👀")
@@ -240,12 +243,12 @@ private struct RevealHatchView: View {
                     if match.config.hint {
                         wordLine("Jouw hint is:", match.word.hint)
                     } else {
-                        Text("Je hebt geen woord.").font(.system(size: 20, weight: .bold))
+                        Text("Je hebt geen woord.").font(.system(size: 26, weight: .bold))
                     }
                 }
             case .mrWhite:
                 roleLabel(.mrWhite, color: Theme.mrWhite)
-                Text("Je hebt geen woord.").font(.system(size: 20, weight: .bold))
+                Text("Je hebt geen woord.").font(.system(size: 26, weight: .bold))
             }
         }
         .frame(maxWidth: .infinity)
@@ -253,16 +256,17 @@ private struct RevealHatchView: View {
 
     private func roleLabel(_ role: ImposterRole, color: Color) -> some View {
         VStack(spacing: 6) {
-            Text(role.icon).font(.system(size: 52))
-            Text(role.title).font(.system(size: 42, weight: .heavy)).foregroundStyle(color)
+            Text(role.icon).font(.system(size: 90))
+            Text(role.title).font(.system(size: 56, weight: .heavy)).foregroundStyle(color)
+                .lineLimit(1).minimumScaleFactor(0.5)
         }
     }
 
     private func wordLine(_ label: String, _ word: String) -> some View {
         VStack(spacing: 4) {
-            Text(label).font(.system(size: 20, weight: .bold))
+            Text(label).font(.system(size: 24, weight: .bold))
             Text("\"\(word)\"")
-                .font(.system(size: 26, weight: .heavy))
+                .font(.system(size: 44, weight: .heavy))
                 .multilineTextAlignment(.center)
                 .lineLimit(word.fittingLineLimit)
                 .minimumScaleFactor(0.3)
