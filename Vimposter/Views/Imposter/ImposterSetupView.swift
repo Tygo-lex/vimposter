@@ -1,354 +1,628 @@
 import SwiftUI
 
-struct ImposterSetupView: View {
-    @Environment(\.dismiss) private var dismiss
-    @State private var settings = ImposterSettings()
-    @State private var game: ImposterGame?
-    @State private var showCategories = false
-    @FocusState private var focusedPlayer: Int?
+// MARK: - Gedeelde onderdelen
+
+private let avatarGradients: [(String, String)] = [
+    ("#F97316", "#EF4444"), ("#22C55E", "#16A34A"), ("#3B82F6", "#2563EB"), ("#F59E0B", "#F97316"),
+    ("#A855F7", "#7C3AED"), ("#EC4899", "#DB2777"), ("#14B8A6", "#0D9488"), ("#EAB308", "#CA8A04")
+]
+
+struct PlayerAvatar: View {
+    let player: Player
+    var size: CGFloat = 40
 
     var body: some View {
-        ZStack {
-            AppBackground()
-            VStack(spacing: 0) {
-                topBar
-                ScrollView {
-                    VStack(spacing: 22) {
-                        playersSection
-                        categoriesSection
-                        settingsSection
-                    }
-                    .padding(.horizontal, 20)
-                    .padding(.bottom, 120)
-                }
-                .scrollDismissesKeyboard(.interactively)
-            }
-            VStack {
-                Spacer()
-                startButton
-            }
-        }
-        .sheet(isPresented: $showCategories) {
-            ImposterCategoryPicker(settings: settings)
-        }
-        .onDisappear { settings.save() }
-        .fullScreenCover(item: Binding(get: { game.map(GameBox.init) }, set: { game = $0?.game })) { box in
-            ImposterGameView(game: box.game) { game = nil }
-        }
-        .onChange(of: settings.players.count) { _, _ in
-            settings.imposterCount = min(settings.imposterCount, settings.maxImposters)
-        }
-    }
-
-    private var topBar: some View {
-        HStack {
-            CloseButton {
-                settings.save()
-                dismiss()
-            }
-            Spacer()
-            Text("🕵️ Imposter")
-                .font(.system(size: 22, weight: .black, design: .rounded))
-            Spacer()
-            Color.clear.frame(width: 38, height: 38)
-        }
-        .padding(.horizontal, 20)
-        .padding(.vertical, 10)
-    }
-
-    // MARK: Spelers
-
-    private var playersSection: some View {
-        VStack(spacing: 12) {
-            HStack {
-                SectionTitle(text: "Spelers (\(settings.players.count))")
-                Spacer()
-            }
-            VStack(spacing: 8) {
-                ForEach(Array(settings.players.enumerated()), id: \.offset) { index, _ in
-                    HStack(spacing: 12) {
-                        Text(avatar(for: index))
-                            .font(.system(size: 22))
-                            .frame(width: 40, height: 40)
-                            .background(avatarColor(for: index).opacity(0.35), in: Circle())
-                        TextField("Naam", text: Binding(
-                            get: { index < settings.players.count ? settings.players[index] : "" },
-                            set: { if index < settings.players.count { settings.players[index] = $0 } }
-                        ))
-                        .font(.system(size: 18, weight: .bold, design: .rounded))
-                        .textInputAutocapitalization(.words)
-                        .autocorrectionDisabled()
-                        .submitLabel(.done)
-                        .focused($focusedPlayer, equals: index)
-                        if settings.players.count > 3 {
-                            Button {
-                                Haptics.tap()
-                                focusedPlayer = nil
-                                withAnimation { _ = settings.players.remove(at: index) }
-                            } label: {
-                                Image(systemName: "minus.circle.fill")
-                                    .font(.system(size: 22))
-                                    .foregroundStyle(Theme.imposter.opacity(0.9))
-                            }
-                            .accessibilityLabel("Verwijder speler")
-                        }
-                    }
-                    .padding(.horizontal, 12)
-                    .padding(.vertical, 8)
-                    .background(Theme.card.opacity(0.85), in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-                }
-                if settings.players.count < 24 {
-                    Button {
-                        Haptics.tap()
-                        withAnimation { settings.players.append("Speler \(settings.players.count + 1)") }
-                        focusedPlayer = settings.players.count - 1
-                    } label: {
-                        Label("Speler toevoegen", systemImage: "plus.circle.fill")
-                    }
-                    .buttonStyle(SecondaryButtonStyle())
-                }
-            }
-        }
-    }
-
-    // MARK: Categorieën
-
-    private var categoriesSection: some View {
-        VStack(spacing: 12) {
-            HStack {
-                SectionTitle(text: "Categorieën")
-                Button("Wijzig") { showCategories = true }
-                    .font(.system(size: 15, weight: .heavy, design: .rounded))
-                    .foregroundStyle(Theme.gold)
-            }
-            Button { showCategories = true } label: {
-                VStack(alignment: .leading, spacing: 10) {
-                    if settings.selectedCategories.isEmpty {
-                        Text("Kies minimaal één categorie")
-                            .foregroundStyle(Theme.imposter)
-                            .font(.system(size: 16, weight: .bold, design: .rounded))
-                    } else {
-                        Text(settings.selectedCategories.map(\.emoji).joined(separator: " "))
-                            .font(.system(size: 26))
-                            .lineLimit(2)
-                            .multilineTextAlignment(.leading)
-                        Text(settings.selectedCategories.count == WordData.imposterCategories.count
-                             ? "Alle categorieën (\(totalWords) woorden)"
-                             : "\(settings.selectedCategories.count) categorieën, \(totalWords) woorden")
-                            .font(.system(size: 15, weight: .semibold, design: .rounded))
-                            .foregroundStyle(Theme.secondaryText)
-                    }
-                }
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .cardStyle()
-            }
-            .buttonStyle(PressableStyle())
+        let pair = avatarGradients[Self.hash(player.id) % avatarGradients.count]
+        Text(player.initial)
+            .font(.system(size: size * 0.45, weight: .heavy))
             .foregroundStyle(.white)
-        }
+            .frame(width: size, height: size)
+            .background(LinearGradient(colors: [Color(hex: pair.0), Color(hex: pair.1)],
+                                       startPoint: .topLeading, endPoint: .bottomTrailing), in: Circle())
     }
 
-    private var totalWords: Int { settings.selectedCategories.reduce(0) { $0 + $1.words.count } }
+    static func hash(_ s: String) -> Int {
+        var h: UInt32 = 0
+        for scalar in s.unicodeScalars { h = h &* 31 &+ scalar.value }
+        return Int(h)
+    }
+}
 
-    // MARK: Instellingen
+struct PanelTitle: View {
+    let emoji: String
+    let title: String
+    var subtitle: String? = nil
 
-    private var settingsSection: some View {
-        VStack(spacing: 12) {
-            SectionTitle(text: "Instellingen")
-            VStack(spacing: 0) {
-                settingRow(emoji: "🕵️", title: "Imposters", subtitle: "Max. \(settings.maxImposters) bij \(settings.players.count) spelers") {
-                    HStack(spacing: 14) {
-                        roundButton("minus", enabled: settings.imposterCount > 1) { settings.imposterCount -= 1 }
-                        Text("\(settings.imposterCount)")
-                            .font(.system(size: 22, weight: .black, design: .rounded))
-                            .frame(minWidth: 22)
-                            .contentTransition(.numericText())
-                        roundButton("plus", enabled: settings.imposterCount < settings.maxImposters) { settings.imposterCount += 1 }
-                    }
-                }
-                Divider().overlay(Theme.cardStroke)
-                settingRow(emoji: "💡", title: "Hint voor imposter", subtitle: "Een vage aanwijzing over het woord") {
-                    Toggle("", isOn: $settings.hintsEnabled).labelsHidden().tint(Theme.civilian)
-                }
-                Divider().overlay(Theme.cardStroke)
-                settingRow(emoji: "👻", title: "Mr. White", subtitle: "Krijgt geen woord én geen hint") {
-                    Toggle("", isOn: $settings.mrWhiteEnabled).labelsHidden().tint(Theme.civilian)
-                }
-                Divider().overlay(Theme.cardStroke)
-                VStack(alignment: .leading, spacing: 12) {
-                    HStack(spacing: 12) {
-                        Text("⏱️").font(.system(size: 24))
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("Discussietijd").font(.system(size: 17, weight: .bold, design: .rounded))
-                            Text("Per ronde").font(.system(size: 13, weight: .medium, design: .rounded)).foregroundStyle(Theme.secondaryText)
-                        }
-                    }
-                    HStack(spacing: 8) {
-                        ForEach([1, 2, 3, 5, 7, 10], id: \.self) { minutes in
-                            Button {
-                                Haptics.tap()
-                                settings.timerMinutes = minutes
-                            } label: {
-                                Text("\(minutes)m")
-                                    .font(.system(size: 15, weight: .heavy, design: .rounded))
-                                    .frame(maxWidth: .infinity)
-                                    .padding(.vertical, 10)
-                                    .background(settings.timerMinutes == minutes ? AnyShapeStyle(Theme.primaryGradient) : AnyShapeStyle(Color.white.opacity(0.08)),
-                                                in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-                                    .foregroundStyle(.white)
-                            }
-                        }
-                    }
-                }
-                .padding(.vertical, 14)
+    var body: some View {
+        VStack(spacing: 6) {
+            Text(emoji).font(.system(size: 42))
+            Text(title).font(.system(size: 24, weight: .heavy))
+            if let subtitle {
+                Text(subtitle).font(.system(size: 15)).foregroundStyle(Theme.muted)
             }
-            .padding(.horizontal, 16)
-            .background(Theme.card.opacity(0.85), in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Theme.cardStroke))
+        }
+        .frame(maxWidth: .infinity)
+        .multilineTextAlignment(.center)
+    }
+}
+
+struct WebToggle: View {
+    @Binding var isOn: Bool
+    var body: some View {
+        Toggle("", isOn: $isOn).labelsHidden().tint(Theme.green)
+    }
+}
+
+struct StepperControl: View {
+    let value: Int
+    let canDecrement: Bool
+    let canIncrement: Bool
+    let onChange: (Int) -> Void
+
+    var body: some View {
+        HStack(spacing: 14) {
+            button("minus", enabled: canDecrement) { onChange(value - 1) }
+            Text("\(value)").font(.system(size: 17, weight: .bold)).frame(minWidth: 14)
+                .contentTransition(.numericText())
+            button("plus", enabled: canIncrement) { onChange(value + 1) }
         }
     }
 
-    private func settingRow<Accessory: View>(emoji: String, title: String, subtitle: String, @ViewBuilder accessory: () -> Accessory) -> some View {
-        HStack(spacing: 12) {
-            Text(emoji).font(.system(size: 24))
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.system(size: 17, weight: .bold, design: .rounded))
-                Text(subtitle).font(.system(size: 13, weight: .medium, design: .rounded)).foregroundStyle(Theme.secondaryText)
-            }
-            Spacer()
-            accessory()
-        }
-        .padding(.vertical, 14)
-    }
-
-    private func roundButton(_ symbol: String, enabled: Bool, action: @escaping () -> Void) -> some View {
+    private func button(_ symbol: String, enabled: Bool, action: @escaping () -> Void) -> some View {
         Button {
             Haptics.tap()
             withAnimation { action() }
         } label: {
             Image(systemName: symbol)
-                .font(.system(size: 14, weight: .heavy))
+                .font(.system(size: 14, weight: .bold))
                 .frame(width: 34, height: 34)
-                .background(Color.white.opacity(enabled ? 0.15 : 0.05), in: Circle())
+                .background(Color(hex: "#0F0A1F"), in: Circle())
                 .foregroundStyle(.white.opacity(enabled ? 1 : 0.3))
         }
         .disabled(!enabled)
     }
+}
 
-    private var startButton: some View {
-        VStack(spacing: 6) {
-            if !settings.canStart {
-                Text(settings.players.count < 3 ? "Minimaal 3 spelers nodig" :
-                        settings.selectedCategories.isEmpty ? "Kies een categorie" : "Te veel speciale rollen voor dit aantal spelers")
-                    .font(.footnote.weight(.bold))
-                    .foregroundStyle(Theme.imposter)
-            }
-            Button {
-                focusedPlayer = nil
-                sanitizeNames()
-                settings.save()
-                Haptics.medium()
-                game = ImposterGame(settings: settings)
-            } label: {
-                Label("Start spel", systemImage: "play.fill")
-            }
-            .buttonStyle(BigButtonStyle(fill: AnyShapeStyle(Theme.imposterGradient)))
-            .disabled(!settings.canStart)
-            .opacity(settings.canStart ? 1 : 0.5)
-        }
-        .padding(.horizontal, 20)
-        .padding(.top, 14)
-        .padding(.bottom, 8)
-        .background(
-            LinearGradient(colors: [Theme.bgBottom.opacity(0), Theme.bgBottom], startPoint: .top, endPoint: .center)
-                .ignoresSafeArea()
-        )
-    }
+struct CardRow<Accessory: View>: View {
+    let icon: String
+    let title: String
+    @ViewBuilder var accessory: () -> Accessory
 
-    private func sanitizeNames() {
-        settings.players = settings.players.enumerated().map { index, name in
-            let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
-            return trimmed.isEmpty ? "Speler \(index + 1)" : trimmed
+    var body: some View {
+        HStack(spacing: 12) {
+            HStack(spacing: 10) {
+                Text(icon).font(.system(size: 21))
+                Text(title).font(.system(size: 17, weight: .semibold))
+            }
+            Spacer(minLength: 8)
+            accessory()
         }
+        .padding(16)
+        .contentShape(Rectangle())
     }
 }
 
-struct GameBox: Identifiable {
-    let game: ImposterGame
-    var id: ObjectIdentifier { ObjectIdentifier(game) }
+struct RowValue: View {
+    let text: String
+    var body: some View {
+        HStack(spacing: 6) {
+            Text(text).lineLimit(1)
+            Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold))
+        }
+        .foregroundStyle(Theme.muted)
+    }
 }
 
-let avatarEmojis = ["🦊", "🐼", "🐸", "🦁", "🐙", "🐨", "🐯", "🦄", "🐵", "🐧", "🐶", "🐱", "🐻", "🐰", "🦉", "🐢", "🐳", "🦋", "🐝", "🦖", "🐷", "🐮", "🦓", "🦒"]
-let avatarColors: [Color] = [Theme.imposter, Theme.cyan, Theme.civilian, Theme.gold, Theme.purple, Color(hex: "#F107A3"), Color(hex: "#F7971E")]
+struct WebCard<Content: View>: View {
+    @ViewBuilder var content: () -> Content
+    var body: some View {
+        VStack(spacing: 0) { content() }
+            .background(Theme.card, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+    }
+}
 
-func avatar(for index: Int) -> String { avatarEmojis[index % avatarEmojis.count] }
-func avatarColor(for index: Int) -> Color { avatarColors[index % avatarColors.count] }
+struct RowDivider: View {
+    var body: some View { Rectangle().fill(Theme.line).frame(height: 1) }
+}
 
-struct ImposterCategoryPicker: View {
-    @Bindable var settings: ImposterSettings
+// MARK: - Startscherm Imposter
+
+private enum SetupPanel { case players, packs, rounds, duration }
+
+struct ImposterSetupView: View {
     @Environment(\.dismiss) private var dismiss
+    @State private var settings = ImposterSettings()
+    @State private var panel: SetupPanel?
+    @State private var match: ImposterMatch?
+    @State private var showRules = false
 
+    var body: some View {
+        ZStack {
+            Theme.bg.ignoresSafeArea()
+            switch panel {
+            case .players: PlayersPanel(settings: settings) { closePanel() }.transition(.move(edge: .trailing))
+            case .packs: PacksPanel(settings: settings) { closePanel() }.transition(.move(edge: .bottom))
+            case .rounds: RoundsPanel(settings: settings) { closePanel() }.transition(.move(edge: .trailing))
+            case .duration: DurationPanel(settings: settings) { closePanel() }.transition(.move(edge: .trailing))
+            case nil: home.transition(.opacity)
+            }
+        }
+        .animation(.spring(response: 0.35, dampingFraction: 0.9), value: panel)
+        .fullScreenCover(item: Binding(get: { match.map(MatchBox.init) }, set: { match = $0?.match })) { box in
+            ImposterGameView(match: box.match) { match = nil }
+        }
+        .sheet(isPresented: $showRules) { RulesView() }
+        .onDisappear { settings.save() }
+    }
+
+    private func closePanel() {
+        settings.clamp()
+        settings.save()
+        panel = nil
+    }
+
+    private var home: some View {
+        VStack(spacing: 0) {
+            HStack {
+                CloseButton(symbol: "house.fill") {
+                    settings.save()
+                    dismiss()
+                }
+                Spacer()
+                CloseButton(symbol: "questionmark") { showRules = true }
+            }
+            .padding(.horizontal, 16)
+            .padding(.top, 8)
+
+            ScrollView {
+                VStack(spacing: 14) {
+                    PanelTitle(emoji: "🕵️", title: "Imposter", subtitle: "Spelmodi")
+                    modeRow
+                    Text(settings.config.mode.explanation)
+                        .font(.system(size: 14))
+                        .foregroundStyle(Theme.muted)
+                        .multilineTextAlignment(.center)
+                        .frame(maxWidth: .infinity)
+                    Text("Spelinstellingen")
+                        .font(.system(size: 15))
+                        .foregroundStyle(Theme.muted)
+                        .padding(.top, 4)
+                    settingsCard
+                    roundsCard
+                }
+                .padding(.horizontal, 16)
+                .padding(.bottom, 20)
+            }
+
+            VStack(spacing: 10) {
+                if let message = settings.validationMessage {
+                    Text(message).font(.system(size: 14)).foregroundStyle(Theme.orange)
+                }
+                Button("Spel starten") {
+                    settings.clamp()
+                    settings.save()
+                    Haptics.medium()
+                    match = ImposterMatch(config: settings.config, players: settings.players)
+                }
+                .buttonStyle(BigButtonStyle())
+                .disabled(settings.validationMessage != nil)
+                .opacity(settings.validationMessage == nil ? 1 : 0.4)
+            }
+            .padding(.horizontal, 16)
+            .padding(.top, 8)
+            .padding(.bottom, 12)
+        }
+    }
+
+    private var modeRow: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 12) {
+                ForEach(ImposterMode.allCases) { mode in
+                    let selected = settings.config.mode == mode
+                    Button {
+                        Haptics.tap()
+                        settings.config.mode = mode
+                        if mode == .klassiek { settings.config.numMrWhite = 0 }
+                        settings.clamp()
+                    } label: {
+                        VStack(spacing: 8) {
+                            Text(mode.emoji).font(.system(size: 48))
+                            Text(mode.name).font(.system(size: 17, weight: .bold))
+                        }
+                        .frame(width: 160)
+                        .padding(.top, 18)
+                        .padding(.bottom, 14)
+                        .background(selected ? Theme.greenSelected : Theme.card,
+                                    in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                        .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
+                            .stroke(selected ? Theme.green : Theme.line, lineWidth: 2))
+                        .overlay(alignment: .topTrailing) {
+                            ZStack {
+                                Circle().stroke(selected ? Theme.green : Theme.line, lineWidth: 2)
+                                if selected {
+                                    Circle().fill(Theme.green)
+                                    Image(systemName: "checkmark").font(.system(size: 11, weight: .heavy))
+                                        .foregroundStyle(Theme.greenDark)
+                                }
+                            }
+                            .frame(width: 22, height: 22)
+                            .padding(10)
+                        }
+                        .foregroundStyle(.white)
+                    }
+                    .buttonStyle(PressableStyle())
+                }
+            }
+            .padding(.vertical, 2)
+        }
+    }
+
+    private var settingsCard: some View {
+        WebCard {
+            Button { panel = .players } label: {
+                CardRow(icon: "👥", title: "Spelers") { RowValue(text: "\(settings.players.count)") }
+            }
+            .buttonStyle(.plain)
+
+            if settings.config.mode != .chaos {
+                RowDivider()
+                CardRow(icon: "🕵️", title: "Imposters") {
+                    StepperControl(value: settings.config.numImposters,
+                                   canDecrement: settings.config.numImposters > 1,
+                                   canIncrement: settings.config.numImposters < settings.maxImposters) {
+                        settings.config.numImposters = $0
+                    }
+                }
+            }
+            if settings.config.mode == .mysterieus {
+                RowDivider()
+                CardRow(icon: "🤵", title: "Mr. White") {
+                    StepperControl(value: settings.config.numMrWhite,
+                                   canDecrement: settings.config.numMrWhite > 0,
+                                   canIncrement: settings.config.numMrWhite < settings.maxMrWhite) {
+                        settings.config.numMrWhite = $0
+                    }
+                }
+            }
+            if settings.config.mode == .chaos {
+                RowDivider()
+                CardRow(icon: "🤵", title: "Mr. White mogelijk") {
+                    WebToggle(isOn: $settings.config.chaosAllowMrWhite)
+                }
+            }
+            if settings.config.mode == .klassiek {
+                RowDivider()
+                CardRow(icon: "🔍", title: "Hint voor Imposters") {
+                    WebToggle(isOn: $settings.config.hint)
+                }
+            }
+            RowDivider()
+            Button { panel = .packs } label: {
+                CardRow(icon: "🗂️", title: "Pakketten") { RowValue(text: settings.packSummary) }
+            }
+            .buttonStyle(.plain)
+        }
+        .foregroundStyle(.white)
+    }
+
+    private var roundsCard: some View {
+        WebCard {
+            Button { panel = .rounds } label: {
+                CardRow(icon: "🚩", title: "Rondes") {
+                    RowValue(text: settings.config.useRounds ? "\(settings.config.rounds) rondes" : "Uit")
+                }
+            }
+            .buttonStyle(.plain)
+            RowDivider()
+            Button { panel = .duration } label: {
+                CardRow(icon: "🕐", title: "Duur") {
+                    let minutes = settings.config.duration / 60
+                    RowValue(text: "\(minutes) \(minutes == 1 ? "minuut" : "minuten")")
+                }
+            }
+            .buttonStyle(.plain)
+        }
+        .foregroundStyle(.white)
+    }
+}
+
+struct MatchBox: Identifiable {
+    let match: ImposterMatch
+    var id: ObjectIdentifier { ObjectIdentifier(match) }
+}
+
+// MARK: - Panelen
+
+private struct PanelScaffold<Content: View, Foot: View>: View {
+    var backSymbol = "arrow.left"
+    let onBack: () -> Void
+    @ViewBuilder var content: () -> Content
+    @ViewBuilder var foot: () -> Foot
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack {
+                CloseButton(symbol: backSymbol, action: onBack)
+                Spacer()
+            }
+            .padding(.horizontal, 16)
+            .padding(.top, 8)
+            content()
+            VStack(spacing: 10) { foot() }
+                .padding(.horizontal, 16)
+                .padding(.top, 12)
+                .padding(.bottom, 12)
+        }
+        .foregroundStyle(.white)
+    }
+}
+
+private struct PlayersPanel: View {
+    @Bindable var settings: ImposterSettings
+    let onClose: () -> Void
+    @State private var newName = ""
+    @FocusState private var addFocused: Bool
+
+    var body: some View {
+        PanelScaffold(onBack: onClose) {
+            VStack(spacing: 8) {
+                PanelTitle(emoji: "👥", title: "Spelers toevoegen", subtitle: "3 - 24 spelers")
+                Text("Spelers - \(settings.players.count)")
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundStyle(Theme.green)
+            }
+            .padding(.bottom, 6)
+
+            List {
+                ForEach($settings.players) { $player in
+                    HStack(spacing: 12) {
+                        PlayerAvatar(player: player, size: 36)
+                        TextField("Naam", text: $player.name)
+                            .font(.system(size: 17))
+                            .textInputAutocapitalization(.words)
+                            .autocorrectionDisabled()
+                        Button {
+                            Haptics.tap()
+                            withAnimation { settings.players.removeAll { $0.id == player.id } }
+                        } label: {
+                            Image(systemName: "xmark")
+                                .font(.system(size: 15, weight: .bold))
+                                .foregroundStyle(Color(hex: "#EF4444"))
+                                .padding(6)
+                        }
+                        .buttonStyle(.borderless)
+                        .disabled(settings.players.count <= 3)
+                        .opacity(settings.players.count <= 3 ? 0.3 : 1)
+                    }
+                    .padding(.vertical, 4)
+                    .listRowBackground(
+                        RoundedRectangle(cornerRadius: 16, style: .continuous)
+                            .fill(Theme.card)
+                            .padding(.vertical, 4)
+                    )
+                    .listRowSeparator(.hidden)
+                }
+                .onMove { from, to in settings.players.move(fromOffsets: from, toOffset: to) }
+            }
+            .listStyle(.plain)
+            .scrollContentBackground(.hidden)
+            .environment(\.editMode, .constant(.active))
+            .padding(.horizontal, 4)
+        } foot: {
+            HStack(spacing: 10) {
+                TextField("Speler toevoegen", text: $newName)
+                    .font(.system(size: 17))
+                    .focused($addFocused)
+                    .submitLabel(.done)
+                    .onSubmit(add)
+                    .padding(.leading, 18)
+                Button(action: add) {
+                    Image(systemName: "plus")
+                        .font(.system(size: 22, weight: .bold))
+                        .foregroundStyle(Theme.greenDark)
+                        .frame(width: 48, height: 48)
+                        .background(Theme.green, in: Circle())
+                }
+                .disabled(settings.players.count >= 24)
+                .opacity(settings.players.count >= 24 ? 0.4 : 1)
+            }
+            .padding(6)
+            .background(Theme.card, in: Capsule())
+
+            Button("Sluiten") {
+                settings.players = settings.players.enumerated().map { index, player in
+                    var p = player
+                    p.name = p.name.trimmingCharacters(in: .whitespaces)
+                    if p.name.isEmpty { p.name = "Speler \(index + 1)" }
+                    return p
+                }
+                onClose()
+            }
+            .buttonStyle(SecondaryButtonStyle())
+        }
+    }
+
+    private func add() {
+        guard settings.players.count < 24 else { return }
+        let name = newName.trimmingCharacters(in: .whitespaces)
+        Haptics.tap()
+        withAnimation { settings.players.append(Player(name: name.isEmpty ? "Speler \(settings.players.count + 1)" : name)) }
+        newName = ""
+        addFocused = true
+    }
+}
+
+private struct PacksPanel: View {
+    @Bindable var settings: ImposterSettings
+    let onClose: () -> Void
     private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
 
     var body: some View {
-        NavigationStack {
-            ZStack {
-                AppBackground()
-                ScrollView {
-                    LazyVGrid(columns: columns, spacing: 12) {
-                        ForEach(WordData.imposterCategories) { category in
-                            let selected = settings.selectedCategoryIDs.contains(category.id)
-                            Button {
-                                Haptics.tap()
-                                if selected { settings.selectedCategoryIDs.remove(category.id) }
-                                else { settings.selectedCategoryIDs.insert(category.id) }
-                            } label: {
-                                VStack(spacing: 8) {
-                                    Text(category.emoji).font(.system(size: 44))
-                                    Text(category.name)
-                                        .font(.system(size: 16, weight: .heavy, design: .rounded))
-                                        .multilineTextAlignment(.center)
-                                        .lineLimit(2)
-                                        .minimumScaleFactor(0.8)
-                                    Text("\(category.words.count) woorden")
-                                        .font(.system(size: 12, weight: .semibold, design: .rounded))
-                                        .foregroundStyle(Theme.secondaryText)
-                                }
-                                .frame(maxWidth: .infinity, minHeight: 140)
-                                .padding(10)
-                                .background(selected ? Theme.purple.opacity(0.45) : Theme.card.opacity(0.85),
-                                            in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-                                .overlay(
-                                    RoundedRectangle(cornerRadius: 22, style: .continuous)
-                                        .stroke(selected ? Theme.gold : Theme.cardStroke, lineWidth: selected ? 3 : 1)
-                                )
-                                .overlay(alignment: .topTrailing) {
-                                    Image(systemName: selected ? "checkmark.circle.fill" : "circle")
-                                        .font(.system(size: 22, weight: .bold))
-                                        .foregroundStyle(selected ? Theme.gold : .white.opacity(0.3))
-                                        .padding(10)
-                                }
-                                .foregroundStyle(.white)
+        PanelScaffold(backSymbol: "xmark", onBack: onClose) {
+            ScrollView {
+                VStack(spacing: 12) {
+                    Text("Selecteer pakketten").font(.system(size: 24, weight: .heavy))
+                    WebCard {
+                        CardRow(icon: "🎲", title: "Willekeurig pakket") { WebToggle(isOn: $settings.config.randomPack) }
+                    }
+                    if settings.config.randomPack {
+                        Text("Er wordt elke ronde een willekeurig pakket gekozen. Je ziet niet welk.")
+                            .font(.system(size: 14))
+                            .foregroundStyle(Theme.orange)
+                            .multilineTextAlignment(.center)
+                    } else {
+                        HStack(spacing: 10) {
+                            chip("Alles selecteren") { settings.config.categoryIDs = WordData.imposterCategories.map(\.id) }
+                            chip("Wissen") { settings.config.categoryIDs = [] }
+                        }
+                        LazyVGrid(columns: columns, spacing: 12) {
+                            ForEach(WordData.imposterCategories) { category in
+                                tile(category)
                             }
-                            .buttonStyle(PressableStyle())
-                        }
-                    }
-                    .padding(20)
-                }
-            }
-            .navigationTitle("Categorieën")
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
-                    Button(settings.selectedCategoryIDs.count == WordData.imposterCategories.count ? "Niets" : "Alles") {
-                        if settings.selectedCategoryIDs.count == WordData.imposterCategories.count {
-                            settings.selectedCategoryIDs = []
-                        } else {
-                            settings.selectedCategoryIDs = Set(WordData.imposterCategories.map(\.id))
                         }
                     }
                 }
-                ToolbarItem(placement: .topBarTrailing) { Button("Klaar") { dismiss() }.bold() }
+                .padding(.horizontal, 16)
+                .padding(.top, 4)
             }
+        } foot: {
+            Button("Doorgaan", action: onClose).buttonStyle(BigButtonStyle())
+        }
+    }
+
+    private func chip(_ title: String, action: @escaping () -> Void) -> some View {
+        Button {
+            Haptics.tap()
+            action()
+        } label: {
+            Text(title)
+                .font(.system(size: 16, weight: .semibold))
+                .frame(maxWidth: .infinity)
+                .padding(12)
+                .background(Theme.card2, in: Capsule())
+        }
+    }
+
+    private func tile(_ category: ImposterCategory) -> some View {
+        let selected = settings.config.categoryIDs.contains(category.id)
+        return Button {
+            Haptics.tap()
+            if selected { settings.config.categoryIDs.removeAll { $0 == category.id } }
+            else { settings.config.categoryIDs.append(category.id) }
+        } label: {
+            VStack(spacing: 6) {
+                Text(category.emoji).font(.system(size: 30))
+                Text(category.name)
+                    .font(.system(size: 16, weight: .bold))
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.8)
+                Text("\(category.words.count) woorden")
+                    .font(.system(size: 12))
+                    .foregroundStyle(Theme.muted)
+            }
+            .frame(maxWidth: .infinity, minHeight: 110)
+            .padding(.horizontal, 10)
+            .background(selected ? Theme.greenSelected : Theme.card, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                .stroke(selected ? Theme.green : Theme.line, lineWidth: 2))
+            .overlay(alignment: .topTrailing) {
+                if selected {
+                    Image(systemName: "checkmark")
+                        .font(.system(size: 11, weight: .heavy))
+                        .foregroundStyle(Theme.greenDark)
+                        .frame(width: 22, height: 22)
+                        .background(Theme.green, in: Circle())
+                        .padding(8)
+                }
+            }
+            .foregroundStyle(.white)
+        }
+        .buttonStyle(PressableStyle())
+    }
+}
+
+private struct OptionList: View {
+    let options: [Int]
+    let selected: Int
+    let label: (Int) -> String
+    let onSelect: (Int) -> Void
+
+    var body: some View {
+        WebCard {
+            ForEach(Array(options.enumerated()), id: \.element) { index, option in
+                if index > 0 { RowDivider() }
+                Button {
+                    Haptics.tap()
+                    onSelect(option)
+                } label: {
+                    HStack {
+                        Text(label(option))
+                        Spacer()
+                        if option == selected { Image(systemName: "checkmark").font(.system(size: 15, weight: .bold)) }
+                    }
+                    .font(.system(size: 17, weight: option == selected ? .bold : .regular))
+                    .foregroundStyle(option == selected ? Theme.green : .white)
+                    .padding(16)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+            }
+        }
+    }
+}
+
+private struct RoundsPanel: View {
+    @Bindable var settings: ImposterSettings
+    let onClose: () -> Void
+
+    var body: some View {
+        PanelScaffold(onBack: onClose) {
+            ScrollView {
+                VStack(spacing: 12) {
+                    PanelTitle(emoji: "🚩", title: "Rondes", subtitle: "Aanbevolen: \(ImposterSettings.recommendedRounds) rondes")
+                    WebCard {
+                        CardRow(icon: "🏆", title: "Spelen met rondes") { WebToggle(isOn: $settings.config.useRounds) }
+                    }
+                    Text("Rondes laten spelers de score bijhouden en een winnaar bepalen.")
+                        .font(.system(size: 14))
+                        .foregroundStyle(Theme.orange)
+                        .multilineTextAlignment(.center)
+                    if settings.config.useRounds {
+                        OptionList(options: ImposterSettings.roundOptions, selected: settings.config.rounds,
+                                   label: { "\($0) rondes\($0 == ImposterSettings.recommendedRounds ? " (Aanbevolen)" : "")" },
+                                   onSelect: { settings.config.rounds = $0 })
+                    }
+                }
+                .padding(.horizontal, 16)
+            }
+        } foot: {
+            Button("Sluiten", action: onClose).buttonStyle(SecondaryButtonStyle())
+        }
+    }
+}
+
+private struct DurationPanel: View {
+    @Bindable var settings: ImposterSettings
+    let onClose: () -> Void
+
+    var body: some View {
+        PanelScaffold(onBack: onClose) {
+            ScrollView {
+                VStack(spacing: 12) {
+                    PanelTitle(emoji: "🕐", title: "Duur", subtitle: "Discussietijd per ronde")
+                    OptionList(options: ImposterSettings.durationOptions, selected: settings.config.duration,
+                               label: { seconds in
+                                   let m = seconds / 60
+                                   return "\(m) \(m == 1 ? "minuut" : "minuten")\(seconds == ImposterSettings.recommendedDuration ? " (Aanbevolen)" : "")"
+                               },
+                               onSelect: { settings.config.duration = $0 })
+                }
+                .padding(.horizontal, 16)
+            }
+        } foot: {
+            Button("Sluiten", action: onClose).buttonStyle(SecondaryButtonStyle())
         }
     }
 }

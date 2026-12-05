@@ -22,7 +22,7 @@ struct CharadesCategory: Codable, Identifiable, Hashable {
 
 enum WordData {
     static let imposterCategories: [ImposterCategory] = {
-        let files = ["imposter_a", "imposter_b"]
+        let files = ["imposter_a", "imposter_b", "imposter_c"]
         return files.flatMap { load([ImposterCategory].self, file: $0) ?? [] }
     }()
 

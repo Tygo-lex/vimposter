@@ -1183,6 +1183,406 @@
    {
     "word": "Dolfje Weerwolfje",
     "hint": "Kinderboek"
+   },
+   {
+    "word": "Bioscoop",
+    "hint": "Grote scherm"
+   },
+   {
+    "word": "Regisseur",
+    "hint": "Visie"
+   },
+   {
+    "word": "Acteur",
+    "hint": "Rol"
+   },
+   {
+    "word": "Serie",
+    "hint": "Seizoensfinale"
+   },
+   {
+    "word": "Aflevering",
+    "hint": "Hoofdstuk"
+   },
+   {
+    "word": "Trailer",
+    "hint": "Aankondiging"
+   },
+   {
+    "word": "Filmsnack",
+    "hint": "Snoepgoed"
+   },
+   {
+    "word": "Streaming",
+    "hint": "Thuisbioscoop"
+   },
+   {
+    "word": "Weerman",
+    "hint": "Weerkaart"
+   },
+   {
+    "word": "Reclame",
+    "hint": "Onderbreking"
+   },
+   {
+    "word": "Ondertiteling",
+    "hint": "Leesbalk"
+   },
+   {
+    "word": "Rode loper",
+    "hint": "Glamour"
+   },
+   {
+    "word": "Special effects",
+    "hint": "Illusie"
+   },
+   {
+    "word": "Scenario",
+    "hint": "Verhaallijn"
+   },
+   {
+    "word": "Cliffhanger",
+    "hint": "Spanning"
+   },
+   {
+    "word": "Komedie",
+    "hint": "Lachen"
+   },
+   {
+    "word": "Horrorfilm",
+    "hint": "Griezelen"
+   },
+   {
+    "word": "Documentaire",
+    "hint": "Werkelijkheid"
+   },
+   {
+    "word": "Hoofdrolspeler",
+    "hint": "Beroemdheid"
+   },
+   {
+    "word": "Afstandsbediening",
+    "hint": "Zappen"
+   },
+   {
+    "word": "Filmpremière",
+    "hint": "Galajurk"
+   },
+   {
+    "word": "Cameravrouw",
+    "hint": "Beeldhoek"
+   },
+   {
+    "word": "Stuntman",
+    "hint": "Actiescene"
+   },
+   {
+    "word": "Montage",
+    "hint": "Bewerking"
+   },
+   {
+    "word": "Filmscript",
+    "hint": "Dialoog"
+   },
+   {
+    "word": "Talkshow",
+    "hint": "Interview"
+   },
+   {
+    "word": "Realityshow",
+    "hint": "Drama"
+   },
+   {
+    "word": "Gameshow",
+    "hint": "Prijzenpot"
+   },
+   {
+    "word": "Soap",
+    "hint": "Melodrama"
+   },
+   {
+    "word": "Cartoon",
+    "hint": "Kinderprogramma"
+   },
+   {
+    "word": "Filmmuziek",
+    "hint": "Emotie"
+   },
+   {
+    "word": "Bioscoopkaartje",
+    "hint": "Entree"
+   },
+   {
+    "word": "Filmrecensie",
+    "hint": "Sterrenwaardering"
+   },
+   {
+    "word": "Camerastandpunt",
+    "hint": "Perspectief"
+   },
+   {
+    "word": "Filmset",
+    "hint": "Decorstuk"
+   },
+   {
+    "word": "Kostuumontwerper",
+    "hint": "Stijl"
+   },
+   {
+    "word": "Filmproducent",
+    "hint": "Budget"
+   },
+   {
+    "word": "Vervolgfilm",
+    "hint": "Franchise"
+   },
+   {
+    "word": "Prequel",
+    "hint": "Voorgeschiedenis"
+   },
+   {
+    "word": "Filmposter",
+    "hint": "Reclamebord"
+   },
+   {
+    "word": "Bingewatchen",
+    "hint": "Weekendplan"
+   },
+   {
+    "word": "Filmrol",
+    "hint": "Personage"
+   },
+   {
+    "word": "Castingbureau",
+    "hint": "Auditie"
+   },
+   {
+    "word": "Kijkcijfers",
+    "hint": "Populariteit"
+   },
+   {
+    "word": "Live-uitzending",
+    "hint": "Rechtstreeks"
+   },
+   {
+    "word": "Nieuwsuitzending",
+    "hint": "Actualiteit"
+   },
+   {
+    "word": "Sportjournaal",
+    "hint": "Wedstrijdverslag"
+   },
+   {
+    "word": "Studioset",
+    "hint": "Opnamedag"
+   },
+   {
+    "word": "Regieassistent",
+    "hint": "Achter de schermen"
+   },
+   {
+    "word": "Filmkritiek",
+    "hint": "Beoordeling"
+   },
+   {
+    "word": "Tekenfilmstudio",
+    "hint": "Animatie"
+   },
+   {
+    "word": "Filmeditor",
+    "hint": "Postproductie"
+   },
+   {
+    "word": "Voice-over",
+    "hint": "Verteller"
+   },
+   {
+    "word": "Filmarchief",
+    "hint": "Oude opnames"
+   },
+   {
+    "word": "Cinemascoop",
+    "hint": "Breedbeeld"
+   },
+   {
+    "word": "3D-film",
+    "hint": "Diepte"
+   },
+   {
+    "word": "Filmquiz",
+    "hint": "Kennistest"
+   },
+   {
+    "word": "Serievoorspelling",
+    "hint": "Speculatie"
+   },
+   {
+    "word": "Filmfanaat",
+    "hint": "Verzamelaar"
+   },
+   {
+    "word": "Kaskraker",
+    "hint": "Recordbreker"
+   },
+   {
+    "word": "Arthousefilm",
+    "hint": "Kunstzinnig"
+   },
+   {
+    "word": "Filmfestival",
+    "hint": "Prijsuitreiking"
+   },
+   {
+    "word": "Oscar-uitreiking",
+    "hint": "Awardseizoen"
+   },
+   {
+    "word": "Scenarioschrijver",
+    "hint": "Verhaalstructuur"
+   },
+   {
+    "word": "Castingdirecteur",
+    "hint": "Rolverdeling"
+   },
+   {
+    "word": "Filmcomponist",
+    "hint": "Soundtrack"
+   },
+   {
+    "word": "Geluidstechnicus",
+    "hint": "Opnamestudio"
+   },
+   {
+    "word": "Cameraman",
+    "hint": "Beeldcompositie"
+   },
+   {
+    "word": "Kostuumatelier",
+    "hint": "Setkleding"
+   },
+   {
+    "word": "Grimeur",
+    "hint": "Make-uptafel"
+   },
+   {
+    "word": "Decorbouwer",
+    "hint": "Aankleding"
+   },
+   {
+    "word": "Filmdistributeur",
+    "hint": "Bioscoopketen"
+   },
+   {
+    "word": "Streamingplatform",
+    "hint": "Kijklijst"
+   },
+   {
+    "word": "Cliffhangerslot",
+    "hint": "Wachten op nieuws"
+   },
+   {
+    "word": "Spin-off",
+    "hint": "Zijverhaal"
+   },
+   {
+    "word": "Reboot",
+    "hint": "Nieuwe versie"
+   },
+   {
+    "word": "Animatiefilm",
+    "hint": "Tekenwerk"
+   },
+   {
+    "word": "Actiefilm",
+    "hint": "Achtervolging"
+   },
+   {
+    "word": "Detectiveserie",
+    "hint": "Speurwerk"
+   },
+   {
+    "word": "Sciencefictionfilm",
+    "hint": "Toekomstvisie"
+   },
+   {
+    "word": "Romantische komedie",
+    "hint": "Liefdesverwikkeling"
+   },
+   {
+    "word": "Dramaserie",
+    "hint": "Zwaar gevoel"
+   },
+   {
+    "word": "Peuterprogramma",
+    "hint": "Zaterdagochtend"
+   },
+   {
+    "word": "Nieuwspresentator",
+    "hint": "Autocue"
+   },
+   {
+    "word": "Weerbericht",
+    "hint": "Vooruitzicht"
+   },
+   {
+    "word": "Talkshowbank",
+    "hint": "Praatprogramma"
+   },
+   {
+    "word": "Quizmaster",
+    "hint": "Spelvraag"
+   },
+   {
+    "word": "Filmrecensent",
+    "hint": "Sterrenscore"
+   },
+   {
+    "word": "Bioscoopzaal",
+    "hint": "Popcorngeur"
+   },
+   {
+    "word": "Premièreavond",
+    "hint": "Sterrenlook"
+   },
+   {
+    "word": "Regieduo",
+    "hint": "Samenwerking"
+   },
+   {
+    "word": "Filmarchivaris",
+    "hint": "Oude rolprent"
+   },
+   {
+    "word": "Storyboard",
+    "hint": "Scèneschets"
+   },
+   {
+    "word": "Filmaankondiging",
+    "hint": "Teaserbeeld"
+   },
+   {
+    "word": "Serieafsluiting",
+    "hint": "Finale"
+   },
+   {
+    "word": "Vervolgseizoen",
+    "hint": "Nieuwe cliffhanger"
+   },
+   {
+    "word": "Filmproductiehuis",
+    "hint": "Financiering"
+   },
+   {
+    "word": "Ondertitelaar",
+    "hint": "Vertaalwerk"
+   },
+   {
+    "word": "Actrice",
+    "hint": "Rolvertolking"
+   },
+   {
+    "word": "Filmknipsel",
+    "hint": "Krantenarchief"
    }
   ]
  },
@@ -6725,6 +7125,278 @@
    {
     "word": "Gargantua",
     "hint": "Reus met mond"
+   },
+   {
+    "word": "Kasteel",
+    "hint": "Middeleeuwen"
+   },
+   {
+    "word": "Elf",
+    "hint": "Sierlijkheid"
+   },
+   {
+    "word": "Zwaard",
+    "hint": "Gevecht"
+   },
+   {
+    "word": "Spook",
+    "hint": "Angst"
+   },
+   {
+    "word": "Draaktemmer",
+    "hint": "Vertrouwen"
+   },
+   {
+    "word": "Betoverd bos",
+    "hint": "Verdwaald"
+   },
+   {
+    "word": "Kroon",
+    "hint": "Heerschappij"
+   },
+   {
+    "word": "Magisch portaal",
+    "hint": "Andere dimensie"
+   },
+   {
+    "word": "Schatkist",
+    "hint": "Goud"
+   },
+   {
+    "word": "Profetie",
+    "hint": "Voorspelling"
+   },
+   {
+    "word": "Orc",
+    "hint": "Horde"
+   },
+   {
+    "word": "Tempel",
+    "hint": "Heiligdom"
+   },
+   {
+    "word": "Labyrint",
+    "hint": "Verdwalen"
+   },
+   {
+    "word": "Necromancer",
+    "hint": "Dodenrijk"
+   },
+   {
+    "word": "Barbaar",
+    "hint": "Woestheid"
+   },
+   {
+    "word": "Paladijn",
+    "hint": "Eer"
+   },
+   {
+    "word": "Schildknaap",
+    "hint": "Leerling"
+   },
+   {
+    "word": "Runensteen",
+    "hint": "Oude taal"
+   },
+   {
+    "word": "Verre koninkrijk",
+    "hint": "Onbekend land"
+   },
+   {
+    "word": "Betoverde spiegel",
+    "hint": "Waarheid"
+   },
+   {
+    "word": "Zwarte magie",
+    "hint": "Verboden kennis"
+   },
+   {
+    "word": "Drakeneieren",
+    "hint": "Broedsel"
+   },
+   {
+    "word": "Tovenaarsschool",
+    "hint": "Leerjaar"
+   },
+   {
+    "word": "Kristalgrot",
+    "hint": "Edelstenen"
+   },
+   {
+    "word": "Onderaardse gang",
+    "hint": "Geheime doorgang"
+   },
+   {
+    "word": "Reuzenspin",
+    "hint": "Nest"
+   },
+   {
+    "word": "Wolvenroedel",
+    "hint": "Jacht"
+   },
+   {
+    "word": "Betoverde ring",
+    "hint": "Macht"
+   },
+   {
+    "word": "Held der profetie",
+    "hint": "Lotsbestemming"
+   },
+   {
+    "word": "Schaduwleger",
+    "hint": "Onheilspellend"
+   },
+   {
+    "word": "Elfenkoningin",
+    "hint": "Hof"
+   },
+   {
+    "word": "Draakrijder",
+    "hint": "Luchtgevecht"
+   },
+   {
+    "word": "Magische kaart",
+    "hint": "Verborgen locatie"
+   },
+   {
+    "word": "Verboden bos",
+    "hint": "Gevaar"
+   },
+   {
+    "word": "Zwaardvechter",
+    "hint": "Duel"
+   },
+   {
+    "word": "Betoverd kasteel",
+    "hint": "Vervloekt"
+   },
+   {
+    "word": "Krijgsmagie",
+    "hint": "Slagveld"
+   },
+   {
+    "word": "Tijdreiziger",
+    "hint": "Verleden en toekomst"
+   },
+   {
+    "word": "Wachters van het rijk",
+    "hint": "Grenspost"
+   },
+   {
+    "word": "Onsterfelijke",
+    "hint": "Eeuwig leven"
+   },
+   {
+    "word": "Magische bril",
+    "hint": "Doorzien"
+   },
+   {
+    "word": "Duistere heerser",
+    "hint": "Tirannie"
+   },
+   {
+    "word": "Feeënkring",
+    "hint": "Betovering"
+   },
+   {
+    "word": "Bruggentrol",
+    "hint": "Tolgeld"
+   },
+   {
+    "word": "Draakvuur",
+    "hint": "Verwoesting"
+   },
+   {
+    "word": "Schaduwwezen",
+    "hint": "Sluipend gevaar"
+   },
+   {
+    "word": "Betoverd zwaard",
+    "hint": "Legende"
+   },
+   {
+    "word": "Onzichtbaarheidsmantel",
+    "hint": "Verstoppen"
+   },
+   {
+    "word": "Waarzegster",
+    "hint": "Toekomstblik"
+   },
+   {
+    "word": "Alchemist",
+    "hint": "Steen der wijzen"
+   },
+   {
+    "word": "Mistig woud",
+    "hint": "Verdwaling"
+   },
+   {
+    "word": "Ridderorde",
+    "hint": "Eed"
+   },
+   {
+    "word": "Tovenaarsstaf",
+    "hint": "Krachtbron"
+   },
+   {
+    "word": "Runenzwaard",
+    "hint": "Vervloeking"
+   },
+   {
+    "word": "Elfenbos",
+    "hint": "Sluiereffect"
+   },
+   {
+    "word": "Woudspin",
+    "hint": "Gifbeet"
+   },
+   {
+    "word": "Vloekring",
+    "hint": "Doem"
+   },
+   {
+    "word": "Kroonjuwelen",
+    "hint": "Erfgoed"
+   },
+   {
+    "word": "Verboden spreuk",
+    "hint": "Duistere kennis"
+   },
+   {
+    "word": "Betoverd meer",
+    "hint": "Spiegelbeeld"
+   },
+   {
+    "word": "Onderwereld",
+    "hint": "Schimmenrijk"
+   },
+   {
+    "word": "Godenrijk",
+    "hint": "Olympus"
+   },
+   {
+    "word": "Titanenstrijd",
+    "hint": "Machtsstrijd"
+   },
+   {
+    "word": "Orakel",
+    "hint": "Voorzegging"
+   },
+   {
+    "word": "Betoverde harp",
+    "hint": "Melodie"
+   },
+   {
+    "word": "Wraakgeest",
+    "hint": "Vergelding"
+   },
+   {
+    "word": "Feniksveer",
+    "hint": "Loutering"
+   },
+   {
+    "word": "Betoverd amulet",
+    "hint": "Talisman"
    }
   ]
  }

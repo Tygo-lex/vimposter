@@ -1023,6 +1023,466 @@
    {
     "word": "Pierogi",
     "hint": "Pools"
+   },
+   {
+    "word": "Patat",
+    "hint": "Frituurlucht"
+   },
+   {
+    "word": "Pasta",
+    "hint": "Italiaanse keuken"
+   },
+   {
+    "word": "Rijst",
+    "hint": "Aziatische maaltijd"
+   },
+   {
+    "word": "Chocolade",
+    "hint": "Snoeptrommel"
+   },
+   {
+    "word": "Taart",
+    "hint": "Feesttraktatie"
+   },
+   {
+    "word": "Brood",
+    "hint": "Bakkerslucht"
+   },
+   {
+    "word": "Ei",
+    "hint": "Ontbijtbord"
+   },
+   {
+    "word": "Vis",
+    "hint": "Visafslag"
+   },
+   {
+    "word": "Sla",
+    "hint": "Groentebak"
+   },
+   {
+    "word": "Aardappel",
+    "hint": "Bijgerecht"
+   },
+   {
+    "word": "Kip",
+    "hint": "Pluimvee"
+   },
+   {
+    "word": "Steak",
+    "hint": "Grillrestaurant"
+   },
+   {
+    "word": "Poffertjes",
+    "hint": "Kermis"
+   },
+   {
+    "word": "Jam",
+    "hint": "Fruitbeleg"
+   },
+   {
+    "word": "Sate",
+    "hint": "Pindasaus"
+   },
+   {
+    "word": "Bitterbal",
+    "hint": "Borrelplank"
+   },
+   {
+    "word": "Koekje",
+    "hint": "Theekransje"
+   },
+   {
+    "word": "Bonbon",
+    "hint": "Chocoladewinkel"
+   },
+   {
+    "word": "Kaneelbroodje",
+    "hint": "Bakkerijgeur"
+   },
+   {
+    "word": "Pindarotsje",
+    "hint": "Snoepwinkel"
+   },
+   {
+    "word": "Dumpling",
+    "hint": "Stoommandje"
+   },
+   {
+    "word": "Speculaaspop",
+    "hint": "Sinterklaasfeest"
+   },
+   {
+    "word": "Boerenkool",
+    "hint": "Herfstgroente"
+   },
+   {
+    "word": "Mais",
+    "hint": "Boerenland"
+   },
+   {
+    "word": "Toastbrood",
+    "hint": "Ontbijttafel"
+   },
+   {
+    "word": "Frikandelbroodje",
+    "hint": "Snacktijd"
+   },
+   {
+    "word": "Naanbrood",
+    "hint": "Ovenwarmte"
+   },
+   {
+    "word": "Baklava",
+    "hint": "Oosterse zoetigheid"
+   },
+   {
+    "word": "Churro",
+    "hint": "Kermistent"
+   },
+   {
+    "word": "Slagroomsoes",
+    "hint": "Verjaardagstafel"
+   },
+   {
+    "word": "Karnemelkpap",
+    "hint": "Boerenontbijt"
+   },
+   {
+    "word": "Bamischijf",
+    "hint": "Frituurmenu"
+   },
+   {
+    "word": "Satésaus",
+    "hint": "Toetjesbord"
+   },
+   {
+    "word": "Ossenworst",
+    "hint": "Botermalse hap"
+   },
+   {
+    "word": "Leverworst",
+    "hint": "Boterhamtrommel"
+   },
+   {
+    "word": "Rookvlees",
+    "hint": "Broodkraam"
+   },
+   {
+    "word": "Uitsmijter",
+    "hint": "Lunchcafé"
+   },
+   {
+    "word": "Broodje kroket",
+    "hint": "Stationskiosk"
+   },
+   {
+    "word": "Vla",
+    "hint": "Toetjeskastje"
+   },
+   {
+    "word": "Karamelpudding",
+    "hint": "Zoetekauw"
+   },
+   {
+    "word": "Kwarktaart",
+    "hint": "Koffietafel"
+   },
+   {
+    "word": "Speculaasbier",
+    "hint": "Kerstborrel"
+   },
+   {
+    "word": "Warme cider",
+    "hint": "Herfstavond"
+   },
+   {
+    "word": "Sinas",
+    "hint": "Oranje"
+   },
+   {
+    "word": "Vermout",
+    "hint": "Kruidenwijn"
+   },
+   {
+    "word": "Longdrink",
+    "hint": "Terrasdrankje"
+   },
+   {
+    "word": "Ontbijt",
+    "hint": "Vroege ochtend"
+   },
+   {
+    "word": "Lunch",
+    "hint": "Middagpauze"
+   },
+   {
+    "word": "Diner",
+    "hint": "Etentje"
+   },
+   {
+    "word": "Buffet",
+    "hint": "Zelfbediening"
+   },
+   {
+    "word": "Toetje",
+    "hint": "Zoetigheid"
+   },
+   {
+    "word": "Voorgerecht",
+    "hint": "Menukaart"
+   },
+   {
+    "word": "Recept",
+    "hint": "Kookles"
+   },
+   {
+    "word": "Marinade",
+    "hint": "Smaakmaker"
+   },
+   {
+    "word": "Bakoven",
+    "hint": "Bakken"
+   },
+   {
+    "word": "Barbecuen",
+    "hint": "Tuinfeest"
+   },
+   {
+    "word": "Fondue",
+    "hint": "Winterdiner"
+   },
+   {
+    "word": "Tapas",
+    "hint": "Hapjesavond"
+   },
+   {
+    "word": "High tea",
+    "hint": "Theesalon"
+   },
+   {
+    "word": "Picknick",
+    "hint": "Buiten eten"
+   },
+   {
+    "word": "Wijnproeverij",
+    "hint": "Degustatie"
+   },
+   {
+    "word": "Kruidenthee",
+    "hint": "Kruidentuin"
+   },
+   {
+    "word": "IJskoffie",
+    "hint": "Zomerdag"
+   },
+   {
+    "word": "Limoncello",
+    "hint": "Citroensmaak"
+   },
+   {
+    "word": "Mocktail",
+    "hint": "Alcoholvrij"
+   },
+   {
+    "word": "Slemp",
+    "hint": "Sinterklaasavond"
+   },
+   {
+    "word": "Eierlikeur",
+    "hint": "Kerstborreltje"
+   },
+   {
+    "word": "Bubbelwater",
+    "hint": "Prikkeling"
+   },
+   {
+    "word": "Dressing",
+    "hint": "Salade"
+   },
+   {
+    "word": "Boter",
+    "hint": "Broodbeleg"
+   },
+   {
+    "word": "Slagroom",
+    "hint": "Taartdecoratie"
+   },
+   {
+    "word": "Roomijsje",
+    "hint": "Ijscokar"
+   },
+   {
+    "word": "Milkshakebeker",
+    "hint": "Rietje"
+   },
+   {
+    "word": "Borrel",
+    "hint": "Vrijdagmiddag"
+   },
+   {
+    "word": "Aperitiefhapje",
+    "hint": "Voorproefje"
+   },
+   {
+    "word": "Roomsoes",
+    "hint": "Banketbakkerij"
+   },
+   {
+    "word": "Kaasplankje",
+    "hint": "Wijnavond"
+   },
+   {
+    "word": "Ontbijtbuffet",
+    "hint": "Hotelmorgen"
+   },
+   {
+    "word": "Streetfood",
+    "hint": "Marktkraam"
+   },
+   {
+    "word": "Roomtaart",
+    "hint": "Verjaardagsfeest"
+   },
+   {
+    "word": "Warme wijn",
+    "hint": "Kerstmarkt"
+   },
+   {
+    "word": "Theeceremonie",
+    "hint": "Japanse traditie"
+   },
+   {
+    "word": "Wijnkelder",
+    "hint": "Wijncollectie"
+   },
+   {
+    "word": "Cider",
+    "hint": "Fruitboomgaard"
+   },
+   {
+    "word": "Gin-tonic",
+    "hint": "Zomerterras"
+   },
+   {
+    "word": "Whiskysour",
+    "hint": "Barkaart"
+   },
+   {
+    "word": "IJsthee",
+    "hint": "Warme dag"
+   },
+   {
+    "word": "Kruidenbitter",
+    "hint": "Kerstdiner"
+   },
+   {
+    "word": "Bruisend water",
+    "hint": "Sprankeling"
+   },
+   {
+    "word": "Kombucha",
+    "hint": "Fermentatie"
+   },
+   {
+    "word": "Matchathee",
+    "hint": "Zenmoment"
+   },
+   {
+    "word": "Amaretto",
+    "hint": "Zoet drankje"
+   },
+   {
+    "word": "Sake",
+    "hint": "Japans diner"
+   },
+   {
+    "word": "Bittertje",
+    "hint": "Netwerkborrel"
+   },
+   {
+    "word": "Aperitief",
+    "hint": "Voorborrel"
+   },
+   {
+    "word": "Bruisketel",
+    "hint": "Fluitend geluid"
+   },
+   {
+    "word": "Restaurantetiket",
+    "hint": "Tafelmanieren"
+   },
+   {
+    "word": "Servetvouw",
+    "hint": "Tafeldekken"
+   },
+   {
+    "word": "Wijnglas",
+    "hint": "Tafelset"
+   },
+   {
+    "word": "Placemat",
+    "hint": "Etenstafel"
+   },
+   {
+    "word": "Kaarsjesdiner",
+    "hint": "Romantische avond"
+   },
+   {
+    "word": "Roomboter",
+    "hint": "Botervloot"
+   },
+   {
+    "word": "Notenmelange",
+    "hint": "Borrelbakje"
+   },
+   {
+    "word": "Zoutjes",
+    "hint": "Verjaardagsvisite"
+   },
+   {
+    "word": "Kroepoeksaus",
+    "hint": "Wokrestaurant"
+   },
+   {
+    "word": "Sjaslick",
+    "hint": "Grillfeest"
+   },
+   {
+    "word": "Toastje",
+    "hint": "Feesthapje"
+   },
+   {
+    "word": "Amuse",
+    "hint": "Voorgerechtje"
+   },
+   {
+    "word": "Digestiefglas",
+    "hint": "Naborrel"
+   },
+   {
+    "word": "Vruchtenbowl",
+    "hint": "Zomerpicknick"
+   },
+   {
+    "word": "Sherry",
+    "hint": "Ouderwetse borrel"
+   },
+   {
+    "word": "Portwijn",
+    "hint": "Kaasplankavond"
+   },
+   {
+    "word": "Bisschopswijn",
+    "hint": "Kerstsfeer"
+   },
+   {
+    "word": "Frisdrankautomaat",
+    "hint": "Kantoorpauze"
+   },
+   {
+    "word": "Koffieautomaat",
+    "hint": "Wachtruimte"
    }
   ]
  },
@@ -1882,6 +2342,490 @@
    {
     "word": "Kakkerlak",
     "hint": "Donker"
+   },
+   {
+    "word": "Damhert",
+    "hint": "Loofbos"
+   },
+   {
+    "word": "Tor",
+    "hint": "Insectenschild"
+   },
+   {
+    "word": "Nachtvlinder",
+    "hint": "Lichtval"
+   },
+   {
+    "word": "Zeearend",
+    "hint": "Visvangst"
+   },
+   {
+    "word": "Grizzlybeer",
+    "hint": "Zalmvangst"
+   },
+   {
+    "word": "Hen",
+    "hint": "Kippenhok"
+   },
+   {
+    "word": "Vlo",
+    "hint": "Jeuk"
+   },
+   {
+    "word": "Rendier",
+    "hint": "Sneeuwlandschap"
+   },
+   {
+    "word": "Herdershond",
+    "hint": "Kudde"
+   },
+   {
+    "word": "Toekan",
+    "hint": "Snavel"
+   },
+   {
+    "word": "Koolmees",
+    "hint": "Vogelvoer"
+   },
+   {
+    "word": "Goudvis",
+    "hint": "Aquarium"
+   },
+   {
+    "word": "Miereneter",
+    "hint": "Termietenheuvel"
+   },
+   {
+    "word": "Zeekomkommer",
+    "hint": "Zeebodem"
+   },
+   {
+    "word": "Wild zwijn",
+    "hint": "Struikgewas"
+   },
+   {
+    "word": "Condor",
+    "hint": "Bergtop"
+   },
+   {
+    "word": "Meerkoet",
+    "hint": "Vijverleven"
+   },
+   {
+    "word": "Stinkdier",
+    "hint": "Stankwolk"
+   },
+   {
+    "word": "Kreeft",
+    "hint": "Rotspoel"
+   },
+   {
+    "word": "Fret",
+    "hint": "Holletje"
+   },
+   {
+    "word": "Kauw",
+    "hint": "Kerktoren"
+   },
+   {
+    "word": "Bos",
+    "hint": "Wandelen"
+   },
+   {
+    "word": "Berg",
+    "hint": "Klimmen"
+   },
+   {
+    "word": "Rivier",
+    "hint": "Stroming"
+   },
+   {
+    "word": "Woestijn",
+    "hint": "Dorst"
+   },
+   {
+    "word": "Vulkaan",
+    "hint": "Uitbarsting"
+   },
+   {
+    "word": "Regenboog",
+    "hint": "Kleuren"
+   },
+   {
+    "word": "Zon",
+    "hint": "Warmte"
+   },
+   {
+    "word": "Ster",
+    "hint": "Nacht"
+   },
+   {
+    "word": "Cactus",
+    "hint": "Droogte"
+   },
+   {
+    "word": "Eik",
+    "hint": "Loof"
+   },
+   {
+    "word": "Meer",
+    "hint": "Zwemmen"
+   },
+   {
+    "word": "Oceaan",
+    "hint": "Diepzee"
+   },
+   {
+    "word": "Grot",
+    "hint": "Weerkaatsing"
+   },
+   {
+    "word": "Wolk",
+    "hint": "Lucht"
+   },
+   {
+    "word": "Sneeuw",
+    "hint": "Winter"
+   },
+   {
+    "word": "Storm",
+    "hint": "Wind"
+   },
+   {
+    "word": "Bliksem",
+    "hint": "Donderslag"
+   },
+   {
+    "word": "Gletsjer",
+    "hint": "Ijstijd"
+   },
+   {
+    "word": "Eiland",
+    "hint": "Afzondering"
+   },
+   {
+    "word": "Duin",
+    "hint": "Kustwind"
+   },
+   {
+    "word": "Waterval",
+    "hint": "Ruisen"
+   },
+   {
+    "word": "Moeras",
+    "hint": "Drassig"
+   },
+   {
+    "word": "Toendra",
+    "hint": "Kou"
+   },
+   {
+    "word": "Koraalrif",
+    "hint": "Onderwaterwereld"
+   },
+   {
+    "word": "Vallei",
+    "hint": "Rust"
+   },
+   {
+    "word": "Krater",
+    "hint": "Inslag"
+   },
+   {
+    "word": "Zonsondergang",
+    "hint": "Avondrood"
+   },
+   {
+    "word": "Melkweg",
+    "hint": "Ruimte"
+   },
+   {
+    "word": "Komeet",
+    "hint": "Hemelverschijnsel"
+   },
+   {
+    "word": "Eb en vloed",
+    "hint": "Maaninvloed"
+   },
+   {
+    "word": "Aardlaag",
+    "hint": "Geologie"
+   },
+   {
+    "word": "Mangrove",
+    "hint": "Kustbos"
+   },
+   {
+    "word": "Paddenstoel",
+    "hint": "Bosgrond"
+   },
+   {
+    "word": "Klimop",
+    "hint": "Muurbegroeiing"
+   },
+   {
+    "word": "Naaldbos",
+    "hint": "Dennengeur"
+   },
+   {
+    "word": "Zandstorm",
+    "hint": "Woestijnwind"
+   },
+   {
+    "word": "Poolnacht",
+    "hint": "Noorderlicht"
+   },
+   {
+    "word": "Zoutmeer",
+    "hint": "Kristallisatie"
+   },
+   {
+    "word": "Kreek",
+    "hint": "Waterloop"
+   },
+   {
+    "word": "Fjord",
+    "hint": "Noorwegen"
+   },
+   {
+    "word": "Atol",
+    "hint": "Ringrif"
+   },
+   {
+    "word": "Lavastroom",
+    "hint": "Hitte"
+   },
+   {
+    "word": "Permafrost",
+    "hint": "Poolklimaat"
+   },
+   {
+    "word": "Oerwoud",
+    "hint": "Jungle"
+   },
+   {
+    "word": "Riviermonding",
+    "hint": "Delta"
+   },
+   {
+    "word": "Rotsformatie",
+    "hint": "Erosie"
+   },
+   {
+    "word": "Zandduin",
+    "hint": "Oase"
+   },
+   {
+    "word": "Sterrenregen",
+    "hint": "Wens"
+   },
+   {
+    "word": "Windmolenpark",
+    "hint": "Groene stroom"
+   },
+   {
+    "word": "Steppe",
+    "hint": "Nomaden"
+   },
+   {
+    "word": "Kustlijn",
+    "hint": "Zeewind"
+   },
+   {
+    "word": "Bergketen",
+    "hint": "Uitzicht"
+   },
+   {
+    "word": "Hoogvlakte",
+    "hint": "Windvlakte"
+   },
+   {
+    "word": "Zwerfkei",
+    "hint": "Gletsjerspoor"
+   },
+   {
+    "word": "Nevel",
+    "hint": "Ochtenddamp"
+   },
+   {
+    "word": "Dooi",
+    "hint": "Smeltwater"
+   },
+   {
+    "word": "Getijdengolf",
+    "hint": "Kustgevaar"
+   },
+   {
+    "word": "Zonnevlek",
+    "hint": "Ruimteweer"
+   },
+   {
+    "word": "Poolijs",
+    "hint": "Klimaatverandering"
+   },
+   {
+    "word": "Grondwater",
+    "hint": "Ondergrond"
+   },
+   {
+    "word": "Rietkraag",
+    "hint": "Waterkant"
+   },
+   {
+    "word": "Lagune",
+    "hint": "Ondiep water"
+   },
+   {
+    "word": "Aardverschuiving",
+    "hint": "Instabiliteit"
+   },
+   {
+    "word": "Rotswand",
+    "hint": "Klimtouw"
+   },
+   {
+    "word": "Heideveld",
+    "hint": "Paarse gloed"
+   },
+   {
+    "word": "Beekdal",
+    "hint": "Kabbelen"
+   },
+   {
+    "word": "Wadden",
+    "hint": "Getijgeul"
+   },
+   {
+    "word": "Zandbank",
+    "hint": "Ondertij"
+   },
+   {
+    "word": "Kliflandschap",
+    "hint": "Uitzichtpunt"
+   },
+   {
+    "word": "Regenboogforel",
+    "hint": "Visdraad"
+   },
+   {
+    "word": "Korstmos",
+    "hint": "Boomschors"
+   },
+   {
+    "word": "Veenmoeras",
+    "hint": "Turfsteken"
+   },
+   {
+    "word": "Duinvallei",
+    "hint": "Kustklimaat"
+   },
+   {
+    "word": "Bosweg",
+    "hint": "Loofdak"
+   },
+   {
+    "word": "Wolkenveld",
+    "hint": "Betrokken lucht"
+   },
+   {
+    "word": "Zonnestraal",
+    "hint": "Doorbraak"
+   },
+   {
+    "word": "Maanstand",
+    "hint": "Getijverloop"
+   },
+   {
+    "word": "Poolcirkel",
+    "hint": "IJskou"
+   },
+   {
+    "word": "Prairie",
+    "hint": "Droogseizoen"
+   },
+   {
+    "word": "Regenwoudbodem",
+    "hint": "Bladerdek"
+   },
+   {
+    "word": "Kraterrand",
+    "hint": "Randgesteente"
+   },
+   {
+    "word": "Zoutvlakte",
+    "hint": "Verblinding"
+   },
+   {
+    "word": "Rivierdelta",
+    "hint": "Modderbank"
+   },
+   {
+    "word": "Berghelling",
+    "hint": "Sneeuwval"
+   },
+   {
+    "word": "Grotgang",
+    "hint": "Weergalm"
+   },
+   {
+    "word": "Woestijnbloem",
+    "hint": "Zeldzaamheid"
+   },
+   {
+    "word": "Ijsberg",
+    "hint": "Drijfgevaar"
+   },
+   {
+    "word": "Aswolk",
+    "hint": "Vulkaanuitbarsting"
+   },
+   {
+    "word": "Windvlaag",
+    "hint": "Onstuimigheid"
+   },
+   {
+    "word": "Regenbui",
+    "hint": "Frisheid"
+   },
+   {
+    "word": "Sterrenhemel",
+    "hint": "Nachtelijke rust"
+   },
+   {
+    "word": "Bosbrand",
+    "hint": "Rookpluim"
+   },
+   {
+    "word": "Kustnevel",
+    "hint": "Ochtendgrijs"
+   },
+   {
+    "word": "Rotsgrot",
+    "hint": "Druipsteen"
+   },
+   {
+    "word": "Bergmeer",
+    "hint": "Spiegelglad"
+   },
+   {
+    "word": "Landtong",
+    "hint": "Vergezicht"
+   },
+   {
+    "word": "Rivierbedding",
+    "hint": "Uitdroging"
+   },
+   {
+    "word": "Kreupelbos",
+    "hint": "Ondoorzichtig"
+   },
+   {
+    "word": "Hooggebergte",
+    "hint": "Zuurstoftekort"
+   },
+   {
+    "word": "Duinpan",
+    "hint": "Windluwte"
    }
   ]
  },
@@ -2741,6 +3685,202 @@
    {
     "word": "Stadsgracht",
     "hint": "Bruggetjes"
+   },
+   {
+    "word": "Bank (gebouw)",
+    "hint": "Spaarrekening"
+   },
+   {
+    "word": "Wijngaard",
+    "hint": "Druivenoogst"
+   },
+   {
+    "word": "Vesting",
+    "hint": "Verdediging"
+   },
+   {
+    "word": "Klooster",
+    "hint": "Gebedsleven"
+   },
+   {
+    "word": "Rechtenfaculteit",
+    "hint": "Studeren"
+   },
+   {
+    "word": "Studentenkamer",
+    "hint": "Studentenleven"
+   },
+   {
+    "word": "Grensovergang",
+    "hint": "Douane"
+   },
+   {
+    "word": "Recyclingcentrum",
+    "hint": "Hergebruik"
+   },
+   {
+    "word": "Waterpark",
+    "hint": "Glijbanen"
+   },
+   {
+    "word": "Dierenasiel",
+    "hint": "Zwerfdieren"
+   },
+   {
+    "word": "Beursgebouw",
+    "hint": "Beleggers"
+   },
+   {
+    "word": "Gokhal",
+    "hint": "Fruitautomaat"
+   },
+   {
+    "word": "Spa",
+    "hint": "Sauna"
+   },
+   {
+    "word": "Racebaan",
+    "hint": "Snelheid"
+   },
+   {
+    "word": "Skatepark",
+    "hint": "Trucjes"
+   },
+   {
+    "word": "Botanische tuin",
+    "hint": "Exotische planten"
+   },
+   {
+    "word": "Provinciehuis",
+    "hint": "Bestuur"
+   },
+   {
+    "word": "Ambassade",
+    "hint": "Diplomatie"
+   },
+   {
+    "word": "Legerbasis",
+    "hint": "Militair"
+   },
+   {
+    "word": "Weeshuis",
+    "hint": "Ouderloos"
+   },
+   {
+    "word": "Verzorgingstehuis",
+    "hint": "Ouderenzorg"
+   },
+   {
+    "word": "Kinderdagverblijf",
+    "hint": "Peuters"
+   },
+   {
+    "word": "Trouwzaal",
+    "hint": "Jawoord"
+   },
+   {
+    "word": "Kasteeltuin",
+    "hint": "Rozenperk"
+   },
+   {
+    "word": "Windmolen",
+    "hint": "Poldergezicht"
+   },
+   {
+    "word": "Ophaalbrug",
+    "hint": "Waterweg"
+   },
+   {
+    "word": "Loods",
+    "hint": "Opslag"
+   },
+   {
+    "word": "Pakhuis",
+    "hint": "Havenopslag"
+   },
+   {
+    "word": "Silo",
+    "hint": "Graanopslag"
+   },
+   {
+    "word": "Kraancentrale",
+    "hint": "Energieopwekking"
+   },
+   {
+    "word": "Windturbinepark",
+    "hint": "Duurzame stroom"
+   },
+   {
+    "word": "Zonnepark",
+    "hint": "Zonne-energie"
+   },
+   {
+    "word": "Rioolgemaal",
+    "hint": "Waterafvoer"
+   },
+   {
+    "word": "Bankfiliaal",
+    "hint": "Geldopname"
+   },
+   {
+    "word": "Kantongerecht",
+    "hint": "Wetsgeschil"
+   },
+   {
+    "word": "Danscentrum",
+    "hint": "Choreografie"
+   },
+   {
+    "word": "Muziekschool",
+    "hint": "Instrumentles"
+   },
+   {
+    "word": "Toneelschool",
+    "hint": "Acteertraining"
+   },
+   {
+    "word": "Filmacademie",
+    "hint": "Regieopleiding"
+   },
+   {
+    "word": "Universiteitscampus",
+    "hint": "Collegezaal"
+   },
+   {
+    "word": "Studentenhuis",
+    "hint": "Huisfeestje"
+   },
+   {
+    "word": "Karavanpark",
+    "hint": "Zomervakantie"
+   },
+   {
+    "word": "Skigebied",
+    "hint": "Wintersport"
+   },
+   {
+    "word": "Duikschool",
+    "hint": "Onderwaterexcursie"
+   },
+   {
+    "word": "Zeilschool",
+    "hint": "Watersport"
+   },
+   {
+    "word": "Squashbaan",
+    "hint": "Balgevecht"
+   },
+   {
+    "word": "Snookerzaal",
+    "hint": "Keu"
+   },
+   {
+    "word": "Poolcafé",
+    "hint": "Biljart"
+   },
+   {
+    "word": "Kaasboerderij",
+    "hint": "Streekproduct"
    }
   ]
  },
@@ -3692,6 +4832,502 @@
    {
     "word": "Orthodontist",
     "hint": "Beugel"
+   },
+   {
+    "word": "Manager",
+    "hint": "Team"
+   },
+   {
+    "word": "Secretaresse",
+    "hint": "Agenda"
+   },
+   {
+    "word": "Verzekeringsagent",
+    "hint": "Polis"
+   },
+   {
+    "word": "Diplomaat",
+    "hint": "Buitenland"
+   },
+   {
+    "word": "Helikopterpiloot",
+    "hint": "Redding"
+   },
+   {
+    "word": "Marketeer",
+    "hint": "Campagne"
+   },
+   {
+    "word": "HR-adviseur",
+    "hint": "Personeel"
+   },
+   {
+    "word": "Financieel adviseur",
+    "hint": "Vermogen"
+   },
+   {
+    "word": "Reisagent",
+    "hint": "Vakantie"
+   },
+   {
+    "word": "Curator",
+    "hint": "Kunstwerk"
+   },
+   {
+    "word": "Diplomatiek koerier",
+    "hint": "Koerierstas"
+   },
+   {
+    "word": "Consultant",
+    "hint": "Advies"
+   },
+   {
+    "word": "Detective",
+    "hint": "Mysterie"
+   },
+   {
+    "word": "Loonadministrateur",
+    "hint": "Salaris"
+   },
+   {
+    "word": "Onderzoeksjournalist",
+    "hint": "Schandaal"
+   },
+   {
+    "word": "Testpiloot",
+    "hint": "Prototype"
+   },
+   {
+    "word": "Klinisch psycholoog",
+    "hint": "Behandeling"
+   },
+   {
+    "word": "Notarisklerk",
+    "hint": "Akte"
+   },
+   {
+    "word": "Bedrijfsjurist",
+    "hint": "Regelgeving"
+   },
+   {
+    "word": "Diagnostisch specialist",
+    "hint": "Ziektebeeld"
+   },
+   {
+    "word": "Studieadviseur",
+    "hint": "Studiekeuze"
+   },
+   {
+    "word": "Beleidsmedewerker",
+    "hint": "Overheid"
+   },
+   {
+    "word": "Wiskundeleraar",
+    "hint": "Formules"
+   },
+   {
+    "word": "Oogarts",
+    "hint": "Gezichtsvermogen"
+   },
+   {
+    "word": "Fiscalist",
+    "hint": "Belastingwet"
+   },
+   {
+    "word": "Ombudsman",
+    "hint": "Klacht"
+   },
+   {
+    "word": "Beursanalist",
+    "hint": "Aandelen"
+   },
+   {
+    "word": "Milieuadviseur",
+    "hint": "Klimaat"
+   },
+   {
+    "word": "Verkeersvlieger",
+    "hint": "Luchtvaart"
+   },
+   {
+    "word": "Chef-kok",
+    "hint": "Keukenbrigade"
+   },
+   {
+    "word": "Slotenmaker",
+    "hint": "Deurbeveiliging"
+   },
+   {
+    "word": "Bemiddelaar",
+    "hint": "Conflict"
+   },
+   {
+    "word": "Auteur",
+    "hint": "Roman"
+   },
+   {
+    "word": "Copywriter",
+    "hint": "Reclametekst"
+   },
+   {
+    "word": "Webdeveloper",
+    "hint": "Programmeercode"
+   },
+   {
+    "word": "Systeembeheerder",
+    "hint": "Netwerk"
+   },
+   {
+    "word": "Data-analist",
+    "hint": "Spreadsheet"
+   },
+   {
+    "word": "Recruiter",
+    "hint": "Sollicitatiegesprek"
+   },
+   {
+    "word": "Personal trainer",
+    "hint": "Sportschema"
+   },
+   {
+    "word": "Diëtiste",
+    "hint": "Voedingsschema"
+   },
+   {
+    "word": "Kraamverzorgende",
+    "hint": "Babyverzorging"
+   },
+   {
+    "word": "Ouderenverzorger",
+    "hint": "Zorginstelling"
+   },
+   {
+    "word": "Reddingswerker",
+    "hint": "Noodsituatie"
+   },
+   {
+    "word": "Brandweercommandant",
+    "hint": "Bluswagen"
+   },
+   {
+    "word": "Douanebeambte",
+    "hint": "Grenscontrole"
+   },
+   {
+    "word": "Loods (haven)",
+    "hint": "Scheepvaart"
+   },
+   {
+    "word": "Bergingsspecialist",
+    "hint": "Pechgeval"
+   },
+   {
+    "word": "Notarisassistent",
+    "hint": "Aktekamer"
+   },
+   {
+    "word": "Rechtbanktolk",
+    "hint": "Getuigenverklaring"
+   },
+   {
+    "word": "Beveiligingsanalist",
+    "hint": "Cyberdreiging"
+   },
+   {
+    "word": "Software-architect",
+    "hint": "Systeemontwerp"
+   },
+   {
+    "word": "Productmanager",
+    "hint": "Roadmap"
+   },
+   {
+    "word": "Eventmanager",
+    "hint": "Festivalorganisatie"
+   },
+   {
+    "word": "Fondsenwerver",
+    "hint": "Goede doel"
+   },
+   {
+    "word": "Milieu-inspecteur",
+    "hint": "Vervuiling"
+   },
+   {
+    "word": "Bouwinspecteur",
+    "hint": "Constructie"
+   },
+   {
+    "word": "Kwaliteitscontroleur",
+    "hint": "Steekproef"
+   },
+   {
+    "word": "Registeraccountant",
+    "hint": "Jaarrekening"
+   },
+   {
+    "word": "Buschauffeur",
+    "hint": "Openbaar vervoer"
+   },
+   {
+    "word": "Caissière",
+    "hint": "Kassa"
+   },
+   {
+    "word": "Visboer",
+    "hint": "Viswinkel"
+   },
+   {
+    "word": "Kaasboer",
+    "hint": "Zuivelfabriek"
+   },
+   {
+    "word": "Wever",
+    "hint": "Weefgetouw"
+   },
+   {
+    "word": "Schoenmaker",
+    "hint": "Leer"
+   },
+   {
+    "word": "Pottenbakker",
+    "hint": "Klei"
+   },
+   {
+    "word": "Meubelstoffeerder",
+    "hint": "Bekleding"
+   },
+   {
+    "word": "Sloper",
+    "hint": "Puin"
+   },
+   {
+    "word": "Rioolreiniger",
+    "hint": "Afvoer"
+   },
+   {
+    "word": "Weverij-arbeider",
+    "hint": "Textielfabriek"
+   },
+   {
+    "word": "Machinebankwerker",
+    "hint": "Fabriekshal"
+   },
+   {
+    "word": "Steenhouwer",
+    "hint": "Steengroeve"
+   },
+   {
+    "word": "Boomverzorger",
+    "hint": "Boomgaard"
+   },
+   {
+    "word": "Tankwagenchauffeur",
+    "hint": "Brandstof"
+   },
+   {
+    "word": "Witgoedmonteur",
+    "hint": "Huishoudapparaat"
+   },
+   {
+    "word": "Kabelmonteur",
+    "hint": "Verbinding"
+   },
+   {
+    "word": "Sleutelmaker",
+    "hint": "Slot"
+   },
+   {
+    "word": "Verhuizer",
+    "hint": "Verhuisdoos"
+   },
+   {
+    "word": "Straatmaker",
+    "hint": "Trottoir"
+   },
+   {
+    "word": "Rietdekker",
+    "hint": "Riet"
+   },
+   {
+    "word": "Isolatiemonteur",
+    "hint": "Warmteverlies"
+   },
+   {
+    "word": "Sloopwerker",
+    "hint": "Afbraak"
+   },
+   {
+    "word": "Zeilmaker",
+    "hint": "Zeildoek"
+   },
+   {
+    "word": "Kuiper",
+    "hint": "Wijnvat"
+   },
+   {
+    "word": "Wagenmaker",
+    "hint": "Wielspaak"
+   },
+   {
+    "word": "Molenaarsknecht",
+    "hint": "Graan"
+   },
+   {
+    "word": "Riettelersknecht",
+    "hint": "Vlas"
+   },
+   {
+    "word": "Meubelrestaurateur",
+    "hint": "Antiek"
+   },
+   {
+    "word": "Ketelmaker",
+    "hint": "Pijpleiding"
+   },
+   {
+    "word": "Glasblazer",
+    "hint": "Ovenhitte"
+   },
+   {
+    "word": "Juwelier",
+    "hint": "Edelsteen"
+   },
+   {
+    "word": "Horlogemaker",
+    "hint": "Uurwerk"
+   },
+   {
+    "word": "Boekbinder",
+    "hint": "Papierlijm"
+   },
+   {
+    "word": "Drukker",
+    "hint": "Inktrol"
+   },
+   {
+    "word": "Naaister",
+    "hint": "Stiksel"
+   },
+   {
+    "word": "Wolspinner",
+    "hint": "Weefdraad"
+   },
+   {
+    "word": "Zeepmaker",
+    "hint": "Geurolie"
+   },
+   {
+    "word": "Kaarsenmaker",
+    "hint": "Was"
+   },
+   {
+    "word": "Brouwer",
+    "hint": "Gistingsvat"
+   },
+   {
+    "word": "Kaasmaker",
+    "hint": "Wrongel"
+   },
+   {
+    "word": "Chocolatier",
+    "hint": "Cacaoboon"
+   },
+   {
+    "word": "Molenaar",
+    "hint": "Windkracht"
+   },
+   {
+    "word": "Rietsnijder",
+    "hint": "Waterland"
+   },
+   {
+    "word": "Zeilenmaker",
+    "hint": "Havenwind"
+   },
+   {
+    "word": "Scheepstimmerman",
+    "hint": "Werf"
+   },
+   {
+    "word": "Wagenmenner",
+    "hint": "Paardenkoets"
+   },
+   {
+    "word": "Hoefsmid",
+    "hint": "Paardenstal"
+   },
+   {
+    "word": "Mandenvlechter",
+    "hint": "Teenhout"
+   },
+   {
+    "word": "Weverskind",
+    "hint": "Getouwdraad"
+   },
+   {
+    "word": "Steenbakker",
+    "hint": "Ovensteen"
+   },
+   {
+    "word": "Kalkbrander",
+    "hint": "Bouwkalk"
+   },
+   {
+    "word": "Leerlooier",
+    "hint": "Huidbewerking"
+   },
+   {
+    "word": "Zadelmaker",
+    "hint": "Paardentuig"
+   },
+   {
+    "word": "Klokkengieter",
+    "hint": "Bronsgietsel"
+   },
+   {
+    "word": "Beeldhouwer",
+    "hint": "Marmerblok"
+   },
+   {
+    "word": "Restaurateur (kunst)",
+    "hint": "Vergane glorie"
+   },
+   {
+    "word": "Antiquair",
+    "hint": "Erfstuk"
+   },
+   {
+    "word": "Timmerwerf",
+    "hint": "Zaagsel"
+   },
+   {
+    "word": "Vlashekelaar",
+    "hint": "Linnenweefsel"
+   },
+   {
+    "word": "Ververij",
+    "hint": "Kleurstof"
+   },
+   {
+    "word": "Meesterkok",
+    "hint": "Fornuis"
+   },
+   {
+    "word": "Baljuw",
+    "hint": "Ambtsgebied"
+   },
+   {
+    "word": "Karnster",
+    "hint": "Botervat"
+   },
+   {
+    "word": "Kuipersknecht",
+    "hint": "Duighout"
+   },
+   {
+    "word": "Blikslager",
+    "hint": "Metaalplaat"
    }
   ]
  },

@@ -1,0 +1,2460 @@
+[
+ {
+  "id": "dagelijks",
+  "name": "Dagelijks Leven",
+  "emoji": "🏠",
+  "words": [
+   {
+    "word": "Tandenborstel",
+    "hint": "Mondverzorging"
+   },
+   {
+    "word": "Wekker",
+    "hint": "Ochtend"
+   },
+   {
+    "word": "Douche",
+    "hint": "Hygiëne"
+   },
+   {
+    "word": "Koffiezetapparaat",
+    "hint": "Opstaan"
+   },
+   {
+    "word": "Wasmachine",
+    "hint": "Wasgoed"
+   },
+   {
+    "word": "Stofzuiger",
+    "hint": "Schoonmaken"
+   },
+   {
+    "word": "Boodschappenlijst",
+    "hint": "Weekmarkt"
+   },
+   {
+    "word": "Sleutel",
+    "hint": "Voordeur"
+   },
+   {
+    "word": "Portemonnee",
+    "hint": "Geld"
+   },
+   {
+    "word": "Paraplu",
+    "hint": "Regen"
+   },
+   {
+    "word": "Bureau",
+    "hint": "Werkplek"
+   },
+   {
+    "word": "Stoel",
+    "hint": "Zitten"
+   },
+   {
+    "word": "Prullenbak",
+    "hint": "Afval"
+   },
+   {
+    "word": "Afwasborstel",
+    "hint": "Vaatwas"
+   },
+   {
+    "word": "Strijkijzer",
+    "hint": "Kreukels"
+   },
+   {
+    "word": "Kussen",
+    "hint": "Slapen"
+   },
+   {
+    "word": "Spiegel",
+    "hint": "Reflectie"
+   },
+   {
+    "word": "Zeep",
+    "hint": "Wassen"
+   },
+   {
+    "word": "Kalender",
+    "hint": "Planning"
+   },
+   {
+    "word": "Post",
+    "hint": "Bezorging"
+   },
+   {
+    "word": "Fiets",
+    "hint": "Vervoer"
+   },
+   {
+    "word": "Telefoon",
+    "hint": "Bellen"
+   },
+   {
+    "word": "Oplader",
+    "hint": "Batterijniveau"
+   },
+   {
+    "word": "Koelkast",
+    "hint": "Bederf"
+   },
+   {
+    "word": "Magnetron",
+    "hint": "Opwarmen"
+   },
+   {
+    "word": "Dweil",
+    "hint": "Vloer"
+   },
+   {
+    "word": "Vuilniszak",
+    "hint": "Ophaaldag"
+   },
+   {
+    "word": "Wasknijper",
+    "hint": "Drooglijn"
+   },
+   {
+    "word": "Schaar",
+    "hint": "Knippen"
+   },
+   {
+    "word": "Plakband",
+    "hint": "Verpakking"
+   },
+   {
+    "word": "Pen",
+    "hint": "Schrijven"
+   },
+   {
+    "word": "Notitieboekje",
+    "hint": "Aantekeningen"
+   },
+   {
+    "word": "Rugzak",
+    "hint": "Schooltas"
+   },
+   {
+    "word": "Regenlaars",
+    "hint": "Modder"
+   },
+   {
+    "word": "Kapstok",
+    "hint": "Jassen"
+   },
+   {
+    "word": "Ladder",
+    "hint": "Hoogte"
+   },
+   {
+    "word": "Zaklamp",
+    "hint": "Duisternis"
+   },
+   {
+    "word": "Batterij",
+    "hint": "Lading"
+   },
+   {
+    "word": "Lichtschakelaar",
+    "hint": "Verlichting"
+   },
+   {
+    "word": "Gordijn",
+    "hint": "Raam"
+   },
+   {
+    "word": "Vloerkleed",
+    "hint": "Interieur"
+   },
+   {
+    "word": "Wasrek",
+    "hint": "Drogen"
+   },
+   {
+    "word": "Strijkplank",
+    "hint": "Kreukvrij"
+   },
+   {
+    "word": "Boodschappenwagentje",
+    "hint": "Winkelen"
+   },
+   {
+    "word": "Parkeerkaart",
+    "hint": "Parkeerplaats"
+   },
+   {
+    "word": "Weegschaal",
+    "hint": "Gewicht"
+   },
+   {
+    "word": "Thermometer",
+    "hint": "Temperatuur"
+   },
+   {
+    "word": "Wekkerradio",
+    "hint": "Nachtkastje"
+   },
+   {
+    "word": "Sleutelbos",
+    "hint": "Sloten"
+   },
+   {
+    "word": "Brievenbus",
+    "hint": "Postbezorging"
+   },
+   {
+    "word": "Deurbel",
+    "hint": "Bezoek"
+   },
+   {
+    "word": "Vuilcontainer",
+    "hint": "Afvalinzameling"
+   },
+   {
+    "word": "Fietsslot",
+    "hint": "Beveiliging"
+   },
+   {
+    "word": "Regenscherm",
+    "hint": "Zonwering"
+   },
+   {
+    "word": "Wasknijperlijn",
+    "hint": "Buitenlucht"
+   },
+   {
+    "word": "Schoonmaakmiddel",
+    "hint": "Ontsmetten"
+   },
+   {
+    "word": "Toiletpapier",
+    "hint": "Badkamer"
+   },
+   {
+    "word": "Handdoek",
+    "hint": "Afdrogen"
+   },
+   {
+    "word": "Kaptafel",
+    "hint": "Make-up"
+   },
+   {
+    "word": "Boekenplank",
+    "hint": "Leeshoek"
+   },
+   {
+    "word": "Prikbord",
+    "hint": "Herinneringen"
+   },
+   {
+    "word": "Kaartlezer",
+    "hint": "Route"
+   },
+   {
+    "word": "Navigatieapparaat",
+    "hint": "Verkeersinfo"
+   },
+   {
+    "word": "Fietspomp",
+    "hint": "Lekke band"
+   },
+   {
+    "word": "Regenjas",
+    "hint": "Buitje"
+   },
+   {
+    "word": "Muts",
+    "hint": "Koude ochtend"
+   },
+   {
+    "word": "Handschoenen",
+    "hint": "Vrieskou"
+   },
+   {
+    "word": "Sjaal",
+    "hint": "Winterwandeling"
+   },
+   {
+    "word": "Zonnebril",
+    "hint": "Fel licht"
+   },
+   {
+    "word": "Zonnebrandcrème",
+    "hint": "Strandtas"
+   },
+   {
+    "word": "Koffiemok",
+    "hint": "Ochtendritueel"
+   },
+   {
+    "word": "Broodrooster",
+    "hint": "Geroosterd brood"
+   },
+   {
+    "word": "Waterkoker",
+    "hint": "Theeritueel"
+   },
+   {
+    "word": "Citruspers",
+    "hint": "Sapje"
+   },
+   {
+    "word": "Vaatwasser",
+    "hint": "Afwasberg"
+   },
+   {
+    "word": "Wasdroger",
+    "hint": "Wasdag"
+   },
+   {
+    "word": "Naaimachine",
+    "hint": "Herstelwerk"
+   },
+   {
+    "word": "Strijkbout",
+    "hint": "Kledingkast"
+   },
+   {
+    "word": "Kruimeldief",
+    "hint": "Ontbijtresten"
+   },
+   {
+    "word": "Broodtrommel",
+    "hint": "Lunchvak"
+   },
+   {
+    "word": "Thermoskan",
+    "hint": "Werkdag"
+   },
+   {
+    "word": "Kliko",
+    "hint": "Straatrand"
+   },
+   {
+    "word": "Fietsbel",
+    "hint": "Waarschuwing"
+   },
+   {
+    "word": "Make-upspiegel",
+    "hint": "Ochtendroutine"
+   },
+   {
+    "word": "Fietstas",
+    "hint": "Woon-werkverkeer"
+   },
+   {
+    "word": "Regenton",
+    "hint": "Achtertuin"
+   },
+   {
+    "word": "Buitenlamp",
+    "hint": "Schemering"
+   },
+   {
+    "word": "Deurmat",
+    "hint": "Schoenen vegen"
+   },
+   {
+    "word": "Sleutelhanger",
+    "hint": "Broekzak"
+   },
+   {
+    "word": "Wandklok",
+    "hint": "Huiskamer"
+   },
+   {
+    "word": "Wekkerapp",
+    "hint": "Smartphone"
+   },
+   {
+    "word": "Adresboekje",
+    "hint": "Contactgegevens"
+   },
+   {
+    "word": "Weekplanner",
+    "hint": "Overzicht"
+   },
+   {
+    "word": "Postzegel",
+    "hint": "Envelop"
+   },
+   {
+    "word": "Nietmachine",
+    "hint": "Bureaulade"
+   },
+   {
+    "word": "Prikklok",
+    "hint": "Werkuren"
+   },
+   {
+    "word": "Kledingrek",
+    "hint": "Slaaphoek"
+   },
+   {
+    "word": "Sokkenla",
+    "hint": "Ochtendhaast"
+   },
+   {
+    "word": "Wasmand",
+    "hint": "Wasberg"
+   },
+   {
+    "word": "Stopcontact",
+    "hint": "Elektriciteit"
+   }
+  ]
+ },
+ {
+  "id": "beroemd",
+  "name": "Beroemde Mensen",
+  "emoji": "⭐",
+  "words": [
+   {
+    "word": "Rembrandt",
+    "hint": "Schilderkunst"
+   },
+   {
+    "word": "Einstein",
+    "hint": "Natuurkundige"
+   },
+   {
+    "word": "Napoleon",
+    "hint": "Veldheer"
+   },
+   {
+    "word": "Beethoven",
+    "hint": "Componist"
+   },
+   {
+    "word": "Elvis Presley",
+    "hint": "Rock-'n-roll"
+   },
+   {
+    "word": "Marilyn Monroe",
+    "hint": "Filmster"
+   },
+   {
+    "word": "Nelson Mandela",
+    "hint": "Vrijheidsstrijder"
+   },
+   {
+    "word": "Willem-Alexander",
+    "hint": "Staatshoofd"
+   },
+   {
+    "word": "Cristiano Ronaldo",
+    "hint": "Topsporter"
+   },
+   {
+    "word": "Johan Cruijff",
+    "hint": "Voetballegende"
+   },
+   {
+    "word": "Anne Frank",
+    "hint": "Oorlogsdagboek"
+   },
+   {
+    "word": "Steve Jobs",
+    "hint": "Techondernemer"
+   },
+   {
+    "word": "Elon Musk",
+    "hint": "Miljardair"
+   },
+   {
+    "word": "Barack Obama",
+    "hint": "Staatsman"
+   },
+   {
+    "word": "Charlie Chaplin",
+    "hint": "Stomme film"
+   },
+   {
+    "word": "Freddie Mercury",
+    "hint": "Rockzanger"
+   },
+   {
+    "word": "Pablo Picasso",
+    "hint": "Kubisme"
+   },
+   {
+    "word": "Leonardo da Vinci",
+    "hint": "Renaissance"
+   },
+   {
+    "word": "Serena Williams",
+    "hint": "Tenniskampioen"
+   },
+   {
+    "word": "Oprah Winfrey",
+    "hint": "Talkshowhost"
+   },
+   {
+    "word": "Vincent van Gogh",
+    "hint": "Impressionisme"
+   },
+   {
+    "word": "Michelangelo",
+    "hint": "Beeldhouwkunst"
+   },
+   {
+    "word": "Isaac Newton",
+    "hint": "Wiskundige"
+   },
+   {
+    "word": "Charles Darwin",
+    "hint": "Bioloog"
+   },
+   {
+    "word": "Marie Curie",
+    "hint": "Scheikundige"
+   },
+   {
+    "word": "Mahatma Gandhi",
+    "hint": "Geweldloos verzet"
+   },
+   {
+    "word": "Winston Churchill",
+    "hint": "Premier"
+   },
+   {
+    "word": "Julius Caesar",
+    "hint": "Romeins keizer"
+   },
+   {
+    "word": "Cleopatra",
+    "hint": "Farao"
+   },
+   {
+    "word": "Alexander de Grote",
+    "hint": "Veroveraar"
+   },
+   {
+    "word": "Mozart",
+    "hint": "Muziekwonderkind"
+   },
+   {
+    "word": "Michael Jackson",
+    "hint": "Popster"
+   },
+   {
+    "word": "Madonna",
+    "hint": "Popicoon"
+   },
+   {
+    "word": "Beyoncé",
+    "hint": "R&B-zangeres"
+   },
+   {
+    "word": "Lady Gaga",
+    "hint": "Popartieste"
+   },
+   {
+    "word": "Taylor Swift",
+    "hint": "Singer-songwriter"
+   },
+   {
+    "word": "Rihanna",
+    "hint": "Modeondernemer"
+   },
+   {
+    "word": "Usain Bolt",
+    "hint": "Sprinter"
+   },
+   {
+    "word": "Lionel Messi",
+    "hint": "Balkunstenaar"
+   },
+   {
+    "word": "Muhammad Ali",
+    "hint": "Bokskampioen"
+   },
+   {
+    "word": "Roger Federer",
+    "hint": "Tennislegende"
+   },
+   {
+    "word": "Max Verstappen",
+    "hint": "Formule 1-coureur"
+   },
+   {
+    "word": "Michael Phelps",
+    "hint": "Zwemkampioen"
+   },
+   {
+    "word": "Bill Gates",
+    "hint": "Softwaremagnaat"
+   },
+   {
+    "word": "Jeff Bezos",
+    "hint": "Webwinkelmagnaat"
+   },
+   {
+    "word": "Mark Zuckerberg",
+    "hint": "Social media-oprichter"
+   },
+   {
+    "word": "Walt Disney",
+    "hint": "Animatiepionier"
+   },
+   {
+    "word": "Alfred Hitchcock",
+    "hint": "Thrillerregisseur"
+   },
+   {
+    "word": "Steven Spielberg",
+    "hint": "Blockbusterregisseur"
+   },
+   {
+    "word": "Quentin Tarantino",
+    "hint": "Cultregisseur"
+   },
+   {
+    "word": "Audrey Hepburn",
+    "hint": "Modeicoon"
+   },
+   {
+    "word": "Frank Sinatra",
+    "hint": "Crooner"
+   },
+   {
+    "word": "David Bowie",
+    "hint": "Glamrockster"
+   },
+   {
+    "word": "Salvador Dalí",
+    "hint": "Surrealisme"
+   },
+   {
+    "word": "Andy Warhol",
+    "hint": "Popart"
+   },
+   {
+    "word": "Martin Luther King",
+    "hint": "Burgerrechtenleider"
+   },
+   {
+    "word": "Abraham Lincoln",
+    "hint": "President"
+   },
+   {
+    "word": "William Shakespeare",
+    "hint": "Toneelschrijver"
+   },
+   {
+    "word": "Jane Austen",
+    "hint": "Romanschrijfster"
+   },
+   {
+    "word": "J.K. Rowling",
+    "hint": "Fantasyschrijfster"
+   },
+   {
+    "word": "Stephen Hawking",
+    "hint": "Astrofysicus"
+   },
+   {
+    "word": "Neil Armstrong",
+    "hint": "Astronaut"
+   },
+   {
+    "word": "Aristoteles",
+    "hint": "Filosofie"
+   },
+   {
+    "word": "Plato",
+    "hint": "Ideeleer"
+   },
+   {
+    "word": "Confucius",
+    "hint": "Wijsheid"
+   },
+   {
+    "word": "Galileo Galilei",
+    "hint": "Sterrenkijker"
+   },
+   {
+    "word": "Nikola Tesla",
+    "hint": "Uitvinding"
+   },
+   {
+    "word": "Ada Lovelace",
+    "hint": "Programmeren"
+   },
+   {
+    "word": "Alan Turing",
+    "hint": "Codekraker"
+   },
+   {
+    "word": "Sigmund Freud",
+    "hint": "Psychoanalyse"
+   },
+   {
+    "word": "Karl Marx",
+    "hint": "Klassenstrijd"
+   },
+   {
+    "word": "Socrates",
+    "hint": "Ethiek"
+   },
+   {
+    "word": "Frida Kahlo",
+    "hint": "Zelfportret"
+   },
+   {
+    "word": "Coco Chanel",
+    "hint": "Modehuis"
+   },
+   {
+    "word": "Christiaan Huygens",
+    "hint": "Slingeruurwerk"
+   },
+   {
+    "word": "Anton Philips",
+    "hint": "Gloeilamp"
+   },
+   {
+    "word": "Johannes Vermeer",
+    "hint": "Lichtinval"
+   },
+   {
+    "word": "Anne Boleyn",
+    "hint": "Hofintrige"
+   },
+   {
+    "word": "Willem van Oranje",
+    "hint": "Vaderlandsvader"
+   },
+   {
+    "word": "Ruud Gullit",
+    "hint": "Balbeheersing"
+   },
+   {
+    "word": "Dennis Bergkamp",
+    "hint": "Aanvaller"
+   },
+   {
+    "word": "Wubbo Ockels",
+    "hint": "Ruimtevaarder"
+   },
+   {
+    "word": "André Rieu",
+    "hint": "Walsmuziek"
+   },
+   {
+    "word": "Herman Brood",
+    "hint": "Rockrebel"
+   },
+   {
+    "word": "Annie M.G. Schmidt",
+    "hint": "Kinderboek"
+   },
+   {
+    "word": "Godfried Bomans",
+    "hint": "Verteltalent"
+   },
+   {
+    "word": "Louis Couperus",
+    "hint": "Romanwerk"
+   },
+   {
+    "word": "Multatuli",
+    "hint": "Koloniale kritiek"
+   },
+   {
+    "word": "Erasmus",
+    "hint": "Humanisme"
+   },
+   {
+    "word": "Baruch Spinoza",
+    "hint": "Rationalisme"
+   },
+   {
+    "word": "Hugo de Groot",
+    "hint": "Volkenrecht"
+   },
+   {
+    "word": "Antoni van Leeuwenhoek",
+    "hint": "Microscoop"
+   },
+   {
+    "word": "Jan Steen",
+    "hint": "Huiselijk tafereel"
+   },
+   {
+    "word": "Piet Mondriaan",
+    "hint": "Rasterkunst"
+   },
+   {
+    "word": "M.C. Escher",
+    "hint": "Optische illusie"
+   },
+   {
+    "word": "Karel Appel",
+    "hint": "Kleurexplosie"
+   },
+   {
+    "word": "Johan Vaaler",
+    "hint": "Paperclip"
+   },
+   {
+    "word": "Marco Polo",
+    "hint": "Ontdekkingsreis"
+   },
+   {
+    "word": "Christoffel Columbus",
+    "hint": "Nieuwe wereld"
+   },
+   {
+    "word": "Ferdinand Magellaan",
+    "hint": "Wereldreis"
+   },
+   {
+    "word": "Louis Pasteur",
+    "hint": "Bacteriedoder"
+   }
+  ]
+ },
+ {
+  "id": "anime",
+  "name": "Anime",
+  "emoji": "🍥",
+  "words": [
+   {
+    "word": "Naruto",
+    "hint": "Doorzetter"
+   },
+   {
+    "word": "Goku",
+    "hint": "Krachtpatser"
+   },
+   {
+    "word": "Luffy",
+    "hint": "Bemanning"
+   },
+   {
+    "word": "Pikachu",
+    "hint": "Mascotte"
+   },
+   {
+    "word": "Totoro",
+    "hint": "Bosgeest"
+   },
+   {
+    "word": "Sailor Moon",
+    "hint": "Maanlicht"
+   },
+   {
+    "word": "Deku",
+    "hint": "Onderschat"
+   },
+   {
+    "word": "Light Yagami",
+    "hint": "Genie"
+   },
+   {
+    "word": "Eren Jaeger",
+    "hint": "Wraakzucht"
+   },
+   {
+    "word": "Ninja",
+    "hint": "Schaduw"
+   },
+   {
+    "word": "Shonen",
+    "hint": "Vechtgenre"
+   },
+   {
+    "word": "Manga",
+    "hint": "Stripboek"
+   },
+   {
+    "word": "Studio Ghibli",
+    "hint": "Filmstudio"
+   },
+   {
+    "word": "Cosplay",
+    "hint": "Verkleden"
+   },
+   {
+    "word": "Kawaii",
+    "hint": "Schattigheid"
+   },
+   {
+    "word": "Katana",
+    "hint": "Samoerai"
+   },
+   {
+    "word": "Chibi",
+    "hint": "Miniversie"
+   },
+   {
+    "word": "Anime conventie",
+    "hint": "Fanevenement"
+   },
+   {
+    "word": "Mecha",
+    "hint": "Robotgevecht"
+   },
+   {
+    "word": "Sensei",
+    "hint": "Leermeester"
+   },
+   {
+    "word": "Dragon Ball",
+    "hint": "Bollenzoektocht"
+   },
+   {
+    "word": "One Piece",
+    "hint": "Piratenschat"
+   },
+   {
+    "word": "Attack on Titan",
+    "hint": "Reuzendreiging"
+   },
+   {
+    "word": "Death Note",
+    "hint": "Rechtvaardigheid"
+   },
+   {
+    "word": "My Hero Academia",
+    "hint": "Heldenschool"
+   },
+   {
+    "word": "Demon Slayer",
+    "hint": "Zwaardclan"
+   },
+   {
+    "word": "Fullmetal Alchemist",
+    "hint": "Transmutatie"
+   },
+   {
+    "word": "Spirited Away",
+    "hint": "Badhuis"
+   },
+   {
+    "word": "Pokémon",
+    "hint": "Trainerreis"
+   },
+   {
+    "word": "Doraemon",
+    "hint": "Toekomstgadget"
+   },
+   {
+    "word": "Sasuke",
+    "hint": "Rivaliteit"
+   },
+   {
+    "word": "Vegeta",
+    "hint": "Trots"
+   },
+   {
+    "word": "Zoro",
+    "hint": "Zwaardstijl"
+   },
+   {
+    "word": "Mikasa",
+    "hint": "Loyaliteit"
+   },
+   {
+    "word": "Bakugo",
+    "hint": "Woede"
+   },
+   {
+    "word": "Otaku",
+    "hint": "Fandom"
+   },
+   {
+    "word": "Openingslied",
+    "hint": "Intromuziek"
+   },
+   {
+    "word": "Filler-aflevering",
+    "hint": "Tussenverhaal"
+   },
+   {
+    "word": "Fansub",
+    "hint": "Vertaling"
+   },
+   {
+    "word": "Anime-figuur",
+    "hint": "Verzamelobject"
+   },
+   {
+    "word": "Doujinshi",
+    "hint": "Fanwerk"
+   },
+   {
+    "word": "Isekai",
+    "hint": "Andere wereld"
+   },
+   {
+    "word": "Waifu",
+    "hint": "Idool"
+   },
+   {
+    "word": "Studio Bones",
+    "hint": "Animatiehuis"
+   },
+   {
+    "word": "Crunchyroll",
+    "hint": "Kijkabonnement"
+   },
+   {
+    "word": "Nendoroid",
+    "hint": "Speelfiguur"
+   },
+   {
+    "word": "Filler-arc",
+    "hint": "Uitstapje"
+   },
+   {
+    "word": "Kitsune",
+    "hint": "Mythisch dier"
+   },
+   {
+    "word": "Yokai",
+    "hint": "Spookverhaal"
+   },
+   {
+    "word": "Shinigami",
+    "hint": "Dood"
+   },
+   {
+    "word": "Gundam",
+    "hint": "Ruimteoorlog"
+   },
+   {
+    "word": "Evangelion",
+    "hint": "Eindtijd"
+   },
+   {
+    "word": "Hunter x Hunter",
+    "hint": "Zoektocht"
+   },
+   {
+    "word": "Bleach",
+    "hint": "Zielenwereld"
+   },
+   {
+    "word": "Tokyo Ghoul",
+    "hint": "Monsterstad"
+   },
+   {
+    "word": "Chainsaw Man",
+    "hint": "Duivelspact"
+   },
+   {
+    "word": "Jujutsu Kaisen",
+    "hint": "Vloeken"
+   },
+   {
+    "word": "Inuyasha",
+    "hint": "Tijdreis"
+   },
+   {
+    "word": "Ranma",
+    "hint": "Transformatie"
+   },
+   {
+    "word": "Astro Boy",
+    "hint": "Robotheld"
+   },
+   {
+    "word": "Speed Racer",
+    "hint": "Autorace"
+   },
+   {
+    "word": "Levi Ackerman",
+    "hint": "Discipline"
+   },
+   {
+    "word": "Erwin Smith",
+    "hint": "Leiderschap"
+   },
+   {
+    "word": "Kaneki",
+    "hint": "Dubbelleven"
+   },
+   {
+    "word": "Ichigo Kurosaki",
+    "hint": "Zielenwacht"
+   },
+   {
+    "word": "Rukia",
+    "hint": "Zwaardgeest"
+   },
+   {
+    "word": "Edward Elric",
+    "hint": "Verboden ruil"
+   },
+   {
+    "word": "Alphonse Elric",
+    "hint": "Verloren lichaam"
+   },
+   {
+    "word": "Killua",
+    "hint": "Reactietijd"
+   },
+   {
+    "word": "Gon Freecss",
+    "hint": "Nieuwsgierigheid"
+   },
+   {
+    "word": "Meruem",
+    "hint": "Evolutie"
+   },
+   {
+    "word": "Yato",
+    "hint": "Zwerfgod"
+   },
+   {
+    "word": "Kirito",
+    "hint": "Virtuele wereld"
+   },
+   {
+    "word": "Asuna",
+    "hint": "Zwaardvechtster"
+   },
+   {
+    "word": "Rem",
+    "hint": "Toewijding"
+   },
+   {
+    "word": "Satoru Gojo",
+    "hint": "Overmacht"
+   },
+   {
+    "word": "Nezuko",
+    "hint": "Demonenzus"
+   },
+   {
+    "word": "Tanjiro",
+    "hint": "Familieband"
+   },
+   {
+    "word": "Todoroki",
+    "hint": "Vuur en ijs"
+   },
+   {
+    "word": "All Might",
+    "hint": "Symbool van vrede"
+   },
+   {
+    "word": "Gundam-piloot",
+    "hint": "Mecha-cockpit"
+   },
+   {
+    "word": "Studio Trigger",
+    "hint": "Animatiestijl"
+   },
+   {
+    "word": "Studio Madhouse",
+    "hint": "Productiehuis"
+   },
+   {
+    "word": "Slice of life",
+    "hint": "Alledaags genre"
+   },
+   {
+    "word": "Mecha-anime",
+    "hint": "Robotoorlog"
+   },
+   {
+    "word": "Seinen",
+    "hint": "Volwassen genre"
+   },
+   {
+    "word": "Josei",
+    "hint": "Vrouwelijk genre"
+   },
+   {
+    "word": "Openingssequentie",
+    "hint": "Herkenningstune"
+   },
+   {
+    "word": "Voice-actor",
+    "hint": "Stemacteur"
+   },
+   {
+    "word": "Fandub",
+    "hint": "Amateurstem"
+   },
+   {
+    "word": "Light novel",
+    "hint": "Boekvoorloper"
+   },
+   {
+    "word": "Mangaka",
+    "hint": "Tekenaar"
+   },
+   {
+    "word": "Doujin-event",
+    "hint": "Fanmarkt"
+   },
+   {
+    "word": "Merchandisewinkel",
+    "hint": "Verzamelaarsdroom"
+   },
+   {
+    "word": "Con-badge",
+    "hint": "Toegangsbewijs"
+   },
+   {
+    "word": "Bento-lunchbox",
+    "hint": "Schoolpauze"
+   },
+   {
+    "word": "Sensei-figuur",
+    "hint": "Autoriteit"
+   },
+   {
+    "word": "Filler-seizoen",
+    "hint": "Vertraging"
+   },
+   {
+    "word": "Recap-aflevering",
+    "hint": "Terugblik"
+   },
+   {
+    "word": "Nico Robin",
+    "hint": "Archeologie"
+   }
+  ]
+ },
+ {
+  "id": "merken",
+  "name": "Merken",
+  "emoji": "🏷️",
+  "words": [
+   {
+    "word": "Coca-Cola",
+    "hint": "Frisdrank"
+   },
+   {
+    "word": "Nike",
+    "hint": "Sportmerk"
+   },
+   {
+    "word": "Apple",
+    "hint": "Techbedrijf"
+   },
+   {
+    "word": "McDonald's",
+    "hint": "Fastfoodketen"
+   },
+   {
+    "word": "Albert Heijn",
+    "hint": "Supermarktketen"
+   },
+   {
+    "word": "IKEA",
+    "hint": "Meubelwinkel"
+   },
+   {
+    "word": "Netflix",
+    "hint": "Streamingdienst"
+   },
+   {
+    "word": "Google",
+    "hint": "Zoekmachine"
+   },
+   {
+    "word": "Instagram",
+    "hint": "Socialmediaplatform"
+   },
+   {
+    "word": "WhatsApp",
+    "hint": "Berichten-app"
+   },
+   {
+    "word": "Ford",
+    "hint": "Autofabrikant"
+   },
+   {
+    "word": "Rolex",
+    "hint": "Luxehorloge"
+   },
+   {
+    "word": "Lego",
+    "hint": "Bouwspeelgoed"
+   },
+   {
+    "word": "Gucci",
+    "hint": "Modemerk"
+   },
+   {
+    "word": "Heineken",
+    "hint": "Bierbrouwerij"
+   },
+   {
+    "word": "Douwe Egberts",
+    "hint": "Koffiemerk"
+   },
+   {
+    "word": "Bol.com",
+    "hint": "Webshop"
+   },
+   {
+    "word": "KLM",
+    "hint": "Luchtvaartmaatschappij"
+   },
+   {
+    "word": "Philips",
+    "hint": "Elektronicamerk"
+   },
+   {
+    "word": "Spotify",
+    "hint": "Muziekstreaming"
+   },
+   {
+    "word": "Amazon",
+    "hint": "Online marktplaats"
+   },
+   {
+    "word": "YouTube",
+    "hint": "Videoplatform"
+   },
+   {
+    "word": "TikTok",
+    "hint": "Videoapp"
+   },
+   {
+    "word": "Facebook",
+    "hint": "Sociaal netwerk"
+   },
+   {
+    "word": "Samsung",
+    "hint": "Smartphonefabrikant"
+   },
+   {
+    "word": "Adidas",
+    "hint": "Sportschoenenmerk"
+   },
+   {
+    "word": "Puma",
+    "hint": "Sportkledingmerk"
+   },
+   {
+    "word": "H&M",
+    "hint": "Kledingketen"
+   },
+   {
+    "word": "Zara",
+    "hint": "Modeketen"
+   },
+   {
+    "word": "Jumbo",
+    "hint": "Boodschappenketen"
+   },
+   {
+    "word": "Lidl",
+    "hint": "Discountsupermarkt"
+   },
+   {
+    "word": "Aldi",
+    "hint": "Budgetsupermarkt"
+   },
+   {
+    "word": "Shell",
+    "hint": "Benzinemerk"
+   },
+   {
+    "word": "Volkswagen",
+    "hint": "Automerk"
+   },
+   {
+    "word": "BMW",
+    "hint": "Luxeautomerk"
+   },
+   {
+    "word": "Tesla",
+    "hint": "Elektrische auto"
+   },
+   {
+    "word": "Nintendo",
+    "hint": "Gameconsolemerk"
+   },
+   {
+    "word": "PlayStation",
+    "hint": "Spelcomputer"
+   },
+   {
+    "word": "Xbox",
+    "hint": "Gamingapparaat"
+   },
+   {
+    "word": "Disney+",
+    "hint": "Filmstreamingdienst"
+   },
+   {
+    "word": "Uber",
+    "hint": "Taxi-app"
+   },
+   {
+    "word": "Booking.com",
+    "hint": "Reisboekingssite"
+   },
+   {
+    "word": "Airbnb",
+    "hint": "Verhuurplatform"
+   },
+   {
+    "word": "PayPal",
+    "hint": "Betaaldienst"
+   },
+   {
+    "word": "Visa",
+    "hint": "Betaalkaart"
+   },
+   {
+    "word": "Starbucks",
+    "hint": "Koffieketen"
+   },
+   {
+    "word": "Subway",
+    "hint": "Broodjesketen"
+   },
+   {
+    "word": "KFC",
+    "hint": "Kipketen"
+   },
+   {
+    "word": "Domino's",
+    "hint": "Pizzabezorger"
+   },
+   {
+    "word": "Red Bull",
+    "hint": "Energiedrankmerk"
+   },
+   {
+    "word": "Milka",
+    "hint": "Chocolademerk"
+   },
+   {
+    "word": "Nutella",
+    "hint": "Broodsmeersel"
+   },
+   {
+    "word": "Colgate",
+    "hint": "Tandpastamerk"
+   },
+   {
+    "word": "Nivea",
+    "hint": "Huidverzorgingsmerk"
+   },
+   {
+    "word": "Gillette",
+    "hint": "Scheermerk"
+   },
+   {
+    "word": "Pampers",
+    "hint": "Luiermerk"
+   },
+   {
+    "word": "Persil",
+    "hint": "Wasmiddelmerk"
+   },
+   {
+    "word": "Dyson",
+    "hint": "Huishoudapparatenmerk"
+   },
+   {
+    "word": "Bosch",
+    "hint": "Gereedschapsmerk"
+   },
+   {
+    "word": "Canon",
+    "hint": "Cameramerk"
+   },
+   {
+    "word": "Sony",
+    "hint": "Elektronicaconcern"
+   },
+   {
+    "word": "Mercedes-Benz",
+    "hint": "Premiumauto"
+   },
+   {
+    "word": "Audi",
+    "hint": "Ringenlogo"
+   },
+   {
+    "word": "Toyota",
+    "hint": "Betrouwbaarheid"
+   },
+   {
+    "word": "Renault",
+    "hint": "Franse auto"
+   },
+   {
+    "word": "Peugeot",
+    "hint": "Compacte auto"
+   },
+   {
+    "word": "Fiat",
+    "hint": "Italiaans automerk"
+   },
+   {
+    "word": "Ferrari",
+    "hint": "Racewagen"
+   },
+   {
+    "word": "Lamborghini",
+    "hint": "Sportwagen"
+   },
+   {
+    "word": "Harley-Davidson",
+    "hint": "Motorcultuur"
+   },
+   {
+    "word": "Yamaha",
+    "hint": "Motorenmerk"
+   },
+   {
+    "word": "Decathlon",
+    "hint": "Sportwinkel"
+   },
+   {
+    "word": "Bershka",
+    "hint": "Jongerenmode"
+   },
+   {
+    "word": "Primark",
+    "hint": "Budgetmode"
+   },
+   {
+    "word": "De Bijenkorf",
+    "hint": "Warenhuis"
+   },
+   {
+    "word": "Hema",
+    "hint": "Nederlandse winkelketen"
+   },
+   {
+    "word": "Action",
+    "hint": "Discountwinkel"
+   },
+   {
+    "word": "Blokker",
+    "hint": "Huishoudwinkel"
+   },
+   {
+    "word": "Mediamarkt",
+    "hint": "Elektronicawinkel"
+   },
+   {
+    "word": "Coolblue",
+    "hint": "Webwinkel"
+   },
+   {
+    "word": "Wehkamp",
+    "hint": "Postorderbedrijf"
+   },
+   {
+    "word": "ING",
+    "hint": "Bankmerk"
+   },
+   {
+    "word": "Rabobank",
+    "hint": "Coöperatieve bank"
+   },
+   {
+    "word": "ABN AMRO",
+    "hint": "Bankconcern"
+   },
+   {
+    "word": "Ziggo",
+    "hint": "Kabelaanbieder"
+   },
+   {
+    "word": "KPN",
+    "hint": "Telecomaanbieder"
+   },
+   {
+    "word": "Vodafone",
+    "hint": "Mobiel netwerk"
+   },
+   {
+    "word": "Kruidvat",
+    "hint": "Drogisterijketen"
+   },
+   {
+    "word": "Etos",
+    "hint": "Drogisterijmerk"
+   },
+   {
+    "word": "Bavaria",
+    "hint": "Pilsmerk"
+   },
+   {
+    "word": "Grolsch",
+    "hint": "Bierlogo"
+   },
+   {
+    "word": "Amstel",
+    "hint": "Biermerk"
+   },
+   {
+    "word": "Verkade",
+    "hint": "Koekjesmerk"
+   },
+   {
+    "word": "Unox",
+    "hint": "Rookworstmerk"
+   },
+   {
+    "word": "Calvé",
+    "hint": "Pindakaasmerk"
+   },
+   {
+    "word": "Zwitsal",
+    "hint": "Babyverzorgingsmerk"
+   },
+   {
+    "word": "Bugaboo",
+    "hint": "Kinderwagenmerk"
+   },
+   {
+    "word": "Vans",
+    "hint": "Skateschoenenmerk"
+   },
+   {
+    "word": "Miele",
+    "hint": "Wasmachinemerk"
+   },
+   {
+    "word": "Whirlpool",
+    "hint": "Keukenapparatuur"
+   }
+  ]
+ },
+ {
+  "id": "lichaam",
+  "name": "Lichaam & Gezondheid",
+  "emoji": "🫀",
+  "words": [
+   {
+    "word": "Hart",
+    "hint": "Ritme"
+   },
+   {
+    "word": "Maag",
+    "hint": "Spijsvertering"
+   },
+   {
+    "word": "Bot",
+    "hint": "Skelet"
+   },
+   {
+    "word": "Bloed",
+    "hint": "Circulatie"
+   },
+   {
+    "word": "Huid",
+    "hint": "Zonnebrand"
+   },
+   {
+    "word": "Oog",
+    "hint": "Blik"
+   },
+   {
+    "word": "Tand",
+    "hint": "Glimlach"
+   },
+   {
+    "word": "Koorts",
+    "hint": "Ziekbed"
+   },
+   {
+    "word": "Verkoudheid",
+    "hint": "Snotteren"
+   },
+   {
+    "word": "Pleister",
+    "hint": "Schaafwond"
+   },
+   {
+    "word": "Pil",
+    "hint": "Medicatie"
+   },
+   {
+    "word": "Spuit",
+    "hint": "Injectienaald"
+   },
+   {
+    "word": "Röntgenfoto",
+    "hint": "Botbreuk"
+   },
+   {
+    "word": "Bril",
+    "hint": "Scherp zien"
+   },
+   {
+    "word": "Krukken",
+    "hint": "Gebroken been"
+   },
+   {
+    "word": "Slaap",
+    "hint": "Nachtrust"
+   },
+   {
+    "word": "Stress",
+    "hint": "Drukte"
+   },
+   {
+    "word": "Blessure",
+    "hint": "Sportongeval"
+   },
+   {
+    "word": "Dieet",
+    "hint": "Afvallen"
+   },
+   {
+    "word": "Massage",
+    "hint": "Kneden"
+   },
+   {
+    "word": "Long",
+    "hint": "Ademhaling"
+   },
+   {
+    "word": "Darm",
+    "hint": "Vertering"
+   },
+   {
+    "word": "Spier",
+    "hint": "Workout"
+   },
+   {
+    "word": "Plasma",
+    "hint": "Bloeddonatie"
+   },
+   {
+    "word": "Haar",
+    "hint": "Lokken"
+   },
+   {
+    "word": "Oor",
+    "hint": "Geluid"
+   },
+   {
+    "word": "Kies",
+    "hint": "Kaakpijn"
+   },
+   {
+    "word": "Griep",
+    "hint": "Bedrust"
+   },
+   {
+    "word": "Allergie",
+    "hint": "Niezen"
+   },
+   {
+    "word": "Verband",
+    "hint": "Wondzorg"
+   },
+   {
+    "word": "Vitamine",
+    "hint": "Weerstand"
+   },
+   {
+    "word": "Prik",
+    "hint": "Vaccinatie"
+   },
+   {
+    "word": "Echo",
+    "hint": "Zwangerschap"
+   },
+   {
+    "word": "Lenzen",
+    "hint": "Ogen"
+   },
+   {
+    "word": "Rolstoel",
+    "hint": "Mobiliteit"
+   },
+   {
+    "word": "Dutje",
+    "hint": "Sluimeren"
+   },
+   {
+    "word": "Vermoeidheid",
+    "hint": "Uitputting"
+   },
+   {
+    "word": "Spierpijn",
+    "hint": "Stijfheid"
+   },
+   {
+    "word": "Vasten",
+    "hint": "Onthouding"
+   },
+   {
+    "word": "Fysiotherapie",
+    "hint": "Oefeningen"
+   },
+   {
+    "word": "Hersenen",
+    "hint": "Denken"
+   },
+   {
+    "word": "Lever",
+    "hint": "Ontgifting"
+   },
+   {
+    "word": "Huisarts",
+    "hint": "Spreekuur"
+   },
+   {
+    "word": "Wachtkamer",
+    "hint": "Afspraak"
+   },
+   {
+    "word": "Ambulance",
+    "hint": "Noodgeval"
+   },
+   {
+    "word": "Operatie",
+    "hint": "Ingreep"
+   },
+   {
+    "word": "Narcose",
+    "hint": "Bewusteloos"
+   },
+   {
+    "word": "Litteken",
+    "hint": "Huidspoor"
+   },
+   {
+    "word": "Bloeddruk",
+    "hint": "Hartslag"
+   },
+   {
+    "word": "Cholesterol",
+    "hint": "Bloedwaarden"
+   },
+   {
+    "word": "Diabetes",
+    "hint": "Bloedsuiker"
+   },
+   {
+    "word": "Migraine",
+    "hint": "Lichtgevoeligheid"
+   },
+   {
+    "word": "Astma-inhalator",
+    "hint": "Benauwdheid"
+   },
+   {
+    "word": "Gehoorapparaat",
+    "hint": "Doofheid"
+   },
+   {
+    "word": "Kraamzorg",
+    "hint": "Babytijd"
+   },
+   {
+    "word": "Revalidatie",
+    "hint": "Herstel"
+   },
+   {
+    "word": "Voedselintolerantie",
+    "hint": "Buikklachten"
+   },
+   {
+    "word": "Slaaptekort",
+    "hint": "Oververmoeid"
+   },
+   {
+    "word": "Burn-out",
+    "hint": "Opgebrand"
+   },
+   {
+    "word": "Meditatie",
+    "hint": "Innerlijke rust"
+   },
+   {
+    "word": "Yoga",
+    "hint": "Flexibiliteit"
+   },
+   {
+    "word": "Nier",
+    "hint": "Filtering"
+   },
+   {
+    "word": "Alvleesklier",
+    "hint": "Insuline"
+   },
+   {
+    "word": "Milt",
+    "hint": "Bloedzuivering"
+   },
+   {
+    "word": "Galblaas",
+    "hint": "Galvocht"
+   },
+   {
+    "word": "Schildklier",
+    "hint": "Stofwisseling"
+   },
+   {
+    "word": "Ruggenmerg",
+    "hint": "Zenuwbaan"
+   },
+   {
+    "word": "Kraakbeen",
+    "hint": "Gewricht"
+   },
+   {
+    "word": "Pees",
+    "hint": "Beweging"
+   },
+   {
+    "word": "Slagader",
+    "hint": "Bloedstroom"
+   },
+   {
+    "word": "Ader",
+    "hint": "Bloedvat"
+   },
+   {
+    "word": "Nagelriem",
+    "hint": "Manicure"
+   },
+   {
+    "word": "Wenkbrauw",
+    "hint": "Gezichtsuitdrukking"
+   },
+   {
+    "word": "Wimper",
+    "hint": "Mascara"
+   },
+   {
+    "word": "Rimpel",
+    "hint": "Ouderdom"
+   },
+   {
+    "word": "Zonnesteek",
+    "hint": "Oververhitting"
+   },
+   {
+    "word": "Bevriezing",
+    "hint": "Extreme kou"
+   },
+   {
+    "word": "Blaar",
+    "hint": "Wandelschoen"
+   },
+   {
+    "word": "Splinter",
+    "hint": "Pijnscheutje"
+   },
+   {
+    "word": "Verstuiking",
+    "hint": "Sportblessure"
+   },
+   {
+    "word": "Kneuzing",
+    "hint": "Val"
+   },
+   {
+    "word": "Spanningshoofdpijn",
+    "hint": "Nekspanning"
+   },
+   {
+    "word": "Buikgriep",
+    "hint": "Misselijkheid"
+   },
+   {
+    "word": "Keelontsteking",
+    "hint": "Slikpijn"
+   },
+   {
+    "word": "Middenoorontsteking",
+    "hint": "Oorpijn"
+   },
+   {
+    "word": "Bijziendheid",
+    "hint": "Brilsterkte"
+   },
+   {
+    "word": "Verziendheid",
+    "hint": "Leesbril"
+   },
+   {
+    "word": "Kleurenblindheid",
+    "hint": "Waarneming"
+   },
+   {
+    "word": "Insulinepen",
+    "hint": "Diabetesbeheer"
+   },
+   {
+    "word": "Bloedprikpost",
+    "hint": "Laboratorium"
+   },
+   {
+    "word": "Ziekenhuisbed",
+    "hint": "Herstelperiode"
+   },
+   {
+    "word": "Verpleeghulp",
+    "hint": "Zorgtaak"
+   },
+   {
+    "word": "Ergotherapie",
+    "hint": "Dagelijkse vaardigheid"
+   },
+   {
+    "word": "Logopedie",
+    "hint": "Spraaktraining"
+   },
+   {
+    "word": "Voedingssupplement",
+    "hint": "Aanvulling"
+   },
+   {
+    "word": "Slaapapneu",
+    "hint": "Nachtelijke ademstop"
+   },
+   {
+    "word": "Reanimatie",
+    "hint": "Levensreddend"
+   },
+   {
+    "word": "Spoedeisende hulp",
+    "hint": "Triage"
+   },
+   {
+    "word": "Traanklier",
+    "hint": "Ontroering"
+   },
+   {
+    "word": "Zweetklier",
+    "hint": "Inspanning"
+   }
+  ]
+ },
+ {
+  "id": "volwassenen",
+  "name": "Alleen Volwassenen (18+)",
+  "emoji": "🔞",
+  "words": [
+   {
+    "word": "Wijn",
+    "hint": "Kaarslicht"
+   },
+   {
+    "word": "Bier",
+    "hint": "Terras"
+   },
+   {
+    "word": "Whisky",
+    "hint": "Sterkedrank"
+   },
+   {
+    "word": "Cocktail",
+    "hint": "Feestje"
+   },
+   {
+    "word": "Sigaret",
+    "hint": "Rookpauze"
+   },
+   {
+    "word": "Casino",
+    "hint": "Gokken"
+   },
+   {
+    "word": "Nachtclub",
+    "hint": "Uitgaan"
+   },
+   {
+    "word": "Kater",
+    "hint": "Hoofdpijn"
+   },
+   {
+    "word": "Scheiding",
+    "hint": "Verdriet"
+   },
+   {
+    "word": "Hypotheek",
+    "hint": "Huis"
+   },
+   {
+    "word": "Belastingaangifte",
+    "hint": "Formulieren"
+   },
+   {
+    "word": "Blind date",
+    "hint": "Zenuwen"
+   },
+   {
+    "word": "Vrijgezellenfeest",
+    "hint": "Feestweekend"
+   },
+   {
+    "word": "Lingerie",
+    "hint": "Slaapkamer"
+   },
+   {
+    "word": "Sekstoy",
+    "hint": "Intimiteit"
+   },
+   {
+    "word": "Condoom",
+    "hint": "Bescherming"
+   },
+   {
+    "word": "Wellnesscentrum",
+    "hint": "Ontspanning"
+   },
+   {
+    "word": "Datingapp",
+    "hint": "Swipen"
+   },
+   {
+    "word": "Alimentatie",
+    "hint": "Maandelijks"
+   },
+   {
+    "word": "Midlifecrisis",
+    "hint": "Levensfase"
+   },
+   {
+    "word": "Bordeel",
+    "hint": "Ontucht"
+   },
+   {
+    "word": "Stripper",
+    "hint": "Optreden"
+   },
+   {
+    "word": "One-night stand",
+    "hint": "Avontuur"
+   },
+   {
+    "word": "Vreemdgaan",
+    "hint": "Geheim"
+   },
+   {
+    "word": "Swingersclub",
+    "hint": "Experiment"
+   },
+   {
+    "word": "Erotische film",
+    "hint": "Verbeelding"
+   },
+   {
+    "word": "Vibrator",
+    "hint": "Speeltje"
+   },
+   {
+    "word": "SM-outfit",
+    "hint": "Rollenspel"
+   },
+   {
+    "word": "Escortdame",
+    "hint": "Nachtwerk"
+   },
+   {
+    "word": "Rosse buurt",
+    "hint": "Neonlichten"
+   },
+   {
+    "word": "Wietjoint",
+    "hint": "Chillen"
+   },
+   {
+    "word": "Whiskyglas",
+    "hint": "Barmeubel"
+   },
+   {
+    "word": "Bruiloftsnacht",
+    "hint": "Romantiek"
+   },
+   {
+    "word": "Slippertje",
+    "hint": "Stiekem"
+   },
+   {
+    "word": "Datingprofiel",
+    "hint": "Indruk"
+   },
+   {
+    "word": "Alcoholvergiftiging",
+    "hint": "Comateus"
+   },
+   {
+    "word": "Rokerskamer",
+    "hint": "Herenclub"
+   },
+   {
+    "word": "Pokerspel",
+    "hint": "Inzet"
+   },
+   {
+    "word": "Gokverslaving",
+    "hint": "Verslaving"
+   },
+   {
+    "word": "Erfeniskwestie",
+    "hint": "Testament"
+   },
+   {
+    "word": "Villa in de zon",
+    "hint": "Rijkdom"
+   },
+   {
+    "word": "Sportauto",
+    "hint": "Status"
+   },
+   {
+    "word": "Botox",
+    "hint": "IJdelheid"
+   },
+   {
+    "word": "Cosmetische chirurgie",
+    "hint": "Verjonging"
+   },
+   {
+    "word": "Zwangerschapstest",
+    "hint": "Twijfel"
+   },
+   {
+    "word": "Ivf-behandeling",
+    "hint": "Kinderwens"
+   },
+   {
+    "word": "Anticonceptiepil",
+    "hint": "Voorzorg"
+   },
+   {
+    "word": "Menstruatiecup",
+    "hint": "Cyclus"
+   },
+   {
+    "word": "Overgang",
+    "hint": "Opvliegers"
+   },
+   {
+    "word": "Erectiepil",
+    "hint": "Zelfvertrouwen"
+   },
+   {
+    "word": "Relatietherapie",
+    "hint": "Communicatie"
+   },
+   {
+    "word": "Jaloezie",
+    "hint": "Onzekerheid"
+   },
+   {
+    "word": "Studieschuld",
+    "hint": "Rood staan"
+   },
+   {
+    "word": "Belastingvoordeel",
+    "hint": "Meevaller"
+   },
+   {
+    "word": "Zwartwerken",
+    "hint": "Contant geld"
+   },
+   {
+    "word": "Huurachterstand",
+    "hint": "Geldzorgen"
+   },
+   {
+    "word": "Ontslag",
+    "hint": "Werkloos"
+   },
+   {
+    "word": "Werkstress",
+    "hint": "Overwerkt"
+   },
+   {
+    "word": "Financiële afhankelijkheid",
+    "hint": "Machtsverschil"
+   },
+   {
+    "word": "Stelweekendje",
+    "hint": "Ontsnappen"
+   },
+   {
+    "word": "Wellnessdate",
+    "hint": "Tweepersoons"
+   },
+   {
+    "word": "Pornografie",
+    "hint": "Verboden terrein"
+   },
+   {
+    "word": "Tippelzone",
+    "hint": "Rosse verlichting"
+   },
+   {
+    "word": "Sm-club",
+    "hint": "Duister genot"
+   },
+   {
+    "word": "Handboeien (spel)",
+    "hint": "Overgave"
+   },
+   {
+    "word": "Naaktstrand",
+    "hint": "Zonnehuid"
+   },
+   {
+    "word": "Poolparty",
+    "hint": "Zwoele avond"
+   },
+   {
+    "word": "Champagneontbijt",
+    "hint": "Ochtend na de nacht"
+   },
+   {
+    "word": "Bruiloftsdip",
+    "hint": "Wittebroodsweken"
+   },
+   {
+    "word": "Overspel",
+    "hint": "Achterbaks"
+   },
+   {
+    "word": "Datingsite",
+    "hint": "Eerste indruk"
+   },
+   {
+    "word": "Vluggertje",
+    "hint": "Stiekem uurtje"
+   },
+   {
+    "word": "Wietsigaret",
+    "hint": "Blowen"
+   },
+   {
+    "word": "Drugsdealer",
+    "hint": "Straathoek"
+   },
+   {
+    "word": "Cocaïne",
+    "hint": "Wit poeder"
+   },
+   {
+    "word": "XTC-pil",
+    "hint": "Feestdrug"
+   },
+   {
+    "word": "Illegaal gokken",
+    "hint": "Achterkamer"
+   },
+   {
+    "word": "Nachtwinkel",
+    "hint": "Middernachtaankoop"
+   },
+   {
+    "word": "Stripclub",
+    "hint": "Podiumshow"
+   },
+   {
+    "word": "Erotisch boek",
+    "hint": "Verboden lectuur"
+   },
+   {
+    "word": "Fetisj",
+    "hint": "Verlangen"
+   },
+   {
+    "word": "Toy-winkel",
+    "hint": "Achterkamertje"
+   },
+   {
+    "word": "Zwangerschapsafbreking",
+    "hint": "Moeilijke keuze"
+   },
+   {
+    "word": "Onvruchtbaarheid",
+    "hint": "Medische hulp"
+   },
+   {
+    "word": "Impotentie",
+    "hint": "Zelfbeeld"
+   },
+   {
+    "word": "Overgangsklachten",
+    "hint": "Opvliegende bui"
+   },
+   {
+    "word": "Puberteit",
+    "hint": "Hormonen"
+   },
+   {
+    "word": "Wildplassen",
+    "hint": "Betrapt"
+   },
+   {
+    "word": "Openbaar dronken",
+    "hint": "Nachtelijke chaos"
+   },
+   {
+    "word": "Coma-zuipen",
+    "hint": "Studentenweek"
+   },
+   {
+    "word": "Roken op het balkon",
+    "hint": "Stiekeme sigaret"
+   },
+   {
+    "word": "Wietplantage",
+    "hint": "Kwekerij"
+   },
+   {
+    "word": "Escortbureau",
+    "hint": "Discretie"
+   },
+   {
+    "word": "Sekswerker",
+    "hint": "Nachtdienst"
+   },
+   {
+    "word": "Datingapp-match",
+    "hint": "Swiperesultaat"
+   },
+   {
+    "word": "Alimentatiegevecht",
+    "hint": "Advocatenbrief"
+   },
+   {
+    "word": "Kroegruzie",
+    "hint": "Vechtpartij"
+   },
+   {
+    "word": "Dronken sms'je",
+    "hint": "Spijt achteraf"
+   },
+   {
+    "word": "Kater-ontbijt",
+    "hint": "Herstelmaaltijd"
+   },
+   {
+    "word": "Zwartrijden",
+    "hint": "Boete"
+   },
+   {
+    "word": "Belastingontduiking",
+    "hint": "Verzwegen inkomen"
+   },
+   {
+    "word": "Huwelijksbedrog",
+    "hint": "Geheime rekening"
+   },
+   {
+    "word": "Vreemdelingenhaat",
+    "hint": "Vooroordeel"
+   }
+  ]
+ }
+]

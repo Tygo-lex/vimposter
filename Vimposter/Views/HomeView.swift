@@ -124,11 +124,12 @@ struct RulesView: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 18) {
                         rule(emoji: "🕵️", title: "Imposter", lines: [
-                            "Iedereen krijgt in het geheim hetzelfde woord te zien, behalve de imposter(s).",
-                            "De imposter ziet alleen dat hij of zij de imposter is, eventueel met een vage hint.",
-                            "Mr. White (optioneel) krijgt niets: geen woord en geen hint.",
-                            "Om de beurt zegt iedereen één woord dat bij het geheime woord past. Niet te duidelijk, anders raadt de imposter het!",
-                            "Bespreek en stem wie de imposter is. Wordt de imposter ontmaskerd, dan mag die nog één keer het woord raden."
+                            "Iedereen schuift om de beurt het luik omhoog en bekijkt in het geheim zijn woord.",
+                            "Klassiek: de Imposter heeft geen woord, eventueel wel een hint.",
+                            "Mysterieus: de Imposter krijgt een verwant woord en weet zelf niet dat hij de Imposter is. Mr. White krijgt niets.",
+                            "Chaos: zoals Mysterieus, maar het aantal Imposters en Mr. Whites is elke ronde een verrassing.",
+                            "Om de beurt zegt iedereen één woord of zin die bij het geheime woord past. Daarna stemmen jullie wie eruit gaat.",
+                            "Wordt Mr. White uitgestemd, dan mag hij het woord nog raden. Het winnende team krijgt 5 punten per speler."
                         ])
                         rule(emoji: "🎭", title: "Charades", lines: [
                             "Kies een categorie en houd de telefoon tegen je voorhoofd, scherm naar je vrienden.",

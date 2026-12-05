@@ -191,7 +191,7 @@ struct CharadesPlayView: View {
                 } label: {
                     Label("Opnieuw", systemImage: "arrow.clockwise")
                 }
-                .buttonStyle(BigButtonStyle(fill: AnyShapeStyle(Theme.charadesGradient)))
+                .buttonStyle(BigButtonStyle(fill: AnyShapeStyle(Theme.charadesGradient), foreground: .white))
                 Button("Andere categorie") { onExit() }
                     .buttonStyle(SecondaryButtonStyle())
             }
