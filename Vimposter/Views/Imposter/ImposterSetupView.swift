@@ -31,6 +31,7 @@ struct ImposterSetupView: View {
         .sheet(isPresented: $showCategories) {
             ImposterCategoryPicker(settings: settings)
         }
+        .onDisappear { settings.save() }
         .fullScreenCover(item: Binding(get: { game.map(GameBox.init) }, set: { game = $0?.game })) { box in
             ImposterGameView(game: box.game) { game = nil }
         }
@@ -41,7 +42,10 @@ struct ImposterSetupView: View {
 
     private var topBar: some View {
         HStack {
-            CloseButton { dismiss() }
+            CloseButton {
+                settings.save()
+                dismiss()
+            }
             Spacer()
             Text("🕵️ Imposter")
                 .font(.system(size: 22, weight: .black, design: .rounded))
@@ -241,6 +245,7 @@ struct ImposterSetupView: View {
             Button {
                 focusedPlayer = nil
                 sanitizeNames()
+                settings.save()
                 Haptics.medium()
                 game = ImposterGame(settings: settings)
             } label: {

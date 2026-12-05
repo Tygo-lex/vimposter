@@ -30,16 +30,15 @@ enum ImposterPhase: Equatable {
 
 @Observable
 final class ImposterSettings {
-    var players: [String] { didSet { save() } }
-    var selectedCategoryIDs: Set<String> { didSet { save() } }
-    var imposterCount: Int { didSet { save() } }
-    var hintsEnabled: Bool { didSet { save() } }
-    var mrWhiteEnabled: Bool { didSet { save() } }
-    var timerMinutes: Int { didSet { save() } }
-
-    private let defaults = UserDefaults.standard
+    var players: [String]
+    var selectedCategoryIDs: Set<String>
+    var imposterCount: Int
+    var hintsEnabled: Bool
+    var mrWhiteEnabled: Bool
+    var timerMinutes: Int
 
     init() {
+        let defaults = UserDefaults.standard
         players = defaults.stringArray(forKey: "imp.players") ?? ["Speler 1", "Speler 2", "Speler 3", "Speler 4"]
         let stored = defaults.stringArray(forKey: "imp.categories")
         selectedCategoryIDs = Set(stored ?? WordData.imposterCategories.map(\.id))
@@ -62,7 +61,8 @@ final class ImposterSettings {
         return players.count >= 3 && !selectedCategories.isEmpty && players.count - specials >= 2
     }
 
-    private func save() {
+    func save() {
+        let defaults = UserDefaults.standard
         defaults.set(players, forKey: "imp.players")
         defaults.set(Array(selectedCategoryIDs), forKey: "imp.categories")
         defaults.set(imposterCount, forKey: "imp.imposters")
