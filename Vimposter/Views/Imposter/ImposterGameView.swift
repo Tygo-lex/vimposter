@@ -264,8 +264,8 @@ private struct RevealHatchView: View {
             Text("\"\(word)\"")
                 .font(.system(size: 26, weight: .heavy))
                 .multilineTextAlignment(.center)
-                .minimumScaleFactor(0.4)
-                .lineLimit(3)
+                .lineLimit(word.fittingLineLimit)
+                .minimumScaleFactor(0.3)
         }
     }
 }
@@ -403,8 +403,8 @@ private struct VotingView: View {
                                 PlayerAvatar(player: player.player, size: 56)
                                 Text(player.name)
                                     .font(.system(size: 17, weight: .bold))
-                                    .lineLimit(2)
-                                    .minimumScaleFactor(0.5)
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.4)
                             }
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 20)

@@ -198,11 +198,14 @@ enum VideoOverlayComposer {
             ])
         }
 
-        // Eerst verkleinen tot het op één regel past (minimaal 45%).
+        // Verkleinen tot het op één regel past. Losse woorden altijd op één regel;
+        // alleen echt lange tekst met meerdere woorden mag over meerdere regels.
+        let mayWrap = text.fittingLineLimit > 1
+        let minimum = mayWrap ? fontSize * 0.6 : fontSize * 0.1
         var size = fontSize
         var single = attributed(size).size()
-        while single.width > available && size > fontSize * 0.45 {
-            size *= 0.92
+        while single.width > available && size > minimum {
+            size *= 0.94
             single = attributed(size).size()
         }
         let string = attributed(size)

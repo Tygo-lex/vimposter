@@ -168,3 +168,15 @@ enum Haptics {
 func formatTime(_ seconds: Int) -> String {
     String(format: "%d:%02d", max(0, seconds) / 60, max(0, seconds) % 60)
 }
+
+extension String {
+    /// Eén regel, tenzij de tekst echt lang is én uit meerdere woorden bestaat.
+    /// Losse woorden worden nooit over regels verdeeld, maar kleiner gemaakt.
+    var fittingLineLimit: Int {
+        let words = split(whereSeparator: \.isWhitespace).count
+        guard words > 1 else { return 1 }
+        if count > 40 { return 3 }
+        if count > 22 { return 2 }
+        return 1
+    }
+}
