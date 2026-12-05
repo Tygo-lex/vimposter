@@ -23,7 +23,7 @@ Houd de telefoon tegen je voorhoofd, je vrienden beelden het woord uit of omschr
 - Tikken werkt altijd: rechts = goed, links = overslaan
 - Rondetijd 30, 60, 90 of 120 seconden
 - 10 categorieën met elk 200+ kaarten plus "Alles door elkaar", record per categorie
-- Haptics en geluid bij aftellen, goed en pas
+- Trilling en iOS-geluiden bij aftellen, goed, pas en einde (ook als de telefoon op stil staat)
 - Optioneel: de voorcamera filmt je vrienden tijdens de ronde, met het woord en goed/pas als overlay in beeld. Daarna terugkijken, opslaan in Foto's of delen
 
 ## Techniek
