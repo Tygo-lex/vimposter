@@ -180,26 +180,52 @@ enum VideoOverlayComposer {
         layer.add(animation, forKey: "visible")
     }
 
-    /// Afgeronde achtergrond met gecentreerde tekst.
+    /// Afgeronde achtergrond met gecentreerde tekst. Lange teksten worden kleiner gemaakt
+    /// tot ze op één regel passen, en pas daarna over twee regels verdeeld.
     private static func textBox(text: String, fontSize: CGFloat, weight: UIFont.Weight,
                                 background: UIColor, maxWidth: CGFloat) -> CALayer {
-        let font = UIFont.systemFont(ofSize: fontSize, weight: weight)
-        let attributed = NSAttributedString(string: text, attributes: [.font: font, .foregroundColor: UIColor.white])
         let padH = fontSize * 0.6
-        let padV = fontSize * 0.3
-        var textSize = attributed.boundingRect(with: CGSize(width: maxWidth - padH * 2, height: .greatestFiniteMagnitude),
-                                               options: [.usesLineFragmentOrigin], context: nil).size
-        textSize = CGSize(width: ceil(textSize.width), height: ceil(textSize.height))
+        let available = maxWidth - padH * 2
+
+        func attributed(_ size: CGFloat) -> NSAttributedString {
+            let style = NSMutableParagraphStyle()
+            style.alignment = .center
+            style.lineBreakMode = .byWordWrapping
+            return NSAttributedString(string: text, attributes: [
+                .font: UIFont.systemFont(ofSize: size, weight: weight),
+                .foregroundColor: UIColor.white,
+                .paragraphStyle: style
+            ])
+        }
+
+        // Eerst verkleinen tot het op één regel past (minimaal 45%).
+        var size = fontSize
+        var single = attributed(size).size()
+        while single.width > available && size > fontSize * 0.45 {
+            size *= 0.92
+            single = attributed(size).size()
+        }
+        let string = attributed(size)
+        var textSize: CGSize
+        if single.width <= available {
+            textSize = single
+        } else {
+            textSize = string.boundingRect(with: CGSize(width: available, height: .greatestFiniteMagnitude),
+                                           options: [.usesLineFragmentOrigin, .usesFontLeading], context: nil).size
+        }
+        textSize = CGSize(width: ceil(min(textSize.width, available)) + 2, height: ceil(textSize.height) + 2)
+        let padV = size * 0.3
 
         let box = CALayer()
         box.bounds = CGRect(x: 0, y: 0, width: textSize.width + padH * 2, height: textSize.height + padV * 2)
         box.backgroundColor = background.cgColor
-        box.cornerRadius = box.bounds.height / 2.4
+        box.cornerRadius = min(box.bounds.height / 2.4, size)
 
         let label = CATextLayer()
-        label.string = attributed
+        label.string = string
         label.alignmentMode = .center
         label.isWrapped = true
+        label.truncationMode = .none
         label.contentsScale = 2
         label.frame = CGRect(x: padH, y: padV, width: textSize.width, height: textSize.height)
         box.addSublayer(label)
