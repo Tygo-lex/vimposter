@@ -5,14 +5,16 @@ iOS-app met twee partyspellen: **Imposter** (wie is de spion?) en **Charades** (
 ## Spellen
 
 ### 🕵️ Imposter
-Iedereen krijgt in het geheim hetzelfde woord te zien, behalve de imposter(s). Om de beurt zegt iedereen één woord dat bij het geheime woord past, daarna wordt er gestemd.
+Gelijk aan de webversie op [imposter.lxls.nl](https://imposter.lxls.nl/). Iedereen schuift om de beurt het luik omhoog en bekijkt in het geheim zijn woord. Daarna zegt iedereen om de beurt een woord of zin die erbij past, en wordt er gestemd.
 
-- 3 tot 24 spelers, namen worden onthouden
-- 1 of meer imposters, optioneel een Mr. White (krijgt geen woord en geen hint)
-- Optionele hint voor de imposter, bij meerdere imposters krijgt elk een andere hint
-- 14 categorieën met elk 200+ woorden en hints, vrij te combineren
-- Kaart omdraaien per speler, discussietimer (1 tot 10 minuten), stemmen, uitschakelen in rondes
-- Een ontmaskerde imposter mag nog het woord raden
+- **Klassiek**: de Imposter heeft geen woord, eventueel wel een hint
+- **Mysterieus**: de Imposter krijgt een verwant woord en weet zelf niet dat hij de Imposter is, Mr. White krijgt niets
+- **Chaos**: zoals Mysterieus, maar het aantal Imposters en Mr. Whites is elke ronde een verrassing
+- 3 tot 24 spelers, namen en volgorde worden onthouden
+- 20 pakketten (waaronder 18+), of elke ronde een willekeurig pakket
+- Aftellen, discussietimer (1 tot 10 minuten), stemmen, spanning en uitslag met confetti
+- Een uitgestemde Mr. White mag het woord nog raden
+- Rondes (3, 5, 7 of 10) met 5 punten per speler van het winnende team en een ranglijst
 
 ### 🎭 Charades
 Houd de telefoon tegen je voorhoofd, je vrienden beelden het woord uit of omschrijven het.
@@ -27,14 +29,14 @@ Houd de telefoon tegen je voorhoofd, je vrienden beelden het woord uit of omschr
 
 - SwiftUI, iOS 17+, iPhone en iPad
 - Projectbestand wordt gegenereerd met [XcodeGen](https://github.com/yonaskolb/XcodeGen) uit `project.yml`
-- Woordenlijsten staan als JSON in `Vimposter/Resources/`
+- Woordenlijsten staan als JSON in `Vimposter/Resources/`. Bij Imposter is `hint` het woord of de hint voor de Imposter
 
 ```
 Vimposter/
   App/            App-entry en orientatie-lock
   Models/         Spellogica en woorddata
   Views/          Home, Imposter, Charades en gedeelde stijl
-  Resources/      imposter_a.json, imposter_b.json, charades.json
+  Resources/      imposter_a/b/c.json, charades.json
 ```
 
 ## Lokaal bouwen
