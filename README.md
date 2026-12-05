@@ -24,7 +24,7 @@ Houd de telefoon tegen je voorhoofd, je vrienden beelden het woord uit of omschr
 - Rondetijd 30, 60, 90 of 120 seconden
 - 10 categorieën met elk 200+ kaarten plus "Alles door elkaar", record per categorie
 - Haptics en geluid bij aftellen, goed en pas
-- Optioneel: de voorcamera filmt je vrienden tijdens de ronde, daarna terugkijken, opslaan in Foto's of delen
+- Optioneel: de voorcamera filmt je vrienden tijdens de ronde, met het woord en goed/pas als overlay in beeld. Daarna terugkijken, opslaan in Foto's of delen
 
 ## Techniek
 

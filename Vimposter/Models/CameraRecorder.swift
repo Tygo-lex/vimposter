@@ -14,6 +14,8 @@ final class CameraRecorder: NSObject, AVCaptureFileOutputRecordingDelegate {
 
     /// Wordt op de main thread aangeroepen.
     var onStateChange: ((State) -> Void)?
+    /// Moment waarop de opname echt begon (main thread).
+    var onRecordingStarted: ((Date) -> Void)?
 
     static var isAvailable: Bool {
         AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .front) != nil
@@ -103,6 +105,11 @@ final class CameraRecorder: NSObject, AVCaptureFileOutputRecordingDelegate {
             if self.output.isRecording { self.output.stopRecording() }
             if self.session.isRunning { self.session.stopRunning() }
         }
+    }
+
+    func fileOutput(_ output: AVCaptureFileOutput, didStartRecordingTo fileURL: URL, from connections: [AVCaptureConnection]) {
+        let now = Date()
+        DispatchQueue.main.async { [weak self] in self?.onRecordingStarted?(now) }
     }
 
     func fileOutput(_ output: AVCaptureFileOutput, didFinishRecordingTo outputFileURL: URL,

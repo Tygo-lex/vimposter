@@ -133,7 +133,7 @@ struct SectionTitle: View {
     let text: String
     var body: some View {
         Text(text.uppercased())
-            .font(.system(size: 13, weight: .heavy, design: .rounded))
+            .font(.system(size: 13, weight: .heavy))
             .foregroundStyle(Theme.secondaryText)
             .tracking(1.2)
             .frame(maxWidth: .infinity, alignment: .leading)

@@ -5,161 +5,171 @@ struct CharadesHomeView: View {
     @AppStorage("charades.duration") private var duration = 60
     @AppStorage("charades.tilt") private var tiltEnabled = true
     @AppStorage("charades.camera") private var cameraEnabled = false
+    @AppStorage("charades.pack") private var selectedID = "acties"
     @State private var cameraDenied = false
-    @State private var selected: CharadesCategory?
+    @State private var showDuration = false
+    @State private var showRules = false
+    @State private var playing: CharadesCategory?
 
-    private let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
+    private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
+    private let durations = [30, 60, 90, 120]
 
-    private var categories: [CharadesCategory] { WordData.charadesCategories }
+    private var packs: [CharadesCategory] { WordData.charadesCategories + [WordData.charadesMix] }
+    private var selected: CharadesCategory? { packs.first { $0.id == selectedID } ?? packs.first }
 
     var body: some View {
         ZStack {
-            AppBackground()
-            VStack(spacing: 0) {
-                HStack {
-                    CloseButton { dismiss() }
-                    Spacer()
-                    Text("🎭 Charades")
-                        .font(.system(size: 22, weight: .black, design: .rounded))
-                    Spacer()
-                    Color.clear.frame(width: 38, height: 38)
-                }
-                .padding(.horizontal, 20)
-                .padding(.vertical, 10)
-
-                ScrollView {
-                    VStack(spacing: 18) {
-                        optionsCard
-                        HStack {
-                            SectionTitle(text: "Kies een categorie")
-                        }
-                        LazyVGrid(columns: columns, spacing: 14) {
-                            ForEach(categories) { category in
-                                CategoryCard(category: category, best: UserDefaults.standard.integer(forKey: "charades.best.\(category.id).\(duration)")) {
-                                    Haptics.medium()
-                                    selected = category
-                                }
-                            }
-                            CategoryCard(category: WordData.charadesMix,
-                                         best: UserDefaults.standard.integer(forKey: "charades.best.mix.\(duration)")) {
-                                Haptics.medium()
-                                selected = WordData.charadesMix
-                            }
-                        }
-                    }
-                    .padding(.horizontal, 20)
-                    .padding(.bottom, 30)
-                }
+            Theme.bg.ignoresSafeArea()
+            if showDuration {
+                durationPanel.transition(.move(edge: .trailing))
+            } else {
+                home.transition(.opacity)
             }
         }
-        .fullScreenCover(item: $selected) { category in
-            CharadesPlayView(game: CharadesGame(category: category, duration: duration), tiltEnabled: tiltEnabled,
+        .foregroundStyle(.white)
+        .animation(.spring(response: 0.35, dampingFraction: 0.9), value: showDuration)
+        .sheet(isPresented: $showRules) { RulesView() }
+        .fullScreenCover(item: $playing) { category in
+            CharadesPlayView(game: CharadesGame(category: category, duration: duration),
+                             tiltEnabled: tiltEnabled,
                              cameraEnabled: cameraEnabled && CameraRecorder.isAvailable) {
-                selected = nil
+                playing = nil
             }
         }
     }
 
-    private var optionsCard: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            HStack(spacing: 10) {
-                Text("⏱️").font(.system(size: 22))
-                Text("Rondetijd").font(.system(size: 17, weight: .bold, design: .rounded))
+    private var home: some View {
+        VStack(spacing: 0) {
+            HStack {
+                CloseButton(symbol: "house.fill") { dismiss() }
+                Spacer()
+                CloseButton(symbol: "questionmark") { showRules = true }
             }
-            HStack(spacing: 8) {
-                ForEach([30, 60, 90, 120], id: \.self) { seconds in
+            .padding(.horizontal, 16)
+            .padding(.top, 8)
+
+            ScrollView {
+                VStack(spacing: 14) {
+                    PanelTitle(emoji: "🎭", title: "Charades", subtitle: "Telefoon op je voorhoofd en raden maar")
+                    Text("Spelinstellingen").font(.system(size: 15)).foregroundStyle(Theme.muted).padding(.top, 4)
+                    settingsCard
+                    Text("Pakketten").font(.system(size: 15)).foregroundStyle(Theme.muted).padding(.top, 4)
+                    LazyVGrid(columns: columns, spacing: 12) {
+                        ForEach(packs) { pack in tile(pack) }
+                    }
+                }
+                .padding(.horizontal, 16)
+                .padding(.bottom, 20)
+            }
+
+            Button("Spel starten") {
+                Haptics.medium()
+                playing = selected
+            }
+            .buttonStyle(BigButtonStyle())
+            .padding(.horizontal, 16)
+            .padding(.top, 8)
+            .padding(.bottom, 12)
+        }
+    }
+
+    private var settingsCard: some View {
+        WebCard {
+            Button { showDuration = true } label: {
+                CardRow(icon: "🕐", title: "Rondetijd") { RowValue(text: "\(duration) seconden") }
+            }
+            .buttonStyle(.plain)
+            RowDivider()
+            CardRow(icon: "📱", title: "Kantelen") { WebToggle(isOn: $tiltEnabled) }
+            RowDivider()
+            CardRow(icon: "🎥", title: "Camera opnemen") { WebToggle(isOn: $cameraEnabled) }
+                .onChange(of: cameraEnabled) { _, on in
+                    guard on else { return }
+                    CameraRecorder.requestPermissions { granted in
+                        cameraDenied = !granted
+                        if !granted { cameraEnabled = false }
+                    }
+                }
+            if cameraDenied {
+                Text("Geen toegang tot de camera. Zet dit aan bij Instellingen > Vimposter.")
+                    .font(.system(size: 14))
+                    .foregroundStyle(Theme.orange)
+                    .padding(.horizontal, 16)
+                    .padding(.bottom, 14)
+            }
+        }
+    }
+
+    private func tile(_ pack: CharadesCategory) -> some View {
+        let isSelected = pack.id == selected?.id
+        let best = UserDefaults.standard.integer(forKey: "charades.best.\(pack.id).\(duration)")
+        return Button {
+            Haptics.tap()
+            selectedID = pack.id
+        } label: {
+            VStack(spacing: 6) {
+                Text(pack.emoji).font(.system(size: 30))
+                Text(pack.name)
+                    .font(.system(size: 16, weight: .bold))
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.8)
+                Text(best > 0 ? "\(pack.words.count) kaarten · record \(best)" : "\(pack.words.count) kaarten")
+                    .font(.system(size: 12))
+                    .foregroundStyle(Theme.muted)
+            }
+            .frame(maxWidth: .infinity, minHeight: 110)
+            .padding(.horizontal, 10)
+            .background(isSelected ? Theme.greenSelected : Theme.card, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                .stroke(isSelected ? Theme.green : Theme.line, lineWidth: 2))
+            .overlay(alignment: .topTrailing) {
+                if isSelected {
+                    Image(systemName: "checkmark")
+                        .font(.system(size: 11, weight: .heavy))
+                        .foregroundStyle(Theme.greenDark)
+                        .frame(width: 22, height: 22)
+                        .background(Theme.green, in: Circle())
+                        .padding(8)
+                }
+            }
+            .foregroundStyle(.white)
+        }
+        .buttonStyle(PressableStyle())
+    }
+
+    private var durationPanel: some View {
+        VStack(spacing: 14) {
+            HStack {
+                CloseButton(symbol: "arrow.left") { showDuration = false }
+                Spacer()
+            }
+            PanelTitle(emoji: "🕐", title: "Rondetijd", subtitle: "Hoe lang duurt één beurt?")
+            WebCard {
+                ForEach(Array(durations.enumerated()), id: \.element) { index, seconds in
+                    if index > 0 { RowDivider() }
                     Button {
                         Haptics.tap()
                         duration = seconds
                     } label: {
-                        Text("\(seconds) s")
-                            .font(.system(size: 15, weight: .heavy, design: .rounded))
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, 10)
-                            .background(duration == seconds ? AnyShapeStyle(Theme.charadesGradient) : AnyShapeStyle(Color.white.opacity(0.08)),
-                                        in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-                            .foregroundStyle(.white)
+                        HStack {
+                            Text("\(seconds) seconden\(seconds == 60 ? " (Aanbevolen)" : "")")
+                            Spacer()
+                            if seconds == duration { Image(systemName: "checkmark").font(.system(size: 15, weight: .bold)) }
+                        }
+                        .font(.system(size: 17, weight: seconds == duration ? .bold : .regular))
+                        .foregroundStyle(seconds == duration ? Theme.green : .white)
+                        .padding(16)
+                        .contentShape(Rectangle())
                     }
+                    .buttonStyle(.plain)
                 }
             }
-            Divider().overlay(Theme.cardStroke)
-            Toggle(isOn: $tiltEnabled) {
-                HStack(spacing: 10) {
-                    Text("📱").font(.system(size: 22))
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text("Kantelen").font(.system(size: 17, weight: .bold, design: .rounded))
-                        Text("Omlaag = goed, omhoog = overslaan. Tikken werkt altijd.")
-                            .font(.system(size: 13, weight: .medium, design: .rounded))
-                            .foregroundStyle(Theme.secondaryText)
-                    }
-                }
-            }
-            .tint(Theme.civilian)
-            Divider().overlay(Theme.cardStroke)
-            Toggle(isOn: $cameraEnabled) {
-                HStack(spacing: 10) {
-                    Text("🎥").font(.system(size: 22))
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text("Camera opnemen").font(.system(size: 17, weight: .bold, design: .rounded))
-                        Text(cameraDenied ? "Geen toegang. Zet de camera aan bij Instellingen > Vimposter."
-                                          : "Film je vrienden tijdens het uitbeelden en kijk het terug.")
-                            .font(.system(size: 13, weight: .medium, design: .rounded))
-                            .foregroundStyle(cameraDenied ? Theme.orange : Theme.secondaryText)
-                    }
-                }
-            }
-            .tint(Theme.civilian)
-            .onChange(of: cameraEnabled) { _, on in
-                guard on else { return }
-                CameraRecorder.requestPermissions { granted in
-                    cameraDenied = !granted
-                    if !granted { cameraEnabled = false }
-                }
-            }
+            Spacer()
+            Button("Sluiten") { showDuration = false }.buttonStyle(SecondaryButtonStyle())
         }
-        .cardStyle()
-    }
-}
-
-struct CategoryCard: View {
-    let category: CharadesCategory
-    let best: Int
-    let action: () -> Void
-
-    var body: some View {
-        let base = Color(hex: category.color)
-        Button(action: action) {
-            VStack(alignment: .leading, spacing: 6) {
-                HStack(alignment: .top) {
-                    Text(category.emoji).font(.system(size: 46))
-                    Spacer()
-                    if best > 0 {
-                        Label("\(best)", systemImage: "trophy.fill")
-                            .font(.system(size: 12, weight: .heavy, design: .rounded))
-                            .padding(.horizontal, 8).padding(.vertical, 4)
-                            .background(.black.opacity(0.2), in: Capsule())
-                    }
-                }
-                Spacer(minLength: 4)
-                Text(category.name)
-                    .font(.system(size: 19, weight: .black, design: .rounded))
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.7)
-                    .multilineTextAlignment(.leading)
-                Text("\(category.words.count) kaarten")
-                    .font(.system(size: 12, weight: .bold, design: .rounded))
-                    .opacity(0.85)
-            }
-            .foregroundStyle(.white)
-            .padding(16)
-            .frame(maxWidth: .infinity, minHeight: 165, alignment: .leading)
-            .background(
-                LinearGradient(colors: [base, base.darker(0.22)], startPoint: .topLeading, endPoint: .bottomTrailing),
-                in: RoundedRectangle(cornerRadius: 26, style: .continuous)
-            )
-            .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(.white.opacity(0.18), lineWidth: 1.5))
-            .shadow(color: base.opacity(0.4), radius: 12, y: 8)
-        }
-        .buttonStyle(PressableStyle())
+        .padding(.horizontal, 16)
+        .padding(.top, 8)
+        .padding(.bottom, 12)
     }
 }

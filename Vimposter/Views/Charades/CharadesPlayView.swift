@@ -12,7 +12,11 @@ struct CharadesPlayView: View {
     @State private var detector = TiltDetector()
     @State private var recorder = CameraRecorder()
     @State private var cameraState: CameraRecorder.State = .idle
+    @State private var events: [WordEvent] = []
+    @State private var recordingStart: Date?
+    @State private var roundEnd: Date?
     @State private var videoURL: URL?
+    @State private var composing = false
     @State private var showVideo = false
     @State private var newBest = false
     private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
@@ -24,11 +28,8 @@ struct CharadesPlayView: View {
         self.onExit = onExit
     }
 
-    private var baseColor: Color { Color(hex: game.category.color) }
-
     var body: some View {
         ZStack {
-            background
             switch game.phase {
             case .ready: readyView
             case .countdown(let n): countdownView(n)
@@ -37,23 +38,10 @@ struct CharadesPlayView: View {
             }
             if let flash = game.flash { flashOverlay(flash) }
         }
+        .foregroundStyle(.white)
         .statusBarHidden(game.phase != .finished)
         .persistentSystemOverlays(.hidden)
-        .onAppear {
-            OrientationLock.set(.landscape)
-            if cameraEnabled {
-                recorder.onStateChange = { state in
-                    cameraState = state
-                    if case .finished(let url) = state { videoURL = url }
-                }
-                recorder.prepare()
-            }
-            detector.onTilt = { event in
-                guard tiltEnabled else { return }
-                register(event)
-            }
-            detector.start()
-        }
+        .onAppear(perform: setUp)
         .onDisappear {
             detector.stop()
             recorder.shutdown()
@@ -66,98 +54,98 @@ struct CharadesPlayView: View {
         .animation(.spring(response: 0.35, dampingFraction: 0.8), value: game.phase)
     }
 
-    // MARK: Achtergrond
-
-    @ViewBuilder
-    private var background: some View {
-        if game.phase == .finished {
-            AppBackground()
-        } else {
-            LinearGradient(colors: [baseColor, baseColor.darker(0.25)], startPoint: .topLeading, endPoint: .bottomTrailing)
-                .ignoresSafeArea()
+    private func setUp() {
+        OrientationLock.set(.landscape)
+        detector.onTilt = { event in
+            guard tiltEnabled else { return }
+            register(event)
         }
+        detector.start()
+        guard cameraEnabled else { return }
+        recorder.onRecordingStarted = { date in recordingStart = date }
+        recorder.onStateChange = { state in
+            cameraState = state
+            if case .finished(let url) = state { makeVideo(from: url) }
+        }
+        recorder.prepare()
     }
 
     // MARK: Klaar
 
     private var readyView: some View {
         ZStack(alignment: .topLeading) {
-            VStack(spacing: 14) {
-                Text(game.category.emoji).font(.system(size: 64))
-                Text(game.category.name)
-                    .font(.system(size: 34, weight: .black, design: .rounded))
+            Theme.stageGradient.ignoresSafeArea()
+            VStack(spacing: 12) {
+                Text(game.category.emoji).font(.system(size: 56))
+                Text(game.category.name).font(.system(size: 30, weight: .heavy))
                 Text(tiltEnabled
-                     ? "Houd de telefoon tegen je voorhoofd.\nKantel omlaag = goed, omhoog = overslaan."
-                     : "Houd de telefoon tegen je voorhoofd.\nTik rechts = goed, links = overslaan.")
-                    .font(.system(size: 18, weight: .semibold, design: .rounded))
+                     ? "Houd de telefoon tegen je voorhoofd, scherm naar je vrienden.\nKantel omlaag = goed, omhoog = overslaan."
+                     : "Houd de telefoon tegen je voorhoofd, scherm naar je vrienden.\nTik rechts = goed, links = overslaan.")
+                    .font(.system(size: 16))
                     .multilineTextAlignment(.center)
-                    .opacity(0.9)
+                    .opacity(0.92)
                 if cameraEnabled {
                     Label(cameraStatusText, systemImage: "video.fill")
-                        .font(.system(size: 15, weight: .bold, design: .rounded))
+                        .font(.system(size: 14, weight: .bold))
                         .padding(.horizontal, 12).padding(.vertical, 6)
-                        .background(.black.opacity(0.2), in: Capsule())
+                        .background(Color.white.opacity(0.18), in: Capsule())
                 }
-                Text("Tik om te starten")
-                    .font(.system(size: 22, weight: .heavy, design: .rounded))
-                    .padding(.horizontal, 28).padding(.vertical, 14)
-                    .background(.white, in: Capsule())
-                    .foregroundStyle(baseColor.darker(0.2))
-                    .padding(.top, 6)
+                Button("Start", action: startCountdown)
+                    .buttonStyle(BigButtonStyle())
+                    .frame(maxWidth: 300)
+                    .padding(.top, 4)
             }
-            .foregroundStyle(.white)
+            .padding(.horizontal, 40)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .contentShape(Rectangle())
-            .onTapGesture { startCountdown() }
 
-            CloseButton { onExit() }
+            CloseButton(light: true) { onExit() }
                 .padding(20)
         }
     }
 
     private func countdownView(_ n: Int) -> some View {
-        Text("\(n)")
-            .font(.system(size: 180, weight: .black, design: .rounded))
-            .foregroundStyle(.white)
-            .id(n)
-            .transition(.scale(scale: 1.6).combined(with: .opacity))
+        ZStack {
+            Theme.stageGradient.ignoresSafeArea()
+            VStack(spacing: 6) {
+                Text("Telefoon op je voorhoofd!")
+                    .font(.system(size: 20, weight: .bold))
+                    .foregroundStyle(Theme.orange)
+                Text("Maak je klaar!").font(.system(size: 20, weight: .bold))
+                Text("\(n)")
+                    .font(.system(size: 140, weight: .heavy))
+                    .id(n)
+                    .transition(.scale(scale: 1.5).combined(with: .opacity))
+            }
+        }
     }
 
     // MARK: Spelen
 
     private var playingView: some View {
         ZStack {
+            Theme.revealGradient.ignoresSafeArea()
             HStack(spacing: 0) {
-                Color.clear.contentShape(Rectangle())
-                    .onTapGesture { register(.pass) }
-                Color.clear.contentShape(Rectangle())
-                    .onTapGesture { register(.correct) }
+                Color.clear.contentShape(Rectangle()).onTapGesture { register(.pass) }
+                Color.clear.contentShape(Rectangle()).onTapGesture { register(.correct) }
             }
             VStack {
                 HStack {
-                    Label("Pas", systemImage: "arrow.uturn.left")
-                        .font(.system(size: 15, weight: .heavy, design: .rounded))
-                        .padding(.horizontal, 12).padding(.vertical, 7)
-                        .background(.black.opacity(0.18), in: Capsule())
+                    chip("Pas", symbol: "arrow.uturn.left")
                     Spacer()
                     Text(formatTime(game.remaining))
-                        .font(.system(size: 30, weight: .black, design: .rounded))
+                        .font(.system(size: 28, weight: .heavy))
                         .monospacedDigit()
-                        .padding(.horizontal, 16).padding(.vertical, 6)
-                        .background(game.remaining <= 10 ? Theme.imposter : .black.opacity(0.2), in: Capsule())
+                        .padding(.horizontal, 18).padding(.vertical, 6)
+                        .background(game.remaining <= 10 ? Theme.imposter : Color.white.opacity(0.18), in: Capsule())
                     Spacer()
-                    Label("Goed", systemImage: "checkmark")
-                        .font(.system(size: 15, weight: .heavy, design: .rounded))
-                        .padding(.horizontal, 12).padding(.vertical, 7)
-                        .background(.black.opacity(0.18), in: Capsule())
+                    chip("Goed", symbol: "checkmark")
                 }
                 Spacer()
                 Text(game.current)
-                    .font(.system(size: 88, weight: .black, design: .rounded))
+                    .font(.system(size: 88, weight: .heavy))
                     .multilineTextAlignment(.center)
                     .lineLimit(2)
                     .minimumScaleFactor(0.3)
-                    .shadow(color: .black.opacity(0.2), radius: 6, y: 4)
                     .padding(.horizontal, 30)
                     .id(game.current)
                     .transition(.asymmetric(insertion: .scale(scale: 0.7).combined(with: .opacity), removal: .opacity))
@@ -169,29 +157,33 @@ struct CharadesPlayView: View {
                             Text("REC").font(.system(size: 13, weight: .heavy))
                         }
                         .padding(.horizontal, 10).padding(.vertical, 5)
-                        .background(.black.opacity(0.25), in: Capsule())
+                        .background(Color.black.opacity(0.25), in: Capsule())
                     }
-                    Text("Score: \(game.score)")
-                        .font(.system(size: 17, weight: .heavy, design: .rounded))
-                        .opacity(0.85)
+                    Text("Score: \(game.score)").font(.system(size: 17, weight: .bold)).opacity(0.85)
                 }
             }
-            .foregroundStyle(.white)
             .padding(20)
             .allowsHitTesting(false)
         }
     }
 
+    private func chip(_ title: String, symbol: String) -> some View {
+        Label(title, systemImage: symbol)
+            .font(.system(size: 15, weight: .bold))
+            .padding(.horizontal, 12).padding(.vertical, 7)
+            .background(Color.white.opacity(0.18), in: Capsule())
+    }
+
     private func flashOverlay(_ event: TiltEvent) -> some View {
         ZStack {
-            (event == .correct ? Theme.correct : Theme.pass).ignoresSafeArea()
+            (event == .correct ? Theme.green : Theme.orange).ignoresSafeArea()
             VStack(spacing: 8) {
                 Image(systemName: event == .correct ? "checkmark.circle.fill" : "arrow.uturn.left.circle.fill")
-                    .font(.system(size: 90, weight: .bold))
-                Text(event == .correct ? "GOED!" : "PAS")
-                    .font(.system(size: 80, weight: .black, design: .rounded))
+                    .font(.system(size: 84, weight: .bold))
+                Text(event == .correct ? "Goed!" : "Pas")
+                    .font(.system(size: 76, weight: .heavy))
             }
-            .foregroundStyle(.white)
+            .foregroundStyle(event == .correct ? Theme.greenDark : .white)
         }
         .transition(.opacity)
     }
@@ -199,70 +191,75 @@ struct CharadesPlayView: View {
     // MARK: Resultaat
 
     private var resultsView: some View {
-        HStack(alignment: .top, spacing: 20) {
-            VStack(spacing: 10) {
-                Text(game.category.emoji).font(.system(size: 44))
-                Text("\(game.score)")
-                    .font(.system(size: 96, weight: .black, design: .rounded))
-                    .foregroundStyle(Theme.gold)
-                Text(game.score == 1 ? "woord geraden" : "woorden geraden")
-                    .font(.system(size: 17, weight: .bold, design: .rounded))
-                    .foregroundStyle(Theme.secondaryText)
-                if newBest {
-                    Label("Nieuw record!", systemImage: "trophy.fill")
-                        .font(.system(size: 15, weight: .heavy, design: .rounded))
-                        .padding(.horizontal, 12).padding(.vertical, 6)
-                        .background(Theme.gold.opacity(0.25), in: Capsule())
-                        .foregroundStyle(Theme.gold)
-                }
-                Spacer(minLength: 8)
-                if videoURL != nil {
-                    Button {
-                        showVideo = true
-                    } label: {
-                        Label("Bekijk filmpje", systemImage: "play.rectangle.fill")
+        ZStack {
+            Theme.bg.ignoresSafeArea()
+            HStack(alignment: .top, spacing: 20) {
+                VStack(spacing: 8) {
+                    Text("🏆").font(.system(size: 40))
+                    Text("\(game.score)")
+                        .font(.system(size: 80, weight: .heavy))
+                        .foregroundStyle(Theme.green)
+                    Text(game.score == 1 ? "woord geraden" : "woorden geraden")
+                        .font(.system(size: 15))
+                        .foregroundStyle(Theme.muted)
+                    if newBest {
+                        Text("Nieuw record!")
+                            .font(.system(size: 14, weight: .bold))
+                            .foregroundStyle(Theme.orange)
+                    }
+                    Spacer(minLength: 6)
+                    if composing || (cameraEnabled && cameraState == .recording) {
+                        HStack(spacing: 8) {
+                            ProgressView().tint(.white)
+                            Text("Filmpje maken…").font(.system(size: 15, weight: .semibold))
+                        }
+                        .padding(.vertical, 8)
+                    } else if videoURL != nil {
+                        Button {
+                            showVideo = true
+                        } label: {
+                            Label("Bekijk filmpje", systemImage: "play.fill")
+                        }
+                        .buttonStyle(LightButtonStyle())
+                    }
+                    Button("Opnieuw") {
+                        Haptics.medium()
+                        resetRound()
+                        game.restart()
                     }
                     .buttonStyle(BigButtonStyle())
-                } else if cameraEnabled, case .recording = cameraState {
-                    ProgressView("Filmpje opslaan…").tint(.white)
+                    Button("Andere categorie") { onExit() }
+                        .buttonStyle(SecondaryButtonStyle())
                 }
-                Button {
-                    Haptics.medium()
-                    newBest = false
-                    videoURL = nil
-                    game.restart()
-                } label: {
-                    Label("Opnieuw", systemImage: "arrow.clockwise")
-                }
-                .buttonStyle(BigButtonStyle(fill: AnyShapeStyle(Theme.charadesGradient), foreground: .white))
-                Button("Andere categorie") { onExit() }
-                    .buttonStyle(SecondaryButtonStyle())
-            }
-            .frame(maxWidth: 280)
+                .frame(maxWidth: 280)
 
-            ScrollView {
-                VStack(spacing: 8) {
-                    ForEach(game.results) { result in
-                        HStack {
-                            Image(systemName: result.correct ? "checkmark.circle.fill" : "xmark.circle.fill")
-                                .foregroundStyle(result.correct ? Theme.correct : Theme.pass)
-                            Text(result.word)
-                                .font(.system(size: 18, weight: .bold, design: .rounded))
-                                .foregroundStyle(result.correct ? .white : .white.opacity(0.55))
-                            Spacer()
-                        }
-                        .padding(.horizontal, 14).padding(.vertical, 10)
-                        .background(Theme.card.opacity(0.85), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-                    }
+                ScrollView {
                     if game.results.isEmpty {
                         Text("Geen woorden gespeeld")
-                            .foregroundStyle(Theme.secondaryText)
+                            .foregroundStyle(Theme.muted)
                             .padding(.top, 30)
+                    } else {
+                        WebCard {
+                            ForEach(Array(game.results.enumerated()), id: \.element.id) { index, result in
+                                if index > 0 { RowDivider() }
+                                HStack(spacing: 10) {
+                                    Image(systemName: result.correct ? "checkmark" : "arrow.uturn.left")
+                                        .font(.system(size: 15, weight: .bold))
+                                        .foregroundStyle(result.correct ? Theme.green : Theme.orange)
+                                        .frame(width: 22)
+                                    Text(result.word)
+                                        .font(.system(size: 17, weight: .semibold))
+                                        .foregroundStyle(result.correct ? .white : Theme.muted)
+                                    Spacer()
+                                }
+                                .padding(14)
+                            }
+                        }
                     }
                 }
             }
+            .padding(20)
         }
-        .padding(24)
     }
 
     private var cameraStatusText: String {
@@ -290,6 +287,7 @@ struct CharadesPlayView: View {
                 AudioServicesPlaySystemSound(1104)
             } else {
                 game.phase = .playing
+                events = [WordEvent(word: game.current, shownAt: Date())]
                 if cameraEnabled { recorder.start() }
                 Haptics.heavy()
                 AudioServicesPlaySystemSound(1113)
@@ -304,6 +302,7 @@ struct CharadesPlayView: View {
             if game.remaining == 0 {
                 game.flash = nil
                 game.phase = .finished
+                roundEnd = Date()
                 recorder.stop()
                 newBest = game.saveBest()
                 Haptics.warning()
@@ -317,6 +316,10 @@ struct CharadesPlayView: View {
     private func register(_ event: TiltEvent) {
         guard game.phase == .playing, game.flash == nil else { return }
         withAnimation(.easeOut(duration: 0.15)) { game.register(event) }
+        if !events.isEmpty {
+            events[events.count - 1].resultAt = Date()
+            events[events.count - 1].correct = event == .correct
+        }
         if event == .correct {
             Haptics.success()
             AudioServicesPlaySystemSound(1057)
@@ -324,9 +327,33 @@ struct CharadesPlayView: View {
             Haptics.warning()
             AudioServicesPlaySystemSound(1053)
         }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + VideoOverlayComposer.flashDuration) {
             withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) { game.finishFlash() }
+            if game.phase == .playing {
+                events.append(WordEvent(word: game.current, shownAt: Date()))
+            }
         }
+    }
+
+    private func makeVideo(from raw: URL) {
+        guard let start = recordingStart else {
+            videoURL = raw
+            return
+        }
+        composing = true
+        VideoOverlayComposer.compose(source: raw, events: events, recordingStart: start,
+                                     roundEnd: roundEnd ?? Date(), categoryName: game.category.name) { url in
+            videoURL = url ?? raw
+            composing = false
+        }
+    }
+
+    private func resetRound() {
+        newBest = false
+        videoURL = nil
+        events = []
+        recordingStart = nil
+        roundEnd = nil
     }
 }
 
@@ -351,7 +378,7 @@ struct VideoReplayView: View {
                     Text(saveMessage)
                         .font(.system(size: 14, weight: .bold))
                         .padding(.horizontal, 12).padding(.vertical, 8)
-                        .background(.black.opacity(0.5), in: Capsule())
+                        .background(Color.black.opacity(0.5), in: Capsule())
                 }
                 Button {
                     CameraRecorder.saveToPhotos(url) { ok in
