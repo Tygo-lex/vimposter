@@ -11,6 +11,8 @@ final class CameraRecorder: NSObject, AVCaptureFileOutputRecordingDelegate {
     private let queue = DispatchQueue(label: "nl.websignaal.vimposter.camera")
     private var rotationCoordinator: AVCaptureDevice.RotationCoordinator?
     private var configured = false
+    private var awaitingFinish = false
+    private var currentURL: URL?
 
     /// Wordt op de main thread aangeroepen.
     var onStateChange: ((State) -> Void)?
@@ -87,6 +89,7 @@ final class CameraRecorder: NSObject, AVCaptureFileOutputRecordingDelegate {
             }
             let url = FileManager.default.temporaryDirectory
                 .appendingPathComponent("charades-\(UUID().uuidString).mov")
+            self.currentURL = url
             self.output.startRecording(to: url, recordingDelegate: self)
             self.publish(.recording)
         }
@@ -94,8 +97,25 @@ final class CameraRecorder: NSObject, AVCaptureFileOutputRecordingDelegate {
 
     func stop() {
         queue.async { [weak self] in
-            guard let self, self.output.isRecording else { return }
+            guard let self else { return }
+            guard self.output.isRecording else {
+                // Opname is nooit echt begonnen.
+                if self.currentURL != nil { self.publish(.failed("De opname is niet gestart.")) }
+                self.currentURL = nil
+                return
+            }
+            self.awaitingFinish = true
             self.output.stopRecording()
+            // Vangnet: als het systeem niet binnen 8 seconden meldt dat de opname klaar is.
+            self.queue.asyncAfter(deadline: .now() + 8) { [weak self] in
+                guard let self, self.awaitingFinish else { return }
+                self.awaitingFinish = false
+                if let url = self.currentURL, FileManager.default.fileExists(atPath: url.path) {
+                    self.publish(.finished(url))
+                } else {
+                    self.publish(.failed("Opname stopte niet goed."))
+                }
+            }
         }
     }
 
@@ -114,8 +134,16 @@ final class CameraRecorder: NSObject, AVCaptureFileOutputRecordingDelegate {
 
     func fileOutput(_ output: AVCaptureFileOutput, didFinishRecordingTo outputFileURL: URL,
                     from connections: [AVCaptureConnection], error: Error?) {
-        let success = (error as NSError?)?.userInfo[AVErrorRecordingSuccessfullyFinishedKey] as? Bool ?? (error == nil)
-        publish(success ? .finished(outputFileURL) : .failed("Opname mislukt."))
+        queue.async { [weak self] in
+            guard let self, self.awaitingFinish else { return }
+            self.awaitingFinish = false
+            let success = (error as NSError?)?.userInfo[AVErrorRecordingSuccessfullyFinishedKey] as? Bool ?? (error == nil)
+            if success || FileManager.default.fileExists(atPath: outputFileURL.path) {
+                self.publish(.finished(outputFileURL))
+            } else {
+                self.publish(.failed("Opname mislukt: \(error?.localizedDescription ?? "onbekende fout")"))
+            }
+        }
     }
 
     private func publish(_ state: State) {

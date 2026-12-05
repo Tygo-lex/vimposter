@@ -14,32 +14,57 @@ struct WordEvent {
 enum VideoOverlayComposer {
     static let flashDuration: Double = 0.7
 
+    enum ComposeError: LocalizedError {
+        case message(String)
+        var errorDescription: String? { switch self { case .message(let m): return m } }
+    }
+
+    /// `progress` en `completion` komen op de main thread.
     static func compose(source: URL, events: [WordEvent], recordingStart: Date, roundEnd: Date,
-                        categoryName: String, completion: @escaping (URL?) -> Void) {
+                        categoryName: String, progress: @escaping (Double) -> Void,
+                        completion: @escaping (Result<URL, Error>) -> Void) {
         Task {
-            let result = try? await build(source: source, events: events, recordingStart: recordingStart,
-                                          roundEnd: roundEnd, categoryName: categoryName)
+            let result: Result<URL, Error>
+            do {
+                let url = try await build(source: source, events: events, recordingStart: recordingStart,
+                                          roundEnd: roundEnd, categoryName: categoryName, progress: progress)
+                result = .success(url)
+            } catch {
+                result = .failure(error)
+            }
             await MainActor.run { completion(result) }
         }
     }
 
     private static func build(source: URL, events: [WordEvent], recordingStart: Date, roundEnd: Date,
-                              categoryName: String) async throws -> URL? {
+                              categoryName: String, progress: @escaping (Double) -> Void) async throws -> URL {
         let asset = AVURLAsset(url: source)
-        guard let sourceVideo = try await asset.loadTracks(withMediaType: .video).first else { return nil }
-        let duration = try await asset.load(.duration)
+        guard let sourceVideo = try await asset.loadTracks(withMediaType: .video).first else {
+            throw ComposeError.message("Geen videospoor in de opname.")
+        }
+        let videoRange = try await sourceVideo.load(.timeRange)
         let naturalSize = try await sourceVideo.load(.naturalSize)
         let transform = try await sourceVideo.load(.preferredTransform)
+        let duration = videoRange.duration
+        guard duration.seconds > 0.1 else { throw ComposeError.message("De opname is leeg.") }
 
         let composition = AVMutableComposition()
         let range = CMTimeRange(start: .zero, duration: duration)
         guard let videoTrack = composition.addMutableTrack(withMediaType: .video,
-                                                           preferredTrackID: kCMPersistentTrackID_Invalid) else { return nil }
-        try videoTrack.insertTimeRange(range, of: sourceVideo, at: .zero)
+                                                           preferredTrackID: kCMPersistentTrackID_Invalid) else {
+            throw ComposeError.message("Kon de video niet bewerken.")
+        }
+        try videoTrack.insertTimeRange(videoRange, of: sourceVideo, at: .zero)
         if let sourceAudio = try await asset.loadTracks(withMediaType: .audio).first,
            let audioTrack = composition.addMutableTrack(withMediaType: .audio, preferredTrackID: kCMPersistentTrackID_Invalid) {
-            try? audioTrack.insertTimeRange(range, of: sourceAudio, at: .zero)
+            let audioRange = try await sourceAudio.load(.timeRange)
+            let overlap = audioRange.intersection(videoRange)
+            if overlap.duration.seconds > 0 {
+                try? audioTrack.insertTimeRange(overlap, of: sourceAudio,
+                                                at: CMTimeSubtract(overlap.start, videoRange.start))
+            }
         }
+        let offset = videoRange.start.seconds
 
         // Rotatie uit de opname netjes toepassen.
         let rotated = CGRect(origin: .zero, size: naturalSize).applying(transform)
@@ -71,12 +96,12 @@ enum VideoOverlayComposer {
         parent.addSublayer(tag)
 
         for (index, event) in events.enumerated() {
-            let start = max(0, event.shownAt.timeIntervalSince(recordingStart))
-            let resultTime = event.resultAt.map { $0.timeIntervalSince(recordingStart) }
+            let start = max(0, event.shownAt.timeIntervalSince(recordingStart) - offset)
+            let resultTime = event.resultAt.map { $0.timeIntervalSince(recordingStart) - offset }
             let endWord: Double
             if let resultTime { endWord = resultTime + flashDuration }
-            else if index + 1 < events.count { endWord = events[index + 1].shownAt.timeIntervalSince(recordingStart) }
-            else { endWord = roundEnd.timeIntervalSince(recordingStart) }
+            else if index + 1 < events.count { endWord = events[index + 1].shownAt.timeIntervalSince(recordingStart) - offset }
+            else { endWord = roundEnd.timeIntervalSince(recordingStart) - offset }
             let end = min(total, endWord)
             guard end > start else { continue }
 
@@ -105,15 +130,40 @@ enum VideoOverlayComposer {
         videoComposition.instructions = [instruction]
         videoComposition.animationTool = AVVideoCompositionCoreAnimationTool(postProcessingAsVideoLayer: videoLayer, in: parent)
 
-        guard let export = AVAssetExportSession(asset: composition, presetName: AVAssetExportPresetHighestQuality) else { return nil }
-        let output = FileManager.default.temporaryDirectory.appendingPathComponent("charades-overlay-\(UUID().uuidString).mov")
+        guard let export = AVAssetExportSession(asset: composition, presetName: AVAssetExportPreset1280x720) else {
+            throw ComposeError.message("Exporteren niet mogelijk op dit toestel.")
+        }
+        let output = FileManager.default.temporaryDirectory.appendingPathComponent("charades-overlay-\(UUID().uuidString).mp4")
         export.outputURL = output
-        export.outputFileType = .mov
+        export.outputFileType = .mp4
+        export.shouldOptimizeForNetworkUse = true
         export.videoComposition = videoComposition
 
-        return await withCheckedContinuation { continuation in
+        // Voortgang doorgeven en een tijdslimiet van 2 minuten.
+        let started = Date()
+        let poller = Timer(timeInterval: 0.3, repeats: true) { timer in
+            progress(Double(export.progress))
+            if Date().timeIntervalSince(started) > 120 {
+                export.cancelExport()
+                timer.invalidate()
+            }
+            if export.status != .exporting && export.status != .waiting && export.status != .unknown {
+                timer.invalidate()
+            }
+        }
+        await MainActor.run { RunLoop.main.add(poller, forMode: .common) }
+
+        return try await withCheckedThrowingContinuation { continuation in
             export.exportAsynchronously {
-                continuation.resume(returning: export.status == .completed ? output : nil)
+                DispatchQueue.main.async { poller.invalidate() }
+                switch export.status {
+                case .completed:
+                    continuation.resume(returning: output)
+                case .cancelled:
+                    continuation.resume(throwing: ComposeError.message("Overlay duurde te lang."))
+                default:
+                    continuation.resume(throwing: export.error ?? ComposeError.message("Overlay mislukt."))
+                }
             }
         }
     }

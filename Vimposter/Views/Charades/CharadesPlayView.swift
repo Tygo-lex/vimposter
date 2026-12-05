@@ -17,6 +17,10 @@ struct CharadesPlayView: View {
     @State private var roundEnd: Date?
     @State private var videoURL: URL?
     @State private var composing = false
+    @State private var overlayProgress: Double = 0
+    @State private var overlayDone = false
+    @State private var overlayError: String?
+    @State private var roundToken = UUID()
     @State private var showVideo = false
     @State private var newBest = false
     private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
@@ -208,20 +212,7 @@ struct CharadesPlayView: View {
                             .foregroundStyle(Theme.orange)
                     }
                     Spacer(minLength: 6)
-                    if composing || (cameraEnabled && cameraState == .recording) {
-                        HStack(spacing: 8) {
-                            ProgressView().tint(.white)
-                            Text("Filmpje maken…").font(.system(size: 15, weight: .semibold))
-                        }
-                        .padding(.vertical, 8)
-                    } else if videoURL != nil {
-                        Button {
-                            showVideo = true
-                        } label: {
-                            Label("Bekijk filmpje", systemImage: "play.fill")
-                        }
-                        .buttonStyle(LightButtonStyle())
-                    }
+                    if cameraEnabled { videoStatus }
                     Button("Opnieuw") {
                         Haptics.medium()
                         resetRound()
@@ -260,6 +251,39 @@ struct CharadesPlayView: View {
             }
             .padding(20)
         }
+    }
+
+    @ViewBuilder
+    private var videoStatus: some View {
+        VStack(spacing: 6) {
+            if videoURL != nil {
+                Button {
+                    showVideo = true
+                } label: {
+                    Label("Bekijk filmpje", systemImage: "play.fill")
+                }
+                .buttonStyle(LightButtonStyle())
+            }
+            if cameraState == .recording {
+                HStack(spacing: 8) {
+                    ProgressView().tint(.white)
+                    Text("Opname afronden…")
+                }
+            } else if composing {
+                HStack(spacing: 8) {
+                    ProgressView(value: overlayProgress).tint(Theme.green).frame(width: 90)
+                    Text("Woorden toevoegen \(Int(overlayProgress * 100))%")
+                }
+            } else if let overlayError {
+                Text("Filmpje zonder woorden: \(overlayError)").foregroundStyle(Theme.orange)
+            } else if case .failed(let message) = cameraState {
+                Text(message).foregroundStyle(Theme.orange)
+            } else if overlayDone {
+                Text("Met woorden in beeld ✓").foregroundStyle(Theme.green)
+            }
+        }
+        .font(.system(size: 13, weight: .semibold))
+        .multilineTextAlignment(.center)
     }
 
     private var cameraStatusText: String {
@@ -336,21 +360,35 @@ struct CharadesPlayView: View {
     }
 
     private func makeVideo(from raw: URL) {
-        guard let start = recordingStart else {
-            videoURL = raw
-            return
-        }
+        // Het ruwe filmpje is meteen te bekijken; de woorden komen er daarna bij.
+        videoURL = raw
+        guard let start = recordingStart, !events.isEmpty else { return }
         composing = true
+        overlayProgress = 0
+        overlayError = nil
+        let token = roundToken
         VideoOverlayComposer.compose(source: raw, events: events, recordingStart: start,
-                                     roundEnd: roundEnd ?? Date(), categoryName: game.category.name) { url in
-            videoURL = url ?? raw
+                                     roundEnd: roundEnd ?? Date(), categoryName: game.category.name,
+                                     progress: { if token == roundToken { overlayProgress = $0 } }) { result in
+            guard token == roundToken else { return }
             composing = false
+            switch result {
+            case .success(let url):
+                videoURL = url
+                overlayDone = true
+            case .failure(let error):
+                overlayError = error.localizedDescription
+            }
         }
     }
 
     private func resetRound() {
         newBest = false
+        roundToken = UUID()
         videoURL = nil
+        composing = false
+        overlayDone = false
+        overlayError = nil
         events = []
         recordingStart = nil
         roundEnd = nil
