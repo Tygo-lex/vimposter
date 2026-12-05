@@ -315,7 +315,6 @@ private struct CountdownView: View {
 private struct DiscussionView: View {
     let match: ImposterMatch
     let onClose: () -> Void
-    @State private var remaining = 0
     @State private var running = true
     private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
 
@@ -366,14 +365,15 @@ private struct DiscussionView: View {
             }
             .buttonStyle(BigButtonStyle())
         }
-        .onAppear { remaining = match.config.duration }
         .onReceive(ticker) { _ in
             guard running, remaining > 0 else { return }
-            withAnimation { remaining -= 1 }
+            withAnimation { match.discussionRemaining -= 1 }
             if remaining <= 5 && remaining > 0 { Haptics.tap() }
             if remaining == 0 { Haptics.warning() }
         }
     }
+
+    private var remaining: Int { match.discussionRemaining }
 
     private var progress: CGFloat {
         guard match.config.duration > 0 else { return 0 }
@@ -386,6 +386,10 @@ private struct DiscussionView: View {
 private struct VotingView: View {
     let match: ImposterMatch
     let onClose: () -> Void
+    @State private var selected: String?
+    private var selectedName: String? {
+        match.alivePlayers.first { $0.id == selected }?.name
+    }
     private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
 
     var body: some View {
@@ -399,9 +403,10 @@ private struct VotingView: View {
             ScrollView {
                 LazyVGrid(columns: columns, spacing: 12) {
                     ForEach(match.alivePlayers) { player in
+                        let isSelected = selected == player.id
                         Button {
-                            Haptics.heavy()
-                            match.castVote(player.id)
+                            Haptics.tap()
+                            selected = isSelected ? nil : player.id
                         } label: {
                             VStack(spacing: 10) {
                                 PlayerAvatar(player: player.player, size: 56)
@@ -413,17 +418,40 @@ private struct VotingView: View {
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 20)
                             .padding(.horizontal, 12)
-                            .background(Color.white.opacity(0.1), in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                            .background(Color.white.opacity(isSelected ? 0.26 : 0.1),
+                                        in: RoundedRectangle(cornerRadius: 18, style: .continuous))
                             .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
-                                .stroke(Color.white.opacity(0.28), lineWidth: 2))
+                                .stroke(isSelected ? Theme.green : Color.white.opacity(0.28), lineWidth: isSelected ? 4 : 2))
+                            .overlay(alignment: .topTrailing) {
+                                if isSelected {
+                                    Image(systemName: "checkmark")
+                                        .font(.system(size: 13, weight: .heavy))
+                                        .foregroundStyle(Theme.greenDark)
+                                        .frame(width: 26, height: 26)
+                                        .background(Theme.green, in: Circle())
+                                        .padding(8)
+                                }
+                            }
+                            .scaleEffect(isSelected ? 1.03 : 1)
+                            .animation(.spring(response: 0.25, dampingFraction: 0.7), value: isSelected)
                         }
                         .buttonStyle(PressableStyle())
                     }
                 }
             }
         } foot: {
-            Button("Terug naar de discussie") { match.screen = .discussion }
-                .buttonStyle(LightButtonStyle())
+            VStack(spacing: 10) {
+                Button(selectedName.map { "Stem op \($0)" } ?? "Kies een speler") {
+                    guard let selected else { return }
+                    Haptics.heavy()
+                    match.castVote(selected)
+                }
+                .buttonStyle(BigButtonStyle())
+                .disabled(selected == nil)
+                .opacity(selected == nil ? 0.5 : 1)
+                Button("Terug naar de discussie") { match.screen = .discussion }
+                    .buttonStyle(LightButtonStyle())
+            }
         }
     }
 }

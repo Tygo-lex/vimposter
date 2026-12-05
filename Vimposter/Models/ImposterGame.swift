@@ -188,6 +188,8 @@ final class ImposterMatch {
     private(set) var lastResult: RoundResult?
     private(set) var finished = false
     var screen: ImposterScreen = .reveal
+    /// Resterende discussietijd; loopt door als je vanuit stemmen teruggaat.
+    var discussionRemaining = 0
 
     init(config: ImposterConfig, players: [Player]) {
         self.config = config
@@ -210,6 +212,7 @@ final class ImposterMatch {
     // MARK: Ronde opzetten
 
     func startRound() {
+        discussionRemaining = config.duration
         var imposters = config.numImposters
         var mrWhites = config.mode == .klassiek ? 0 : config.numMrWhite
         let maxSpecials = max(1, (players.count - 1) / 2)
@@ -285,6 +288,7 @@ final class ImposterMatch {
     /// Na het resultaatscherm.
     func continueAfterResult() {
         if case .continueGame = lastResult {
+            discussionRemaining = config.duration
             screen = .discussion
         } else if config.useRounds {
             screen = .leaderboard
