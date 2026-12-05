@@ -118,12 +118,12 @@ private struct RevealHatchView: View {
     let match: ImposterMatch
     let onClose: () -> Void
 
-    private let restFraction: CGFloat = 0.74
+    /// Hoogste stand van het luik (bij omhoog schuiven); het woord staat daar net onder.
     private let minFraction: CGFloat = 0.38
-    private let revealFraction: CGFloat = 0.56
+    /// Ruimte onder het luik in rust voor "Doorgeven aan de volgende speler" en de knop.
+    private let footerSpace: CGFloat = 128
 
-    @State private var fraction: CGFloat = 0.74
-    @State private var dragStart: CGFloat?
+    @State private var dragOffset: CGFloat = 0
     @State private var seen = false
 
     private var player: RoundPlayer { match.currentRevealPlayer }
@@ -131,6 +131,9 @@ private struct RevealHatchView: View {
     var body: some View {
         GeometryReader { geo in
             let fullHeight = geo.size.height + geo.safeAreaInsets.top + geo.safeAreaInsets.bottom
+            let minHeight = fullHeight * minFraction
+            let restHeight = max(minHeight + 120, fullHeight - geo.safeAreaInsets.bottom - footerSpace)
+            let height = min(restHeight, max(minHeight, restHeight + dragOffset))
             ZStack(alignment: .top) {
                 Theme.bg
 
@@ -138,25 +141,23 @@ private struct RevealHatchView: View {
                 roleView
                     .padding(.top, fullHeight * minFraction + 24)
                     .padding(.horizontal, 20)
-                    .opacity(fraction < 0.72 ? 1 : 0)
+                    .opacity(height < restHeight - 30 ? 1 : 0)
 
                 // Het luik
                 hatch(topInset: geo.safeAreaInsets.top)
-                    .frame(height: fullHeight * fraction)
+                    .frame(height: height)
                     .gesture(
                         DragGesture(minimumDistance: 0)
                             .onChanged { value in
-                                if dragStart == nil { dragStart = fraction }
-                                let delta = value.translation.height / fullHeight
-                                fraction = min(restFraction, max(minFraction, (dragStart ?? restFraction) + delta))
-                                if fraction <= revealFraction && !seen {
+                                dragOffset = min(0, value.translation.height)
+                                let current = max(minHeight, restHeight + dragOffset)
+                                if current <= (restHeight + minHeight) / 2 && !seen {
                                     seen = true
                                     Haptics.heavy()
                                 }
                             }
                             .onEnded { _ in
-                                dragStart = nil
-                                withAnimation(.spring(response: 0.4, dampingFraction: 0.6)) { fraction = restFraction }
+                                withAnimation(.spring(response: 0.4, dampingFraction: 0.6)) { dragOffset = 0 }
                             }
                     )
 
