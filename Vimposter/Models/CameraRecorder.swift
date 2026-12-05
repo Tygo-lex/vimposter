@@ -74,12 +74,26 @@ final class CameraRecorder: NSObject, AVCaptureFileOutputRecordingDelegate {
         configured = true
     }
 
-    func start() {
+    /// Rotatiehoek voor de opname op basis van de schermstand (moet op de main thread).
+    static func rotationAngle(for orientation: UIInterfaceOrientation) -> CGFloat {
+        switch orientation {
+        case .landscapeRight: return 0
+        case .landscapeLeft: return 180
+        case .portraitUpsideDown: return 270
+        default: return 90
+        }
+    }
+
+    /// Start de opname. Geef de huidige schermstand mee zodat het filmpje dezelfde kant op staat.
+    func start(interfaceOrientation: UIInterfaceOrientation) {
+        let wanted = Self.rotationAngle(for: interfaceOrientation)
         queue.async { [weak self] in
             guard let self, self.configured, !self.output.isRecording else { return }
             if let connection = self.output.connection(with: .video) {
-                if let angle = self.rotationCoordinator?.videoRotationAngleForHorizonLevelCapture,
-                   connection.isVideoRotationAngleSupported(angle) {
+                if connection.isVideoRotationAngleSupported(wanted) {
+                    connection.videoRotationAngle = wanted
+                } else if let angle = self.rotationCoordinator?.videoRotationAngleForHorizonLevelCapture,
+                          connection.isVideoRotationAngleSupported(angle) {
                     connection.videoRotationAngle = angle
                 }
                 if connection.isVideoMirroringSupported {

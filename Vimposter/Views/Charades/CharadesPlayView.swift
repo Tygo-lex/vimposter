@@ -312,7 +312,10 @@ struct CharadesPlayView: View {
             } else {
                 game.phase = .playing
                 events = [WordEvent(word: game.current, shownAt: Date())]
-                if cameraEnabled { recorder.start() }
+                if cameraEnabled {
+                    let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene
+                    recorder.start(interfaceOrientation: scene?.interfaceOrientation ?? .landscapeRight)
+                }
                 Haptics.heavy()
                 AudioServicesPlaySystemSound(1113)
             }
