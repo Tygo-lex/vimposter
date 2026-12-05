@@ -54,7 +54,14 @@ Elke push bouwt de app op een macOS-runner:
 - een simulator-build (`Vimposter-simulator-app`)
 - een unsigned IPA (`Vimposter-unsigned-ipa`)
 
-Beide staan als artifact bij de workflow-run. Een tag `v*` (bijv. `v1.0.0`) maakt automatisch een GitHub Release met deze bestanden.
+Beide staan als artifact bij de workflow-run.
+
+Een GitHub Release maken kan op twee manieren:
+
+- Actions → *Build iOS* → *Run workflow*, vul bij *release_version* een versie in (bijv. `v1.0.0`)
+- of push een tag: `git tag v1.0.0 && git push origin v1.0.0`
+
+De release krijgt de IPA en de simulator-build als bijlage.
 
 De IPA is niet ondertekend. Installeren op een toestel kan via sideloading (bijv. AltStore of Sideloadly) met je eigen Apple ID.
 
