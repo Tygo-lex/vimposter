@@ -102,11 +102,12 @@ final class CameraRecorder: NSObject, AVCaptureVideoDataOutputSampleBufferDelega
         configured = true
     }
 
-    /// Rotatiehoek op basis van de schermstand (bij Charades altijd liggend).
+    /// Rotatiehoek voor de voorcamera op basis van de schermstand (bij Charades altijd liggend).
+    /// Liggend is dit precies omgekeerd aan de achtercamera; met 0 voor landscapeRight stond het filmpje op zijn kop.
     static func rotationAngle(for orientation: UIInterfaceOrientation) -> CGFloat {
         switch orientation {
-        case .landscapeRight: return 0
-        case .landscapeLeft: return 180
+        case .landscapeRight: return 180
+        case .landscapeLeft: return 0
         case .portraitUpsideDown: return 270
         default: return 90
         }
