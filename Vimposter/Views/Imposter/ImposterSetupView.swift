@@ -375,16 +375,16 @@ private struct PlayersPanel: View {
             .padding(.bottom, 6)
 
             List {
-                ForEach($settings.players) { $player in
+                ForEach(settings.players) { player in
                     HStack(spacing: 12) {
                         PlayerAvatar(player: player, size: 36)
-                        TextField("Naam", text: $player.name)
+                        TextField("Naam", text: nameBinding(for: player.id))
                             .font(.system(size: 17))
                             .textInputAutocapitalization(.words)
                             .autocorrectionDisabled()
                         Button {
                             Haptics.tap()
-                            withAnimation { settings.players.removeAll { $0.id == player.id } }
+                            remove(player.id)
                         } label: {
                             Image(systemName: "xmark")
                                 .font(.system(size: 15, weight: .bold))
@@ -441,6 +441,25 @@ private struct PlayersPanel: View {
             }
             .buttonStyle(SecondaryButtonStyle())
         }
+    }
+
+    /// Binding op id in plaats van op positie: een positie-binding crasht als er een speler verdwijnt.
+    private func nameBinding(for id: String) -> Binding<String> {
+        Binding(
+            get: { settings.players.first { $0.id == id }?.name ?? "" },
+            set: { name in
+                if let index = settings.players.firstIndex(where: { $0.id == id }) {
+                    settings.players[index].name = name
+                }
+            }
+        )
+    }
+
+    private func remove(_ id: String) {
+        guard settings.players.count > 3 else { return }
+        addFocused = false
+        withAnimation { settings.players.removeAll { $0.id == id } }
+        settings.clamp()
     }
 
     private func add() {
