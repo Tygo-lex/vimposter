@@ -22,7 +22,7 @@
    },
    {
     "word": "Wasmachine",
-    "hint": "Wasgoed"
+    "hint": "Kleding"
    },
    {
     "word": "Stofzuiger",
@@ -290,7 +290,7 @@
    },
    {
     "word": "Broodrooster",
-    "hint": "Geroosterd brood"
+    "hint": "Toastje"
    },
    {
     "word": "Waterkoker",
@@ -306,7 +306,7 @@
    },
    {
     "word": "Wasdroger",
-    "hint": "Wasdag"
+    "hint": "Droogtrommel"
    },
    {
     "word": "Naaimachine",
@@ -393,12 +393,8 @@
     "hint": "Slaaphoek"
    },
    {
-    "word": "Sokkenla",
-    "hint": "Ochtendhaast"
-   },
-   {
     "word": "Wasmand",
-    "hint": "Wasberg"
+    "hint": "Vuile kleding"
    },
    {
     "word": "Stopcontact",
@@ -482,7 +478,7 @@
    },
    {
     "word": "Wasmiddel",
-    "hint": "Witte was"
+    "hint": "Vlekken"
    },
    {
     "word": "Wasverzachter",
@@ -542,7 +538,7 @@
    },
    {
     "word": "Deksel",
-    "hint": "Kookpot"
+    "hint": "Pannenlid"
    },
    {
     "word": "Vleesthermometer",
@@ -610,7 +606,7 @@
    },
    {
     "word": "Wijnglas",
-    "hint": "Rode wijn"
+    "hint": "Stengel"
    },
    {
     "word": "Kurkentrekker",
@@ -666,7 +662,7 @@
    },
    {
     "word": "Lippenbalsem",
-    "hint": "Droge lippen"
+    "hint": "Zalf"
    },
    {
     "word": "Bodylotion",
@@ -925,10 +921,6 @@
     "hint": "Deurpost"
    },
    {
-    "word": "Huissleutel",
-    "hint": "Thuiskomst"
-   },
-   {
     "word": "Voordeur",
     "hint": "Entree"
    },
@@ -1169,10 +1161,6 @@
     "hint": "Storm"
    },
    {
-    "word": "Wollen muts",
-    "hint": "Vrieskou"
-   },
-   {
     "word": "Dikke sokken",
     "hint": "Wintervoeten"
    },
@@ -1249,10 +1237,6 @@
     "hint": "Aanbieding"
    },
    {
-    "word": "Spaarpunten",
-    "hint": "Klantenkaart"
-   },
-   {
     "word": "Draagtas",
     "hint": "Winkelcentrum"
    },
@@ -1282,7 +1266,7 @@
    },
    {
     "word": "Beschuit",
-    "hint": "Hagelslag"
+    "hint": "Ochtendbeleg"
    },
    {
     "word": "Hagelslag",
@@ -1362,7 +1346,7 @@
    },
    {
     "word": "Luchtbevochtiger",
-    "hint": "Droge lucht"
+    "hint": "Vochtigheid"
    },
    {
     "word": "Kookwekker",
@@ -1573,10 +1557,6 @@
     "hint": "EHBO"
    },
    {
-    "word": "Pleisterstrip",
-    "hint": "Schaafwond"
-   },
-   {
     "word": "Elastische windel",
     "hint": "Verstuiking"
    },
@@ -1677,10 +1657,6 @@
     "hint": "Apotheek"
    },
    {
-    "word": "Blaadje",
-    "hint": "Stempelkaart"
-   },
-   {
     "word": "Zonnepaneel",
     "hint": "Dak"
    },
@@ -1706,7 +1682,7 @@
    },
    {
     "word": "Stekker",
-    "hint": "Verlengsnoer"
+    "hint": "Stroomdraad"
    },
    {
     "word": "Verlengsnoer",
@@ -1913,10 +1889,6 @@
     "hint": "Maalmolen"
    },
    {
-    "word": "Kopje koffie",
-    "hint": "Ochtendritueel"
-   },
-   {
     "word": "Boodschappentas",
     "hint": "Schouder"
    },
@@ -1931,10 +1903,6 @@
    {
     "word": "Ijsje",
     "hint": "Stokje"
-   },
-   {
-    "word": "Ijsbak",
-    "hint": "Vriezer"
    },
    {
     "word": "Vriezer",
@@ -2142,7 +2110,7 @@
    },
    {
     "word": "Papiercontainer",
-    "hint": "Oud papier"
+    "hint": "Blauwe bak"
    },
    {
     "word": "Statiegeldfles",
@@ -2195,10 +2163,6 @@
    {
     "word": "Ontvetter",
     "hint": "Keukenkast"
-   },
-   {
-    "word": "Ontkalker",
-    "hint": "Waterkoker"
    },
    {
     "word": "Stoomreiniger",
@@ -2299,10 +2263,6 @@
    {
     "word": "Brievenlijst",
     "hint": "Vakantiestop"
-   },
-   {
-    "word": "Huisbezoek",
-    "hint": "Koffie"
    },
    {
     "word": "Hondenriem",
@@ -2441,10 +2401,6 @@
     "hint": "Kozijn"
    },
    {
-    "word": "Stofdoekje",
-    "hint": "Lijst"
-   },
-   {
     "word": "Stoelkussen",
     "hint": "Eetkamer"
    },
@@ -2469,10 +2425,6 @@
     "hint": "Kleuter"
    },
    {
-    "word": "Bureaustoel",
-    "hint": "Draaiend"
-   },
-   {
     "word": "Eetkamertafel",
     "hint": "Verlengbaar"
    },
@@ -2483,14 +2435,6 @@
    {
     "word": "Kruidenrek",
     "hint": "Keuken"
-   },
-   {
-    "word": "Ijskast",
-    "hint": "Ouderwets"
-   },
-   {
-    "word": "Diepvriezer",
-    "hint": "Ijsjes"
    },
    {
     "word": "Oven",
@@ -2549,10 +2493,6 @@
     "hint": "Sauna"
    },
    {
-    "word": "Toiletrol",
-    "hint": "Rolletje"
-   },
-   {
     "word": "Vochtige doekjes",
     "hint": "Baby"
    },
@@ -2563,10 +2503,6 @@
    {
     "word": "Tampon",
     "hint": "Maandelijks"
-   },
-   {
-    "word": "Scheermesje",
-    "hint": "Bijsnijden"
    },
    {
     "word": "Tandenstoker",
@@ -2643,10 +2579,6 @@
    {
     "word": "Nachtcrème",
     "hint": "Slaap"
-   },
-   {
-    "word": "Zonnebrand",
-    "hint": "Verbranden"
    },
    {
     "word": "Aftersun",
@@ -2874,10 +2806,6 @@
    {
     "word": "Einstein",
     "hint": "Natuurkundige"
-   },
-   {
-    "word": "Napoleon",
-    "hint": "Veldheer"
    },
    {
     "word": "Beethoven",
@@ -4892,10 +4820,6 @@
     "hint": "Pedagogiek"
    },
    {
-    "word": "Tiziaan",
-    "hint": "Venetië"
-   },
-   {
     "word": "Albrecht Dürer",
     "hint": "Nürnberg"
    },
@@ -5696,7 +5620,7 @@
    },
    {
     "word": "Studio Ghibli",
-    "hint": "Filmstudio"
+    "hint": "Miyazaki-films"
    },
    {
     "word": "Cosplay",
@@ -5829,10 +5753,6 @@
    {
     "word": "Nendoroid",
     "hint": "Speelfiguur"
-   },
-   {
-    "word": "Filler-arc",
-    "hint": "Uitstapje"
    },
    {
     "word": "Kitsune",
@@ -5983,10 +5903,6 @@
     "hint": "Alledaags genre"
    },
    {
-    "word": "Mecha-anime",
-    "hint": "Robotoorlog"
-   },
-   {
     "word": "Seinen",
     "hint": "Volwassen genre"
    },
@@ -6000,7 +5916,7 @@
    },
    {
     "word": "Voice-actor",
-    "hint": "Stemacteur"
+    "hint": "Synchroonspreker"
    },
    {
     "word": "Fandub",
@@ -6008,7 +5924,7 @@
    },
    {
     "word": "Light novel",
-    "hint": "Boekvoorloper"
+    "hint": "Japanse roman"
    },
    {
     "word": "Mangaka",
@@ -6029,14 +5945,6 @@
    {
     "word": "Bento-lunchbox",
     "hint": "Schoolpauze"
-   },
-   {
-    "word": "Sensei-figuur",
-    "hint": "Autoriteit"
-   },
-   {
-    "word": "Filler-seizoen",
-    "hint": "Vertraging"
    },
    {
     "word": "Recap-aflevering",
@@ -6296,7 +6204,7 @@
    },
    {
     "word": "Leorio",
-    "hint": "Dokter-droom"
+    "hint": "Medische ambitie"
    },
    {
     "word": "Netero",
@@ -6436,7 +6344,7 @@
    },
    {
     "word": "Conan Edogawa",
-    "hint": "Klein detective"
+    "hint": "Jonge speurder"
    },
    {
     "word": "Ran Mori",
@@ -6584,7 +6492,7 @@
    },
    {
     "word": "Ami Mizuno",
-    "hint": "Slim meisje"
+    "hint": "Studieus meisje"
    },
    {
     "word": "Makoto Kino",
@@ -6676,7 +6584,7 @@
    },
    {
     "word": "Seiyuu",
-    "hint": "Stemacteur"
+    "hint": "Japanse synchronisatie"
    },
    {
     "word": "Romaji",
@@ -6780,7 +6688,7 @@
    },
    {
     "word": "Hollow",
-    "hint": "Ziel-monster"
+    "hint": "Zielenvreter"
    },
    {
     "word": "Tanuki",
@@ -6815,10 +6723,6 @@
     "hint": "Meesterloze"
    },
    {
-    "word": "Ninja-ster",
-    "hint": "Wurpwapen"
-   },
-   {
     "word": "Tachi",
     "hint": "Lang zwaard"
    },
@@ -6832,7 +6736,7 @@
    },
    {
     "word": "Shuriken",
-    "hint": "Werpster"
+    "hint": "Werpwapen"
    },
    {
     "word": "Nani",
@@ -6868,7 +6772,7 @@
    },
    {
     "word": "Battle shonen",
-    "hint": "Gevechtsreeks"
+    "hint": "Strijdverhaal"
    },
    {
     "word": "Cliffhanger",
@@ -6940,7 +6844,7 @@
    },
    {
     "word": "Fanart",
-    "hint": "Fanmatig werk"
+    "hint": "Amateurillustratie"
    },
    {
     "word": "Hikikomori",
@@ -7748,7 +7652,7 @@
    },
    {
     "word": "Pom Poko",
-    "hint": "Wasberen"
+    "hint": "Gestaltewisselaars"
    },
    {
     "word": "Millennium Actress",
@@ -7764,7 +7668,7 @@
    },
    {
     "word": "Ninja Scroll",
-    "hint": "Ninjastrijd"
+    "hint": "Geheimschrift"
    },
    {
     "word": "Metropolis",
@@ -8659,7 +8563,7 @@
    },
    {
     "word": "Rabobank",
-    "hint": "Coöperatieve bank"
+    "hint": "Coöperatief geldhuis"
    },
    {
     "word": "ABN AMRO",
@@ -9119,7 +9023,7 @@
    },
    {
     "word": "Ben & Jerry's",
-    "hint": "Ijsvlaggen"
+    "hint": "Amerikaans ijs"
    },
    {
     "word": "Magnum",
@@ -9459,7 +9363,7 @@
    },
    {
     "word": "Snapchat",
-    "hint": "Spookachtig"
+    "hint": "Verdwijnfoto's"
    },
    {
     "word": "Pinterest",
@@ -9471,7 +9375,7 @@
    },
    {
     "word": "Reddit",
-    "hint": "Alien"
+    "hint": "Discussieforum"
    },
    {
     "word": "Tumblr",
@@ -9599,7 +9503,7 @@
    },
    {
     "word": "Telenet",
-    "hint": "Kabelaar"
+    "hint": "Belgische kabel"
    },
    {
     "word": "Proximus",
@@ -9651,7 +9555,7 @@
    },
    {
     "word": "FedEx",
-    "hint": "Overnight"
+    "hint": "Nachtlevering"
    },
    {
     "word": "Transavia",
@@ -9899,7 +9803,7 @@
    },
    {
     "word": "Friesland",
-    "hint": "Friese koeien"
+    "hint": "Zuivelcoöperatie"
    },
    {
     "word": "Campina",
@@ -10922,10 +10826,6 @@
     "hint": "Reisgidsen"
    },
    {
-    "word": "Michelin Gids",
-    "hint": "Sterrenrestaurants"
-   },
-   {
     "word": "Warner Bros.",
     "hint": "Filmstudio"
    },
@@ -11043,10 +10943,6 @@
    },
    {
     "word": "Prime Video",
-    "hint": "Streamingdienst"
-   },
-   {
-    "word": "Apple TV",
     "hint": "Streamingdienst"
    }
   ]
@@ -11314,7 +11210,7 @@
    },
    {
     "word": "Galblaas",
-    "hint": "Galvocht"
+    "hint": "Opslagorgaan"
    },
    {
     "word": "Schildklier",
@@ -11645,10 +11541,6 @@
     "hint": "Balans"
    },
    {
-    "word": "Grote hersenen",
-    "hint": "Denken"
-   },
-   {
     "word": "Hypothalamus",
     "hint": "Temperatuur"
    },
@@ -11669,20 +11561,12 @@
     "hint": "Pompt bloed"
    },
    {
-    "word": "Hartslag",
-    "hint": "Ritme"
-   },
-   {
     "word": "Kransslagader",
     "hint": "Infarct"
    },
    {
     "word": "Longblaasje",
     "hint": "Ademen"
-   },
-   {
-    "word": "Luchtblaasjes",
-    "hint": "Zuurstofwisseling"
    },
    {
     "word": "Bronchiën",
@@ -11725,10 +11609,6 @@
     "hint": "Stolling"
    },
    {
-    "word": "Bloedvat",
-    "hint": "Stroom"
-   },
-   {
     "word": "Haarvaatje",
     "hint": "Dun"
    },
@@ -11743,10 +11623,6 @@
    {
     "word": "Heupbeen",
     "hint": "Bekken"
-   },
-   {
-    "word": "Bekken",
-    "hint": "Heup"
    },
    {
     "word": "Schedel",
@@ -12141,10 +12017,6 @@
     "hint": "Voetboog"
    },
    {
-    "word": "Oorstukje",
-    "hint": "Accessoire"
-   },
-   {
     "word": "Oordopjes",
     "hint": "Lawaai"
    },
@@ -12178,11 +12050,7 @@
    },
    {
     "word": "Kroon",
-    "hint": "Vorstin"
-   },
-   {
-    "word": "Kunstgebit",
-    "hint": "Glimlach"
+    "hint": "Tandbescherming"
    },
    {
     "word": "Beugel",
@@ -12190,7 +12058,7 @@
    },
    {
     "word": "Kiesbeugel",
-    "hint": "Stilstand"
+    "hint": "Tandheelkunde"
    },
    {
     "word": "Wortelkanaal",
@@ -12251,10 +12119,6 @@
    {
     "word": "Anemie",
     "hint": "Ijzer"
-   },
-   {
-    "word": "Bloedarmoede",
-    "hint": "Moeheid"
    },
    {
     "word": "Ijzertekort",
@@ -12405,10 +12269,6 @@
     "hint": "Geluid"
    },
    {
-    "word": "Spirogram",
-    "hint": "Ademhaling"
-   },
-   {
     "word": "Bloedgroep",
     "hint": "Letters"
    },
@@ -12465,38 +12325,6 @@
     "hint": "Sortering"
    },
    {
-    "word": "Wachtlijst",
-    "hint": "Geduld"
-   },
-   {
-    "word": "Doktersbezoek",
-    "hint": "Afspraak"
-   },
-   {
-    "word": "Recept",
-    "hint": "Papier"
-   },
-   {
-    "word": "Doktersbrief",
-    "hint": "Verwijzing"
-   },
-   {
-    "word": "Ziekteverlof",
-    "hint": "Thuis"
-   },
-   {
-    "word": "Arbo-arts",
-    "hint": "Werk"
-   },
-   {
-    "word": "Herstelplan",
-    "hint": "Stappen"
-   },
-   {
-    "word": "Hersteltijd",
-    "hint": "Geduld"
-   },
-   {
     "word": "Bewegingsbeperking",
     "hint": "Stijf"
    },
@@ -12505,48 +12333,12 @@
     "hint": "Plotseling"
    },
    {
-    "word": "Krampen",
-    "hint": "Nacht"
-   },
-   {
     "word": "Verlamming",
     "hint": "Bewegen"
    },
    {
-    "word": "Duizendblad",
-    "hint": "Thee"
-   },
-   {
-    "word": "Kamille",
-    "hint": "Bloem"
-   },
-   {
-    "word": "Valeriaan",
-    "hint": "Wortel"
-   },
-   {
-    "word": "Lavendel",
-    "hint": "Paars"
-   },
-   {
-    "word": "Kruidenthee",
-    "hint": "Brouwsel"
-   },
-   {
     "word": "Gemberthee",
     "hint": "Misselijk"
-   },
-   {
-    "word": "Honing",
-    "hint": "Bijen"
-   },
-   {
-    "word": "Propolis",
-    "hint": "Kit"
-   },
-   {
-    "word": "Zoethout",
-    "hint": "Keel"
    },
    {
     "word": "Eucalyptus",
@@ -12555,10 +12347,6 @@
    {
     "word": "Mentholpastille",
     "hint": "Verkoeling"
-   },
-   {
-    "word": "Rustgevend",
-    "hint": "Kalm"
    },
    {
     "word": "Mindfulness",
@@ -12573,10 +12361,6 @@
     "hint": "Aandacht"
    },
    {
-    "word": "Dagboek",
-    "hint": "Gevoelens"
-   },
-   {
     "word": "Slaapritueel",
     "hint": "Avond"
    },
@@ -12585,40 +12369,16 @@
     "hint": "Vermoeidheid"
    },
    {
-    "word": "Wekkertijd",
-    "hint": "Opstaan"
-   },
-   {
     "word": "Jetlag",
     "hint": "Reizen"
-   },
-   {
-    "word": "Nachtdienst",
-    "hint": "Ritme"
-   },
-   {
-    "word": "Ploegendienst",
-    "hint": "Wisselend"
-   },
-   {
-    "word": "Overwerk",
-    "hint": "Uren"
    },
    {
     "word": "Gezondheidscheck",
     "hint": "Jaarlijks"
    },
    {
-    "word": "Bloedplasma",
-    "hint": "Vloeistof"
-   },
-   {
     "word": "Kloppend hart",
     "hint": "Pulsen"
-   },
-   {
-    "word": "Hartritme",
-    "hint": "Metronoom"
    },
    {
     "word": "Polsslag",
@@ -12655,10 +12415,6 @@
    {
     "word": "Bindweefsel",
     "hint": "Steun"
-   },
-   {
-    "word": "Zenuwbanen",
-    "hint": "Impulsen"
    },
    {
     "word": "Hormoonspiegel",
@@ -12769,10 +12525,6 @@
     "hint": "Hakpijn"
    },
    {
-    "word": "Plantaire fasciitis",
-    "hint": "Voetzool"
-   },
-   {
     "word": "Hallux valgus",
     "hint": "Grote teen"
    },
@@ -12782,7 +12534,7 @@
    },
    {
     "word": "Holvoet",
-    "hint": "Stevig"
+    "hint": "Voetgewelf"
    },
    {
     "word": "Kromme rug",
@@ -12821,14 +12573,6 @@
     "hint": "Evenwichtsorgaan"
    },
    {
-    "word": "Duizelig",
-    "hint": "Draaien"
-   },
-   {
-    "word": "Vertigo",
-    "hint": "Vallen"
-   },
-   {
     "word": "Oogdruk",
     "hint": "Glaucoom"
    },
@@ -12855,10 +12599,6 @@
    {
     "word": "Kijkstoornis",
     "hint": "Dubbelzien"
-   },
-   {
-    "word": "Dubbelzien",
-    "hint": "Schuin"
    },
    {
     "word": "Strabisme",
@@ -12973,10 +12713,6 @@
     "hint": "Kuiten"
    },
    {
-    "word": "Spataderen",
-    "hint": "Compressie"
-   },
-   {
     "word": "Vochtophoping",
     "hint": "Enkels"
    },
@@ -13011,10 +12747,6 @@
    {
     "word": "Warmtekramp",
     "hint": "Zweten"
-   },
-   {
-    "word": "Hittegolf",
-    "hint": "Zomer"
    },
    {
     "word": "Uitdroging",
@@ -13071,10 +12803,6 @@
    {
     "word": "Obstipatie",
     "hint": "Stilstand"
-   },
-   {
-    "word": "Verstopping",
-    "hint": "Traag"
    },
    {
     "word": "Prikkelbare darm",
@@ -13213,10 +12941,6 @@
     "hint": "Pruik"
    },
    {
-    "word": "Pruik",
-    "hint": "Kapper"
-   },
-   {
     "word": "Haarverlenging",
     "hint": "Lengte"
    },
@@ -13289,20 +13013,8 @@
     "hint": "Praten"
    },
    {
-    "word": "Zorgverzekering",
-    "hint": "Premie"
-   },
-   {
-    "word": "Eigen risico",
-    "hint": "Rekening"
-   },
-   {
     "word": "Huisartsenpost",
     "hint": "Avond"
-   },
-   {
-    "word": "Wachtnummer",
-    "hint": "Balie"
    },
    {
     "word": "Triageverpleegkundige",
@@ -13393,14 +13105,6 @@
     "hint": "Schouders"
    },
    {
-    "word": "Bureaustoel",
-    "hint": "Ergonomie"
-   },
-   {
-    "word": "Staand bureau",
-    "hint": "Kantoor"
-   },
-   {
     "word": "Muisarm",
     "hint": "Computer"
    },
@@ -13437,28 +13141,12 @@
     "hint": "Gevoelloos"
    },
    {
-    "word": "Spuitje",
-    "hint": "Injectie"
-   },
-   {
-    "word": "Vaccinatie",
-    "hint": "Prik"
-   },
-   {
     "word": "Booster",
     "hint": "Herhaling"
    },
    {
     "word": "Vaccinatiekaart",
     "hint": "Dossier"
-   },
-   {
-    "word": "Patiëntendossier",
-    "hint": "Map"
-   },
-   {
-    "word": "Medische geschiedenis",
-    "hint": "Verleden"
    },
    {
     "word": "Familieziekte",
@@ -13517,24 +13205,8 @@
     "hint": "Machine"
    },
    {
-    "word": "Hoofdbedekking",
-    "hint": "Kaal"
-   },
-   {
     "word": "Kaalhoofd",
     "hint": "Glad"
-   },
-   {
-    "word": "Ziekenbezoek",
-    "hint": "Bloemen"
-   },
-   {
-    "word": "Beterschapskaart",
-    "hint": "Klaver"
-   },
-   {
-    "word": "Bloemen",
-    "hint": "Vaas"
    },
    {
     "word": "Kraambed",
@@ -13551,10 +13223,6 @@
    {
     "word": "Keizersnede",
     "hint": "Operatie"
-   },
-   {
-    "word": "Ruggenprikje",
-    "hint": "Verdoving"
    },
    {
     "word": "Ontsluiting",
@@ -13665,10 +13333,6 @@
     "hint": "Kam"
    },
    {
-    "word": "Wratten",
-    "hint": "Virus"
-   },
-   {
     "word": "Voetschimmel",
     "hint": "Zwembad"
    },
@@ -13691,10 +13355,6 @@
    {
     "word": "Oogontsteking",
     "hint": "Roodheid"
-   },
-   {
-    "word": "Conjunctivitis",
-    "hint": "Roze oog"
    },
    {
     "word": "Kiespijn",
@@ -13775,14 +13435,6 @@
    {
     "word": "Fastingdag",
     "hint": "Overslaan"
-   },
-   {
-    "word": "Ramadan",
-    "hint": "Maand"
-   },
-   {
-    "word": "Ontbijtbord",
-    "hint": "Brood"
    },
    {
     "word": "Koolhydraatarm",
@@ -13869,10 +13521,6 @@
     "hint": "Wikkelen"
    },
    {
-    "word": "Steunkousen",
-    "hint": "Compressie"
-   },
-   {
     "word": "Tennisbandage",
     "hint": "Pols"
    },
@@ -13935,10 +13583,6 @@
    {
     "word": "Zuurstofmasker",
     "hint": "Ademen"
-   },
-   {
-    "word": "Bloeddrukband",
-    "hint": "Opblazen"
    }
   ]
  },
@@ -13984,14 +13628,6 @@
     "hint": "Verdriet"
    },
    {
-    "word": "Hypotheek",
-    "hint": "Huis"
-   },
-   {
-    "word": "Belastingaangifte",
-    "hint": "Formulieren"
-   },
-   {
     "word": "Blind date",
     "hint": "Zenuwen"
    },
@@ -14012,16 +13648,8 @@
     "hint": "Bescherming"
    },
    {
-    "word": "Wellnesscentrum",
-    "hint": "Ontspanning"
-   },
-   {
     "word": "Datingapp",
     "hint": "Swipen"
-   },
-   {
-    "word": "Alimentatie",
-    "hint": "Maandelijks"
    },
    {
     "word": "Midlifecrisis",
@@ -14060,32 +13688,8 @@
     "hint": "Rollenspel"
    },
    {
-    "word": "Escortdame",
-    "hint": "Nachtwerk"
-   },
-   {
-    "word": "Rosse buurt",
-    "hint": "Neonlichten"
-   },
-   {
-    "word": "Wietjoint",
-    "hint": "Chillen"
-   },
-   {
-    "word": "Whiskyglas",
-    "hint": "Barmeubel"
-   },
-   {
     "word": "Slippertje",
     "hint": "Stiekem"
-   },
-   {
-    "word": "Datingprofiel",
-    "hint": "Indruk"
-   },
-   {
-    "word": "Rokerskamer",
-    "hint": "Herenclub"
    },
    {
     "word": "Pokerspel",
@@ -14093,19 +13697,7 @@
    },
    {
     "word": "Gokverslaving",
-    "hint": "Verslaving"
-   },
-   {
-    "word": "Erfeniskwestie",
-    "hint": "Testament"
-   },
-   {
-    "word": "Villa in de zon",
-    "hint": "Rijkdom"
-   },
-   {
-    "word": "Sportauto",
-    "hint": "Status"
+    "hint": "Jackpot"
    },
    {
     "word": "Botox",
@@ -14116,60 +13708,12 @@
     "hint": "Verjonging"
    },
    {
-    "word": "Zwangerschapstest",
-    "hint": "Twijfel"
-   },
-   {
-    "word": "Anticonceptiepil",
-    "hint": "Voorzorg"
-   },
-   {
-    "word": "Menstruatiecup",
-    "hint": "Cyclus"
-   },
-   {
-    "word": "Overgang",
-    "hint": "Opvliegers"
-   },
-   {
     "word": "Erectiepil",
     "hint": "Zelfvertrouwen"
    },
    {
-    "word": "Relatietherapie",
-    "hint": "Communicatie"
-   },
-   {
     "word": "Jaloezie",
     "hint": "Onzekerheid"
-   },
-   {
-    "word": "Studieschuld",
-    "hint": "Rood staan"
-   },
-   {
-    "word": "Belastingvoordeel",
-    "hint": "Meevaller"
-   },
-   {
-    "word": "Zwartwerken",
-    "hint": "Contant geld"
-   },
-   {
-    "word": "Huurachterstand",
-    "hint": "Geldzorgen"
-   },
-   {
-    "word": "Ontslag",
-    "hint": "Werkloos"
-   },
-   {
-    "word": "Werkstress",
-    "hint": "Overwerkt"
-   },
-   {
-    "word": "Financiële afhankelijkheid",
-    "hint": "Machtsverschil"
    },
    {
     "word": "Stelweekendje",
@@ -14178,14 +13722,6 @@
    {
     "word": "Wellnessdate",
     "hint": "Tweepersoons"
-   },
-   {
-    "word": "Pornografie",
-    "hint": "Verboden terrein"
-   },
-   {
-    "word": "Tippelzone",
-    "hint": "Rosse verlichting"
    },
    {
     "word": "Sm-club",
@@ -14216,36 +13752,8 @@
     "hint": "Achterbaks"
    },
    {
-    "word": "Datingsite",
-    "hint": "Eerste indruk"
-   },
-   {
     "word": "Vluggertje",
     "hint": "Stiekem uurtje"
-   },
-   {
-    "word": "Wietsigaret",
-    "hint": "Blowen"
-   },
-   {
-    "word": "Drugsdealer",
-    "hint": "Straathoek"
-   },
-   {
-    "word": "Cocaïne",
-    "hint": "Wit poeder"
-   },
-   {
-    "word": "XTC-pil",
-    "hint": "Feestdrug"
-   },
-   {
-    "word": "Illegaal gokken",
-    "hint": "Achterkamer"
-   },
-   {
-    "word": "Nachtwinkel",
-    "hint": "Middernachtaankoop"
    },
    {
     "word": "Stripclub",
@@ -14264,80 +13772,16 @@
     "hint": "Achterkamertje"
    },
    {
-    "word": "Zwangerschapsafbreking",
-    "hint": "Moeilijke keuze"
-   },
-   {
-    "word": "Onvruchtbaarheid",
-    "hint": "Medische hulp"
-   },
-   {
-    "word": "Impotentie",
-    "hint": "Zelfbeeld"
-   },
-   {
-    "word": "Overgangsklachten",
-    "hint": "Opvliegende bui"
-   },
-   {
-    "word": "Wildplassen",
-    "hint": "Betrapt"
-   },
-   {
     "word": "Openbaar dronken",
     "hint": "Nachtelijke chaos"
-   },
-   {
-    "word": "Roken op het balkon",
-    "hint": "Stiekeme sigaret"
-   },
-   {
-    "word": "Wietplantage",
-    "hint": "Kwekerij"
-   },
-   {
-    "word": "Escortbureau",
-    "hint": "Discretie"
-   },
-   {
-    "word": "Sekswerker",
-    "hint": "Nachtdienst"
-   },
-   {
-    "word": "Datingapp-match",
-    "hint": "Swiperesultaat"
-   },
-   {
-    "word": "Alimentatiegevecht",
-    "hint": "Advocatenbrief"
-   },
-   {
-    "word": "Kroegruzie",
-    "hint": "Vechtpartij"
    },
    {
     "word": "Dronken sms'je",
     "hint": "Spijt achteraf"
    },
    {
-    "word": "Kater-ontbijt",
-    "hint": "Herstelmaaltijd"
-   },
-   {
-    "word": "Zwartrijden",
-    "hint": "Boete"
-   },
-   {
-    "word": "Belastingontduiking",
-    "hint": "Verzwegen inkomen"
-   },
-   {
     "word": "Huwelijksbedrog",
     "hint": "Geheime rekening"
-   },
-   {
-    "word": "Vreemdelingenhaat",
-    "hint": "Vooroordeel"
    },
    {
     "word": "Missionaris",
@@ -14348,40 +13792,16 @@
     "hint": "Rodeo"
    },
    {
-    "word": "Doggystyle",
-    "hint": "Viervoeters"
-   },
-   {
-    "word": "Lepelstand",
-    "hint": "Keukengerei"
-   },
-   {
     "word": "Zesenzestig",
     "hint": "Getallen"
-   },
-   {
-    "word": "Zijligging",
-    "hint": "Ontspannen"
    },
    {
     "word": "Ruiterstand",
     "hint": "Zadel"
    },
    {
-    "word": "Kruiwagen",
-    "hint": "Tuinwerk"
-   },
-   {
-    "word": "Acrobatiek",
-    "hint": "Circus"
-   },
-   {
     "word": "Omgekeerd rodeo",
     "hint": "Ruiter"
-   },
-   {
-    "word": "Tandemfiets",
-    "hint": "Twee zitplekken"
    },
    {
     "word": "Vrijpartij",
@@ -14404,16 +13824,8 @@
     "hint": "Aanraking"
    },
    {
-    "word": "Kussen",
-    "hint": "Lippen"
-   },
-   {
     "word": "Zoenen",
     "hint": "Tong"
-   },
-   {
-    "word": "Klaarkomen",
-    "hint": "Hoogtepunt"
    },
    {
     "word": "Hoogtepunt",
@@ -14436,10 +13848,6 @@
     "hint": "Vrijgezel"
    },
    {
-    "word": "Afspraakje",
-    "hint": "Restaurant"
-   },
-   {
     "word": "Lokken",
     "hint": "Aas"
    },
@@ -14458,10 +13866,6 @@
    {
     "word": "Dansstang",
     "hint": "Club"
-   },
-   {
-    "word": "Glijmiddel",
-    "hint": "Smeren"
    },
    {
     "word": "Opwinding",
@@ -14488,10 +13892,6 @@
     "hint": "Kruidig"
    },
    {
-    "word": "Ondeugend",
-    "hint": "Speels"
-   },
-   {
     "word": "Ondeugd",
     "hint": "Zonde"
    },
@@ -14512,16 +13912,8 @@
     "hint": "Handigheid"
    },
    {
-    "word": "Tongzoen",
-    "hint": "Dwepen"
-   },
-   {
     "word": "Halsbijt",
     "hint": "Vampier"
-   },
-   {
-    "word": "Kleine doodjes",
-    "hint": "Frans"
    },
    {
     "word": "Franse zoen",
@@ -14532,16 +13924,8 @@
     "hint": "Brandend"
    },
    {
-    "word": "Ligbed",
-    "hint": "Ontspannen"
-   },
-   {
     "word": "Nachtvlinder",
     "hint": "Donkere uren"
-   },
-   {
-    "word": "Vlinderstand",
-    "hint": "Insect"
    },
    {
     "word": "Jacuzzi",
@@ -14564,18 +13948,6 @@
     "hint": "Doorgaan"
    },
    {
-    "word": "Onderbroek",
-    "hint": "Kledingstuk"
-   },
-   {
-    "word": "Kousenbandjes",
-    "hint": "Lingerie"
-   },
-   {
-    "word": "Panty",
-    "hint": "Dun"
-   },
-   {
     "word": "Gaasjurk",
     "hint": "Doorzichtig"
    },
@@ -14586,10 +13958,6 @@
    {
     "word": "Negligé",
     "hint": "Ochtendjas"
-   },
-   {
-    "word": "Teddy",
-    "hint": "Knuffel"
    },
    {
     "word": "Trenchcoat",
@@ -14712,20 +14080,8 @@
     "hint": "Kort"
    },
    {
-    "word": "Nachtkastje",
-    "hint": "Slaapkamer"
-   },
-   {
     "word": "Vuile gedachten",
     "hint": "Hoofd"
-   },
-   {
-    "word": "Blootsvoets dansen",
-    "hint": "Vloer"
-   },
-   {
-    "word": "Zoenkoekje",
-    "hint": "Gebak"
    },
    {
     "word": "Ruggenmassage voor twee",
@@ -14808,10 +14164,6 @@
     "hint": "Tralies"
    },
    {
-    "word": "Gewichtsbelasting",
-    "hint": "Vastzetten"
-   },
-   {
     "word": "Ropeplay",
     "hint": "Knopen"
    },
@@ -14844,14 +14196,6 @@
     "hint": "Gezag"
    },
    {
-    "word": "Maffiabaas",
-    "hint": "Film"
-   },
-   {
-    "word": "Piratenkapitein",
-    "hint": "Zeilboot"
-   },
-   {
     "word": "Harem",
     "hint": "Paleis"
    },
@@ -14876,10 +14220,6 @@
     "hint": "Benen"
    },
    {
-    "word": "Zwemmerspak",
-    "hint": "Lycra"
-   },
-   {
     "word": "Leren handschoen",
     "hint": "Vingers"
    },
@@ -14900,28 +14240,12 @@
     "hint": "Glans"
    },
    {
-    "word": "Gouden ring",
-    "hint": "Trouwen"
-   },
-   {
     "word": "Stiletto",
     "hint": "Hak"
    },
    {
     "word": "Naaldhak",
     "hint": "Dun"
-   },
-   {
-    "word": "Hoge hakken",
-    "hint": "Schoenen"
-   },
-   {
-    "word": "Laarzen met hak",
-    "hint": "Winter"
-   },
-   {
-    "word": "Kniekousen",
-    "hint": "Gebreid"
    },
    {
     "word": "Harnas",
@@ -14944,26 +14268,6 @@
     "hint": "Kelder"
    },
    {
-    "word": "Seksuele voorkeur",
-    "hint": "Geaardheid"
-   },
-   {
-    "word": "Biseksueel",
-    "hint": "Beide"
-   },
-   {
-    "word": "Pansexueel",
-    "hint": "Geslacht"
-   },
-   {
-    "word": "Asexueel",
-    "hint": "Geen interesse"
-   },
-   {
-    "word": "Polyamorie",
-    "hint": "Meerdere"
-   },
-   {
     "word": "Open relatie",
     "hint": "Afspraken"
    },
@@ -14972,28 +14276,12 @@
     "hint": "Ruil"
    },
    {
-    "word": "Ruilpartner",
-    "hint": "Afspraak"
-   },
-   {
     "word": "Threesome",
     "hint": "Driehoek"
    },
    {
     "word": "Driehoeksverhouding",
     "hint": "Verwikkeld"
-   },
-   {
-    "word": "Hetero-flirt",
-    "hint": "Gesprek"
-   },
-   {
-    "word": "Bi-curieus",
-    "hint": "Nieuwsgierig"
-   },
-   {
-    "word": "Sekskunst",
-    "hint": "Oosten"
    },
    {
     "word": "Erotische fotografie",
@@ -15012,10 +14300,6 @@
     "hint": "Pin"
    },
    {
-    "word": "Glamourfotografie",
-    "hint": "Studio"
-   },
-   {
     "word": "Sexting",
     "hint": "Berichtje"
    },
@@ -15028,16 +14312,8 @@
     "hint": "Vriendschap"
    },
    {
-    "word": "Sugardaddy",
-    "hint": "Cadeaus"
-   },
-   {
     "word": "Seksverslaving",
     "hint": "Dwang"
-   },
-   {
-    "word": "Obsessie",
-    "hint": "Gedachte"
    },
    {
     "word": "Kinkshaming",
@@ -15104,10 +14380,6 @@
     "hint": "Glad"
    },
    {
-    "word": "Gleitmiddel",
-    "hint": "Duits"
-   },
-   {
     "word": "Vibrator met app",
     "hint": "Telefoon"
    },
@@ -15116,80 +14388,12 @@
     "hint": "Verbinding"
    },
    {
-    "word": "Oplaadbare vibrator",
-    "hint": "Stroom"
-   },
-   {
     "word": "Masturbator",
     "hint": "Zelf"
    },
    {
-    "word": "Eikel",
-    "hint": "Top"
-   },
-   {
-    "word": "Schaamlippen",
-    "hint": "Vrouwelijk"
-   },
-   {
-    "word": "Clitoris",
-    "hint": "Knopje"
-   },
-   {
-    "word": "Tepel",
-    "hint": "Borst"
-   },
-   {
     "word": "Tepelklem",
     "hint": "Druk"
-   },
-   {
-    "word": "Bilspleet",
-    "hint": "Achterkant"
-   },
-   {
-    "word": "Billen",
-    "hint": "Zitten"
-   },
-   {
-    "word": "Venusheuvel",
-    "hint": "Schaamstreek"
-   },
-   {
-    "word": "Testikels",
-    "hint": "Mannelijk"
-   },
-   {
-    "word": "Vagina",
-    "hint": "Lichaamsdeel"
-   },
-   {
-    "word": "Anus",
-    "hint": "Uitgang"
-   },
-   {
-    "word": "Perineum",
-    "hint": "Tussen"
-   },
-   {
-    "word": "Eikelkop",
-    "hint": "Gevoelig"
-   },
-   {
-    "word": "G-spot",
-    "hint": "Letter"
-   },
-   {
-    "word": "Tietjes",
-    "hint": "Speels"
-   },
-   {
-    "word": "Dijen",
-    "hint": "Bovenbeen"
-   },
-   {
-    "word": "Kruis",
-    "hint": "Lendenen"
    },
    {
     "word": "Nekzoen",
@@ -15198,18 +14402,6 @@
    {
     "word": "Schouderbeet",
     "hint": "Tanden"
-   },
-   {
-    "word": "Bilnaad",
-    "hint": "Achterkant"
-   },
-   {
-    "word": "Schaamhaar",
-    "hint": "Scheren"
-   },
-   {
-    "word": "Brazilian",
-    "hint": "Wax"
    },
    {
     "word": "Landingsstrip",
@@ -15232,10 +14424,6 @@
     "hint": "Zoet"
    },
    {
-    "word": "IJsblokje",
-    "hint": "Koud"
-   },
-   {
     "word": "Ballgag",
     "hint": "Stilte"
    },
@@ -15244,16 +14432,8 @@
     "hint": "Trillen"
    },
    {
-    "word": "Vibrerende onderbroek",
-    "hint": "Afstandsbediening"
-   },
-   {
     "word": "Seksbingo",
     "hint": "Kaart"
-   },
-   {
-    "word": "Dental dam",
-    "hint": "Stukje"
    },
    {
     "word": "Vrouwencondoom",
@@ -15266,18 +14446,6 @@
    {
     "word": "Champagneijsemmer",
     "hint": "Bubbels"
-   },
-   {
-    "word": "Pijpen",
-    "hint": "Tabak"
-   },
-   {
-    "word": "Blazen",
-    "hint": "Adem"
-   },
-   {
-    "word": "Vingeren",
-    "hint": "Spel"
    },
    {
     "word": "Stoeien",
@@ -15300,28 +14468,12 @@
     "hint": "Proeven"
    },
    {
-    "word": "Zelfbevrediging",
-    "hint": "Alleen"
-   },
-   {
     "word": "Dronken vrijen",
     "hint": "Wankel"
    },
    {
-    "word": "Tequila-shot",
-    "hint": "Zout"
-   },
-   {
     "word": "Sambuca",
     "hint": "Vlammen"
-   },
-   {
-    "word": "Jägermeister",
-    "hint": "Kruiden"
-   },
-   {
-    "word": "Jenever",
-    "hint": "Hollands"
    },
    {
     "word": "Long Island",
@@ -15368,10 +14520,6 @@
     "hint": "Tol"
    },
    {
-    "word": "Kotsen",
-    "hint": "Badkamer"
-   },
-   {
     "word": "Naaktfoto",
     "hint": "Telefoon"
    },
@@ -15382,10 +14530,6 @@
    {
     "word": "Kwinkslag",
     "hint": "Grap"
-   },
-   {
-    "word": "Dubbele entendre",
-    "hint": "Taal"
    },
    {
     "word": "Schunnig",
@@ -15416,24 +14560,8 @@
     "hint": "Stil"
    },
    {
-    "word": "Ongemakkelijk",
-    "hint": "Gêne"
-   },
-   {
-    "word": "Verkeerd appje",
-    "hint": "Telefoon"
-   },
-   {
-    "word": "Verkeerde naam geroepen",
-    "hint": "Vergissing"
-   },
-   {
     "word": "Broek omlaag",
     "hint": "Vallen"
-   },
-   {
-    "word": "Rits openstaand",
-    "hint": "Kleding"
    },
    {
     "word": "Verliefde ex",
@@ -15472,14 +14600,6 @@
     "hint": "Pickup"
    },
    {
-    "word": "Ben-wa-ballen",
-    "hint": "Kegelspieren"
-   },
-   {
-    "word": "Tepelklemmetjes",
-    "hint": "Pijnlijk"
-   },
-   {
     "word": "Tepelplakkers",
     "hint": "Glitter"
    },
@@ -15496,20 +14616,12 @@
     "hint": "Strepen"
    },
    {
-    "word": "Kattenstaart",
-    "hint": "Scheepsvaart"
-   },
-   {
     "word": "Pony play",
     "hint": "Hoefgetrappel"
    },
    {
     "word": "Puppy play",
     "hint": "Huisdier"
-   },
-   {
-    "word": "Sensory deprivation",
-    "hint": "Stilte"
    },
    {
     "word": "Edging",
@@ -15564,10 +14676,6 @@
     "hint": "Glans"
    },
    {
-    "word": "Scheurende jurk",
-    "hint": "Kleding"
-   },
-   {
     "word": "Lakenspel",
     "hint": "Bed"
    },
@@ -15582,10 +14690,6 @@
    {
     "word": "Kousenhouder",
     "hint": "Strak"
-   },
-   {
-    "word": "Panty-ritssluiting",
-    "hint": "Achterkant"
    },
    {
     "word": "Zwoele muziek",
@@ -15606,10 +14710,6 @@
    {
     "word": "Hotstone-massage",
     "hint": "Warm"
-   },
-   {
-    "word": "Prostaatstimulatie",
-    "hint": "Aanraking"
    },
    {
     "word": "Vingerzoen",
@@ -15642,22 +14742,6 @@
    {
     "word": "Bijtende humor",
     "hint": "Scherp"
-   },
-   {
-    "word": "Tepelhof",
-    "hint": "Kleur"
-   },
-   {
-    "word": "Borstspleet",
-    "hint": "Decolleté"
-   },
-   {
-    "word": "Schaambeen",
-    "hint": "Bekken"
-   },
-   {
-    "word": "Liesje",
-    "hint": "Bovenbeen"
    },
    {
     "word": "Sadisme",
@@ -15728,10 +14812,6 @@
     "hint": "Tanden"
    },
    {
-    "word": "Clitorisring",
-    "hint": "Sieraad"
-   },
-   {
     "word": "Tepelring",
     "hint": "Sieraad"
    },
@@ -15746,10 +14826,6 @@
    {
     "word": "Lekker ding",
     "hint": "Compliment"
-   },
-   {
-    "word": "Poes",
-    "hint": "Kat"
    },
    {
     "word": "Kanjer",
@@ -15828,10 +14904,6 @@
     "hint": "Modeshow"
    },
    {
-    "word": "Modeshow",
-    "hint": "Kleding"
-   },
-   {
     "word": "Pikante foto",
     "hint": "Lens"
    },
@@ -15868,14 +14940,6 @@
     "hint": "Ingang"
    },
    {
-    "word": "Hengelen",
-    "hint": "Vissen"
-   },
-   {
-    "word": "Vissen",
-    "hint": "Water"
-   },
-   {
     "word": "Lokaas",
     "hint": "Vis"
    },
@@ -15884,24 +14948,8 @@
     "hint": "Potje"
    },
    {
-    "word": "Hooiberg",
-    "hint": "Boerderij"
-   },
-   {
     "word": "Kuisheidsgordel",
     "hint": "Middeleeuws"
-   },
-   {
-    "word": "Rijden",
-    "hint": "Auto"
-   },
-   {
-    "word": "Strijken",
-    "hint": "Kleding"
-   },
-   {
-    "word": "Pompen",
-    "hint": "Lucht"
    },
    {
     "word": "Tongkus",
@@ -15924,14 +14972,6 @@
     "hint": "Bier"
    },
    {
-    "word": "Samenwonen",
-    "hint": "Huurcontract"
-   },
-   {
-    "word": "Trouwring",
-    "hint": "Goud"
-   },
-   {
     "word": "Huwelijkscrisis",
     "hint": "Ruzie"
    },
@@ -15942,14 +14982,6 @@
    {
     "word": "Liefdesverdriet",
     "hint": "Gebroken"
-   },
-   {
-    "word": "Swipen",
-    "hint": "Telefoon"
-   },
-   {
-    "word": "Match",
-    "hint": "Telefoon"
    },
    {
     "word": "Groupie",
@@ -15976,28 +15008,12 @@
     "hint": "Toegang"
    },
    {
-    "word": "Garderobe",
-    "hint": "Jas"
-   },
-   {
-    "word": "Discotheek",
-    "hint": "Muziek"
-   },
-   {
     "word": "Ontmoeting op de dansvloer",
     "hint": "Toeval"
    },
    {
     "word": "Trouwfeest",
     "hint": "Dansvloer"
-   },
-   {
-    "word": "Bruidegom",
-    "hint": "Pak"
-   },
-   {
-    "word": "Bruidsmeisje",
-    "hint": "Boeket"
    },
    {
     "word": "Stagparty",
@@ -16064,10 +15080,6 @@
     "hint": "Scharnier"
    },
    {
-    "word": "Kopstand",
-    "hint": "Yoga"
-   },
-   {
     "word": "Zadelstand",
     "hint": "Ruiter"
    },
@@ -16078,14 +15090,6 @@
    {
     "word": "Hangstand",
     "hint": "Hangmat"
-   },
-   {
-    "word": "Zittend",
-    "hint": "Stoel"
-   },
-   {
-    "word": "Liggend",
-    "hint": "Bed"
    },
    {
     "word": "Enkelbanden",
@@ -16112,10 +15116,6 @@
     "hint": "Meubel"
    },
    {
-    "word": "Leidsman",
-    "hint": "Gids"
-   },
-   {
     "word": "Ondergeschikte",
     "hint": "Dienst"
    },
@@ -16132,36 +15132,12 @@
     "hint": "Huis"
    },
    {
-    "word": "Clitorispomp",
-    "hint": "Zuigen"
-   },
-   {
     "word": "Vibratorring",
     "hint": "Sieraad"
    },
    {
     "word": "Massagestaaf",
     "hint": "Hout"
-   },
-   {
-    "word": "Stoelriem",
-    "hint": "Gordel"
-   },
-   {
-    "word": "Huidplooi",
-    "hint": "Vet"
-   },
-   {
-    "word": "Schoot",
-    "hint": "Knieën"
-   },
-   {
-    "word": "Zachte landing",
-    "hint": "Val"
-   },
-   {
-    "word": "Harde landing",
-    "hint": "Val"
    },
    {
     "word": "Tussen de lakens",
@@ -16208,14 +15184,6 @@
     "hint": "Laat"
    },
    {
-    "word": "Frietje om drie uur",
-    "hint": "Nachtvoer"
-   },
-   {
-    "word": "Kebab op weg naar huis",
-    "hint": "Snack"
-   },
-   {
     "word": "Drie uur 's nachts",
     "hint": "Klok"
    },
@@ -16244,14 +15212,6 @@
     "hint": "Schoenen"
    },
    {
-    "word": "Vaste vriend",
-    "hint": "Relatie"
-   },
-   {
-    "word": "Vaste vriendin",
-    "hint": "Relatie"
-   },
-   {
     "word": "Lief",
     "hint": "Koosnaam"
    },
@@ -16276,18 +15236,6 @@
     "hint": "Knie"
    },
    {
-    "word": "Huwelijksbootje",
-    "hint": "Varen"
-   },
-   {
-    "word": "Scheidingsadvocaat",
-    "hint": "Juridisch"
-   },
-   {
-    "word": "Gezamenlijke rekening",
-    "hint": "Geld"
-   },
-   {
     "word": "Samen in bed",
     "hint": "Lakens"
    },
@@ -16302,10 +15250,6 @@
    {
     "word": "Sauna-avontuur",
     "hint": "Stoom"
-   },
-   {
-    "word": "Strandhuis",
-    "hint": "Duinen"
    },
    {
     "word": "Vrijen op het vliegveld",
@@ -16348,22 +15292,6 @@
     "hint": "Inzet"
    },
    {
-    "word": "Vraag en opdracht",
-    "hint": "Spel"
-   },
-   {
-    "word": "Eigen risico op het feest",
-    "hint": "Dronken"
-   },
-   {
-    "word": "Tweede kans",
-    "hint": "Herkansing"
-   },
-   {
-    "word": "Loverboy",
-    "hint": "Verleider"
-   },
-   {
     "word": "Toyboy",
     "hint": "Jonger"
    },
@@ -16372,40 +15300,8 @@
     "hint": "Roofdier"
    },
    {
-    "word": "Sugar mama",
-    "hint": "Cadeau"
-   },
-   {
-    "word": "Mama's boy",
-    "hint": "Verwend"
-   },
-   {
-    "word": "Ruiterlijk",
-    "hint": "Hoffelijk"
-   },
-   {
-    "word": "Hoerige blik",
-    "hint": "Ogen"
-   },
-   {
     "word": "Losse knoop",
     "hint": "Blouse"
-   },
-   {
-    "word": "Knoop los",
-    "hint": "Blouse"
-   },
-   {
-    "word": "Dichte rits",
-    "hint": "Broek"
-   },
-   {
-    "word": "Stoute sokken",
-    "hint": "Kleding"
-   },
-   {
-    "word": "Strakke jeans",
-    "hint": "Broek"
    },
    {
     "word": "Leren jack",
@@ -16444,44 +15340,16 @@
     "hint": "Ondeugd"
    },
    {
-    "word": "Plagerige",
-    "hint": "Grap"
-   },
-   {
     "word": "Grijpgrage handen",
     "hint": "Gretig"
-   },
-   {
-    "word": "Handen in de broekzak",
-    "hint": "Gedrag"
-   },
-   {
-    "word": "Vingers door het haar",
-    "hint": "Gebaar"
    },
    {
     "word": "Haar strelen",
     "hint": "Aanraking"
    },
    {
-    "word": "Kussen op de vingers",
-    "hint": "Lief"
-   },
-   {
-    "word": "Vingerzetting",
-    "hint": "Ring"
-   },
-   {
-    "word": "Huidcontact",
-    "hint": "Aanraking"
-   },
-   {
     "word": "Vlijen",
     "hint": "Tegenaan"
-   },
-   {
-    "word": "Tegen elkaar aan",
-    "hint": "Warm"
    },
    {
     "word": "Hunkerende blik",
@@ -16496,14 +15364,6 @@
     "hint": "Lippen"
    },
    {
-    "word": "Uitgekust",
-    "hint": "Moe"
-   },
-   {
-    "word": "Lichamelijk",
-    "hint": "Huid"
-   },
-   {
     "word": "Zinnelijkheid",
     "hint": "Zintuigen"
    },
@@ -16516,19 +15376,7 @@
     "hint": "Sfeer"
    },
    {
-    "word": "Porno",
-    "hint": "Scherm"
-   },
-   {
     "word": "Naaktheid",
-    "hint": "Vrijheid"
-   },
-   {
-    "word": "Nudisme",
-    "hint": "Vrijheid"
-   },
-   {
-    "word": "Kleding-vrij",
     "hint": "Vrijheid"
    },
    {
@@ -16538,10 +15386,6 @@
    {
     "word": "Zonnebad naakt",
     "hint": "Terras"
-   },
-   {
-    "word": "Tanga-bikini",
-    "hint": "Strand"
    },
    {
     "word": "Topless",
@@ -16568,16 +15412,264 @@
     "hint": "Feest"
    },
    {
-    "word": "Gladde huid",
-    "hint": "Scheren"
-   },
-   {
-    "word": "Kriebelige huid",
-    "hint": "Jeuk"
-   },
-   {
     "word": "Stekende blik",
     "hint": "Ogen"
+   },
+   {
+    "word": "Zoenen in de lift",
+    "hint": "Hoogte"
+   },
+   {
+    "word": "Stripteaseshow",
+    "hint": "Podium"
+   },
+   {
+    "word": "Nachtelijk avontuur",
+    "hint": "Stiekem"
+   },
+   {
+    "word": "Kussen op de hals",
+    "hint": "Kriebels"
+   },
+   {
+    "word": "Hete nacht",
+    "hint": "Zomer"
+   },
+   {
+    "word": "Vrijerij",
+    "hint": "Charme"
+   },
+   {
+    "word": "Liefdesnest",
+    "hint": "Woning"
+   },
+   {
+    "word": "Bordeelbezoek",
+    "hint": "Verboden"
+   },
+   {
+    "word": "Vreemde gast",
+    "hint": "Hotel"
+   },
+   {
+    "word": "Kamerverhuur",
+    "hint": "Hotel"
+   },
+   {
+    "word": "Erotische lezing",
+    "hint": "Boek"
+   },
+   {
+    "word": "Erotische roman",
+    "hint": "Lectuur"
+   },
+   {
+    "word": "Kussenbaas",
+    "hint": "Bed"
+   },
+   {
+    "word": "Seksbom",
+    "hint": "Uiterlijk"
+   },
+   {
+    "word": "Sekszuchtig",
+    "hint": "Verlangen"
+   },
+   {
+    "word": "Opwindend",
+    "hint": "Spanning"
+   },
+   {
+    "word": "Heupwiegen",
+    "hint": "Dansen"
+   },
+   {
+    "word": "Paaldanseres",
+    "hint": "Club"
+   },
+   {
+    "word": "Lapdansster",
+    "hint": "Schoot"
+   },
+   {
+    "word": "Fluisterlijn",
+    "hint": "Telefoon"
+   },
+   {
+    "word": "Sexyfoto",
+    "hint": "Lens"
+   },
+   {
+    "word": "Naaktfotoshoot",
+    "hint": "Studio"
+   },
+   {
+    "word": "Kinkystoel",
+    "hint": "Meubel"
+   },
+   {
+    "word": "Kinkyfeest",
+    "hint": "Themafeest"
+   },
+   {
+    "word": "Speeltjesdoos",
+    "hint": "Verborgen"
+   },
+   {
+    "word": "Speelgoed voor volwassenen",
+    "hint": "Winkel"
+   },
+   {
+    "word": "Latexpak",
+    "hint": "Glans"
+   },
+   {
+    "word": "Lederen broek",
+    "hint": "Glans"
+   },
+   {
+    "word": "Gespen",
+    "hint": "Riem"
+   },
+   {
+    "word": "Harnasriem",
+    "hint": "Leer"
+   },
+   {
+    "word": "Ondeugende lingerie",
+    "hint": "Kant"
+   },
+   {
+    "word": "Strapless jurk",
+    "hint": "Rug"
+   },
+   {
+    "word": "Overgooier",
+    "hint": "Pakken"
+   },
+   {
+    "word": "Kussen onder het bed",
+    "hint": "Verstopt"
+   },
+   {
+    "word": "Huiskamerflirt",
+    "hint": "Woonkamer"
+   },
+   {
+    "word": "Stiekem zoenen",
+    "hint": "Hoekje"
+   },
+   {
+    "word": "Kroegflirt",
+    "hint": "Bar"
+   },
+   {
+    "word": "Schouderzoen",
+    "hint": "Warmte"
+   },
+   {
+    "word": "Zeepbel van verliefdheid",
+    "hint": "Bubbels"
+   },
+   {
+    "word": "Dronken knuffel",
+    "hint": "Onhandig"
+   },
+   {
+    "word": "Dronken flirt",
+    "hint": "Wankel"
+   },
+   {
+    "word": "Kroegtafel vol glazen",
+    "hint": "Drukte"
+   },
+   {
+    "word": "Tussen de wijnflessen",
+    "hint": "Kelder"
+   },
+   {
+    "word": "Champagne voor twee",
+    "hint": "Bubbels"
+   },
+   {
+    "word": "Biertje samen",
+    "hint": "Vrijdag"
+   },
+   {
+    "word": "Sixpack-bier",
+    "hint": "Buik"
+   },
+   {
+    "word": "Wijnproeverij",
+    "hint": "Glaasje"
+   },
+   {
+    "word": "Tapas voor twee",
+    "hint": "Deelgerecht"
+   },
+   {
+    "word": "Afterparty in het hotel",
+    "hint": "Doorfeesten"
+   },
+   {
+    "word": "Gênant liedje",
+    "hint": "Karaoke"
+   },
+   {
+    "word": "Vals meezingen",
+    "hint": "Refrein"
+   },
+   {
+    "word": "Gemorste cocktail",
+    "hint": "Jurk"
+   },
+   {
+    "word": "Kuilen in de rug",
+    "hint": "Verlegen"
+   },
+   {
+    "word": "Ontbijt na de nacht",
+    "hint": "Ochtend"
+   },
+   {
+    "word": "Morgenkater",
+    "hint": "Ochtend"
+   },
+   {
+    "word": "Kater in bed",
+    "hint": "Hoofdpijn"
+   },
+   {
+    "word": "Onbedoeld naakt",
+    "hint": "Handdoek"
+   },
+   {
+    "word": "Achtergelaten schoen",
+    "hint": "Feest"
+   },
+   {
+    "word": "Verloren ondergoed",
+    "hint": "Vergeten"
+   },
+   {
+    "word": "Stripper op de verjaardag",
+    "hint": "Verrassing"
+   },
+   {
+    "word": "Bruidsnacht",
+    "hint": "Hotel"
+   },
+   {
+    "word": "Vrijgezellenuitje",
+    "hint": "Stad"
+   },
+   {
+    "word": "Ontmoeting in het donker",
+    "hint": "Schemer"
+   },
+   {
+    "word": "Dating op de rooftop",
+    "hint": "Zonsondergang"
    }
   ]
  }

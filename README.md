@@ -11,7 +11,7 @@ Gelijk aan de webversie op [imposter.lxls.nl](https://imposter.lxls.nl/). Iedere
 - **Mysterieus**: de Imposter krijgt een verwant woord en weet zelf niet dat hij de Imposter is, Mr. White krijgt niets
 - **Chaos**: zoals Mysterieus, maar het aantal Imposters en Mr. Whites is elke ronde een verrassing
 - 3 tot 24 spelers, namen en volgorde worden onthouden
-- 20 pakketten (waaronder 18+), of elke ronde een willekeurig pakket
+- 26 pakketten met elk 500+ woorden (waarvan 2 voor 18+), of elke ronde een willekeurig pakket (18+ doet daar nooit mee)
 - Aftellen, discussietimer (1 tot 10 minuten), stemmen, spanning en uitslag met confetti
 - Een uitgestemde Mr. White mag het woord nog raden
 - Rondes (3, 5, 7 of 10) met 5 punten per speler van het winnende team en een ranglijst
@@ -22,7 +22,7 @@ Houd de telefoon tegen je voorhoofd, je vrienden beelden het woord uit of omschr
 - Kantel omlaag = goed, kantel omhoog = overslaan (CoreMotion)
 - Tikken werkt altijd: rechts = goed, links = overslaan
 - Rondetijd 30, 60, 90 of 120 seconden
-- 10 categorieën met elk 200+ kaarten plus "Alles door elkaar", record per categorie
+- 15 categorieën met elk 500+ kaarten (waarvan 1 voor 18+) plus "Alles door elkaar" zonder 18+, record per categorie
 - Trilling en iOS-geluiden bij aftellen, goed, pas en einde (ook als de telefoon op stil staat)
 - Optioneel: de voorcamera filmt je vrienden tijdens de ronde, met het woord en goed/pas als overlay in beeld. Daarna terugkijken, opslaan in Foto's of delen
 

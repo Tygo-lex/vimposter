@@ -1217,14 +1217,6 @@
     "hint": "Thuisbioscoop"
    },
    {
-    "word": "Weerman",
-    "hint": "Weerkaart"
-   },
-   {
-    "word": "Reclame",
-    "hint": "Onderbreking"
-   },
-   {
     "word": "Ondertiteling",
     "hint": "Leesbalk"
    },
@@ -1357,20 +1349,8 @@
     "hint": "Auditie"
    },
    {
-    "word": "Kijkcijfers",
-    "hint": "Populariteit"
-   },
-   {
     "word": "Live-uitzending",
     "hint": "Rechtstreeks"
-   },
-   {
-    "word": "Nieuwsuitzending",
-    "hint": "Actualiteit"
-   },
-   {
-    "word": "Sportjournaal",
-    "hint": "Wedstrijdverslag"
    },
    {
     "word": "Studioset",
@@ -1477,10 +1457,6 @@
     "hint": "Kijklijst"
    },
    {
-    "word": "Cliffhangerslot",
-    "hint": "Wachten op nieuws"
-   },
-   {
     "word": "Spin-off",
     "hint": "Zijverhaal"
    },
@@ -1517,20 +1493,8 @@
     "hint": "Zaterdagochtend"
    },
    {
-    "word": "Nieuwspresentator",
-    "hint": "Autocue"
-   },
-   {
-    "word": "Weerbericht",
-    "hint": "Vooruitzicht"
-   },
-   {
     "word": "Talkshowbank",
     "hint": "Praatprogramma"
-   },
-   {
-    "word": "Quizmaster",
-    "hint": "Spelvraag"
    },
    {
     "word": "Filmrecensent",
@@ -1579,10 +1543,6 @@
    {
     "word": "Actrice",
     "hint": "Rolvertolking"
-   },
-   {
-    "word": "Filmknipsel",
-    "hint": "Krantenarchief"
    },
    {
     "word": "The Godfather",
@@ -1826,7 +1786,7 @@
    },
    {
     "word": "Bob de Bouwer",
-    "hint": "Bouwmachines"
+    "hint": "Gereedschap"
    },
    {
     "word": "Dora de Verkenner",
@@ -2103,10 +2063,6 @@
    {
     "word": "Travis Bickle",
     "hint": "Taxichauffeur"
-   },
-   {
-    "word": "Ferris Bueller",
-    "hint": "Spijbelen"
    },
    {
     "word": "Gordon Gekko",
@@ -3154,7 +3110,7 @@
    },
    {
     "word": "Heel Holland Bakt",
-    "hint": "Bakken"
+    "hint": "Taarten"
    },
    {
     "word": "Boer zoekt Vrouw",
@@ -3475,10 +3431,6 @@
    {
     "word": "Grogu",
     "hint": "Baby"
-   },
-   {
-    "word": "Mandalorian",
-    "hint": "Huurling"
    },
    {
     "word": "Neo",
@@ -4009,7 +3961,7 @@
    },
    {
     "word": "Dance",
-    "hint": "Dansvloer"
+    "hint": "Clubavond"
    },
    {
     "word": "Gabber",
@@ -4029,7 +3981,7 @@
    },
    {
     "word": "Folk",
-    "hint": "Volksmuziek"
+    "hint": "Verhalenlied"
    },
    {
     "word": "Opera",
@@ -4213,7 +4165,7 @@
    },
    {
     "word": "Keyboard",
-    "hint": "Toetsenbord"
+    "hint": "Piano-achtig"
    },
    {
     "word": "Fagot",
@@ -4992,14 +4944,6 @@
     "hint": "Trommels"
    },
    {
-    "word": "Elektrische gitaar",
-    "hint": "Versterker"
-   },
-   {
-    "word": "Akoestische gitaar",
-    "hint": "Houten kast"
-   },
-   {
     "word": "Dobro",
     "hint": "Resonator"
    },
@@ -5032,10 +4976,6 @@
     "hint": "Concertzaal"
    },
    {
-    "word": "Pianino",
-    "hint": "Rechtop"
-   },
-   {
     "word": "Celesta",
     "hint": "Notenkraker"
    },
@@ -5054,10 +4994,6 @@
    {
     "word": "Piccolo",
     "hint": "Dwarsfluit"
-   },
-   {
-    "word": "Dwarsfluit",
-    "hint": "Orkest"
    },
    {
     "word": "Altsaxofoon",
@@ -5098,10 +5034,6 @@
    {
     "word": "Tin whistle",
     "hint": "Iers"
-   },
-   {
-    "word": "Fluitje",
-    "hint": "Scheidsrechter"
    },
    {
     "word": "Shakuhachi",
@@ -5154,10 +5086,6 @@
    {
     "word": "Mandola",
     "hint": "Achtersnaren"
-   },
-   {
-    "word": "Citer",
-    "hint": "Oostenrijk"
    },
    {
     "word": "Kazoo",
@@ -5332,20 +5260,12 @@
     "hint": "Grote koper"
    },
    {
-    "word": "Kerkorgel",
-    "hint": "Kathedraal"
-   },
-   {
     "word": "Draailier",
     "hint": "Middeleeuws"
    },
    {
     "word": "Kantele",
     "hint": "Finland"
-   },
-   {
-    "word": "Lyra",
-    "hint": "Griekenland"
    },
    {
     "word": "Kora",
@@ -5413,7 +5333,7 @@
    },
    {
     "word": "Fleetwood Mac",
-    "hint": "Gouden"
+    "hint": "Rumours"
    },
    {
     "word": "The Clash",
@@ -5585,7 +5505,7 @@
    },
    {
     "word": "Vampire Weekend",
-    "hint": "Afrikaans"
+    "hint": "Afropop"
    },
    {
     "word": "The Kooks",
@@ -6124,10 +6044,6 @@
     "hint": "Applaus"
    },
    {
-    "word": "Encore",
-    "hint": "Terugroepen"
-   },
-   {
     "word": "Playback",
     "hint": "Mime"
    },
@@ -6229,7 +6145,7 @@
    },
    {
     "word": "Harmonie",
-    "hint": "Zusterkoor"
+    "hint": "Samenklank"
    },
    {
     "word": "Melodie",
@@ -6353,7 +6269,7 @@
    },
    {
     "word": "Stemvork",
-    "hint": "Tokkelen"
+    "hint": "Toonhoogte"
    },
    {
     "word": "Notenbalk",
@@ -6369,7 +6285,7 @@
    },
    {
     "word": "Achtste noot",
-    "hint": "Half tempo"
+    "hint": "Dubbele snelheid"
    },
    {
     "word": "Halve noot",
@@ -6561,7 +6477,7 @@
    },
    {
     "word": "Foreigner",
-    "hint": "Buitenlander"
+    "hint": "Jaren tachtig"
    },
    {
     "word": "Styx",
@@ -6760,10 +6676,6 @@
     "hint": "Keuken"
    },
    {
-    "word": "Mondharp",
-    "hint": "Tokkelen"
-   },
-   {
     "word": "Trekzak",
     "hint": "Accordeon"
    },
@@ -6833,7 +6745,7 @@
    },
    {
     "word": "Riff",
-    "hint": "Herhaalde"
+    "hint": "Herhaald motief"
    },
    {
     "word": "Groove",
@@ -6853,7 +6765,7 @@
    },
    {
     "word": "Setlist",
-    "hint": "Lijst"
+    "hint": "Optreden"
    },
    {
     "word": "Soundcheck",
@@ -6889,7 +6801,7 @@
    },
    {
     "word": "Deep house",
-    "hint": "Diep"
+    "hint": "Zachte beats"
    },
    {
     "word": "Tech house",
@@ -6905,11 +6817,11 @@
    },
    {
     "word": "Uplifting trance",
-    "hint": "Omhoog"
+    "hint": "Euforisch"
    },
    {
     "word": "Rawstyle",
-    "hint": "Ruw"
+    "hint": "Harde dansstijl"
    },
    {
     "word": "Speedcore",
@@ -6925,7 +6837,7 @@
    },
    {
     "word": "Bubblegum",
-    "hint": "Kauwgom"
+    "hint": "Zoete pop"
    },
    {
     "word": "Yé-yé",
@@ -7001,19 +6913,7 @@
    },
    {
     "word": "Surf",
-    "hint": "Golf"
-   },
-   {
-    "word": "Akoestisch",
-    "hint": "Stekker"
-   },
-   {
-    "word": "Elektrische bas",
-    "hint": "Vier snaren"
-   },
-   {
-    "word": "Trekharmonica",
-    "hint": "Balg"
+    "hint": "Californische zon"
    },
    {
     "word": "Bekkenslager",
@@ -7054,10 +6954,6 @@
    {
     "word": "Lied zonder woorden",
     "hint": "Mendelssohn"
-   },
-   {
-    "word": "Boogie",
-    "hint": "Dansen"
    },
    {
     "word": "Hillbilly",
@@ -7101,7 +6997,7 @@
    },
    {
     "word": "Hair metal",
-    "hint": "Haar"
+    "hint": "Glamlook"
    },
    {
     "word": "Symfonische metal",
@@ -7120,14 +7016,6 @@
     "hint": "Spaans"
    },
    {
-    "word": "Dansmuziek",
-    "hint": "Vloer"
-   },
-   {
-    "word": "Carnavalskraker",
-    "hint": "Feest"
-   },
-   {
     "word": "Kermismuziek",
     "hint": "Draaimolen"
    },
@@ -7144,16 +7032,8 @@
     "hint": "Demonstratie"
    },
    {
-    "word": "Wiegenlied",
-    "hint": "Kinderbed"
-   },
-   {
     "word": "Sprookjesmuziek",
     "hint": "Film"
-   },
-   {
-    "word": "Filmmuziek",
-    "hint": "Scène"
    },
    {
     "word": "Soundtrack",
@@ -7388,7 +7268,7 @@
    },
    {
     "word": "Raket",
-    "hint": "Hoog weg"
+    "hint": "Ruimtevaart"
    },
    {
     "word": "Kano",
@@ -7397,10 +7277,6 @@
    {
     "word": "Kajak",
     "hint": "Gesloten zitje"
-   },
-   {
-    "word": "Surfplank",
-    "hint": "Golven pakken"
    },
    {
     "word": "Paard en wagen",
@@ -7551,10 +7427,6 @@
     "hint": "Samen trappen"
    },
    {
-    "word": "Elektrische step",
-    "hint": "Stil en elektrisch"
-   },
-   {
     "word": "Tuktuk",
     "hint": "Driewielig in Azië"
    },
@@ -7616,7 +7488,7 @@
    },
    {
     "word": "Achterlicht",
-    "hint": "Rood achter"
+    "hint": "Rode lamp"
    },
    {
     "word": "Richtingaanwijzer",
@@ -7652,7 +7524,7 @@
    },
    {
     "word": "Ketting",
-    "hint": "Om de nek"
+    "hint": "Overbrengen"
    },
    {
     "word": "Pedaal",
@@ -7723,16 +7595,12 @@
     "hint": "Motor met extra"
    },
    {
-    "word": "Stuurwiel",
-    "hint": "Rond in handen"
-   },
-   {
     "word": "Gaspedaal",
     "hint": "Voet naar vloer"
    },
    {
     "word": "Motorkap",
-    "hint": "Metaal boven motor"
+    "hint": "Metalen klep"
    },
    {
     "word": "Remschijf",
@@ -7744,7 +7612,7 @@
    },
    {
     "word": "Motorblok",
-    "hint": "Hart motor"
+    "hint": "Cilinders"
    },
    {
     "word": "Carburateur",
@@ -7823,10 +7691,6 @@
     "hint": "Alleen voor grote"
    },
    {
-    "word": "Stoplicht",
-    "hint": "Wachten bij oranje"
-   },
-   {
     "word": "Wegwerkzaamheden",
     "hint": "Oranje hekken"
    },
@@ -7859,10 +7723,6 @@
     "hint": "Ondergronds parkeren"
    },
    {
-    "word": "Autoweg",
-    "hint": "Snelle baan"
-   },
-   {
     "word": "Trambaan",
     "hint": "Rails in straat"
    },
@@ -7877,10 +7737,6 @@
    {
     "word": "Fietsenrek",
     "hint": "Staand metaal"
-   },
-   {
-    "word": "Veerdienst",
-    "hint": "Heen en weer"
    },
    {
     "word": "Chauffeur",
@@ -7932,7 +7788,7 @@
    },
    {
     "word": "Trekker",
-    "hint": "Trekt de oplegger"
+    "hint": "Zware lading"
    },
    {
     "word": "Shuttle",
@@ -7941,10 +7797,6 @@
    {
     "word": "Monstertruck",
     "hint": "Enorme banden"
-   },
-   {
-    "word": "Terreinwagen",
-    "hint": "Grof terrein"
    },
    {
     "word": "Pendelbus",
@@ -7997,10 +7849,6 @@
    {
     "word": "Scootmobiel",
     "hint": "Voor minder mobiel"
-   },
-   {
-    "word": "Brommer",
-    "hint": "Zoemt zacht"
    },
    {
     "word": "Gyrocopter",
@@ -8176,7 +8024,7 @@
    },
    {
     "word": "Fietsmand",
-    "hint": "Mand voorop"
+    "hint": "Voorop"
    },
    {
     "word": "Kinderzitje",
@@ -8193,10 +8041,6 @@
    {
     "word": "Stadsfiets",
     "hint": "Mand en bel"
-   },
-   {
-    "word": "Motorfiets",
-    "hint": "Zwaar tweewiel"
    },
    {
     "word": "Nachttrein",
@@ -8235,10 +8079,6 @@
     "hint": "Stadscentrum"
    },
    {
-    "word": "Shuttlebus",
-    "hint": "Luchthaven"
-   },
-   {
     "word": "Sneeuwscooter",
     "hint": "Poolgebied"
    },
@@ -8247,20 +8087,8 @@
     "hint": "Ape-hangers"
    },
    {
-    "word": "Crossmotor",
-    "hint": "Modder"
-   },
-   {
     "word": "Enduro",
     "hint": "Bos"
-   },
-   {
-    "word": "Brommobiel",
-    "hint": "Senioren"
-   },
-   {
-    "word": "Eenwieler",
-    "hint": "Circus"
    },
    {
     "word": "Lorrie",
@@ -8273,10 +8101,6 @@
    {
     "word": "Betonmixer",
     "hint": "Bouwplaats"
-   },
-   {
-    "word": "Hijskraan",
-    "hint": "Haven"
    },
    {
     "word": "Bulldozer",
@@ -8296,7 +8120,7 @@
    },
    {
     "word": "Politiewagen",
-    "hint": "Blauwe"
+    "hint": "Zwaailicht"
    },
    {
     "word": "Motoragent",
@@ -8375,10 +8199,6 @@
     "hint": "Versneld"
    },
    {
-    "word": "Metrotrein",
-    "hint": "Ondergronds"
-   },
-   {
     "word": "Stoptrein",
     "hint": "Elk station"
    },
@@ -8419,10 +8239,6 @@
     "hint": "Oorlog"
    },
    {
-    "word": "Passagiersvliegtuig",
-    "hint": "Vakantie"
-   },
-   {
     "word": "Ultralight",
     "hint": "Lichtgewicht"
    },
@@ -8433,10 +8249,6 @@
    {
     "word": "Delta-vleugel",
     "hint": "Driehoek"
-   },
-   {
-    "word": "Ruimtevaartuig",
-    "hint": "Heelal"
    },
    {
     "word": "Maanlander",
@@ -8451,14 +8263,6 @@
     "hint": "Terugkeer"
    },
    {
-    "word": "Stoeltjeslift",
-    "hint": "Bergen"
-   },
-   {
-    "word": "Sleeplift",
-    "hint": "Skiën"
-   },
-   {
     "word": "Maglev",
     "hint": "Magnetisch"
    },
@@ -8467,24 +8271,12 @@
     "hint": "Vacuüm"
    },
    {
-    "word": "Kabelkar",
-    "hint": "Bergen"
-   },
-   {
     "word": "Zeilschip",
     "hint": "Masten"
    },
    {
-    "word": "Passagiersschip",
-    "hint": "Cruise"
-   },
-   {
     "word": "Onderzeeër",
     "hint": "Diep"
-   },
-   {
-    "word": "Duikboot",
-    "hint": "Periscoop"
    },
    {
     "word": "Torpedoboot",
@@ -8549,10 +8341,6 @@
    {
     "word": "Windsurfer",
     "hint": "Zeil"
-   },
-   {
-    "word": "Kitesurfer",
-    "hint": "Vlieger"
    },
    {
     "word": "Waterfiets",
@@ -8687,10 +8475,6 @@
     "hint": "Sportief"
    },
    {
-    "word": "Kever",
-    "hint": "Volkswagen"
-   },
-   {
     "word": "Bulli",
     "hint": "Busje"
    },
@@ -8736,7 +8520,7 @@
    },
    {
     "word": "SUV",
-    "hint": "Hoge"
+    "hint": "Hoge bodem"
    },
    {
     "word": "Minivan",
@@ -8757,10 +8541,6 @@
    {
     "word": "Bruidsauto",
     "hint": "Huwelijk"
-   },
-   {
-    "word": "Stretchlimo",
-    "hint": "Lang"
    },
    {
     "word": "Triumph",
@@ -8800,7 +8580,7 @@
    },
    {
     "word": "Velg",
-    "hint": "Rubber"
+    "hint": "Metalen ring"
    },
    {
     "word": "Spaak",
@@ -9011,20 +8791,12 @@
     "hint": "Precisie"
    },
    {
-    "word": "Uitlaatpijp",
-    "hint": "Rook"
-   },
-   {
     "word": "Katalysator",
     "hint": "Schadelijk"
    },
    {
     "word": "Brandstofpomp",
     "hint": "Tank"
-   },
-   {
-    "word": "Accubak",
-    "hint": "Stroom"
    },
    {
     "word": "Startkabels",
@@ -9055,10 +8827,6 @@
     "hint": "Koffie"
    },
    {
-    "word": "Oversteekplaats",
-    "hint": "Voetgangers"
-   },
-   {
     "word": "Viaduct",
     "hint": "Dal"
    },
@@ -9076,7 +8844,7 @@
    },
    {
     "word": "Overweg",
-    "hint": "Bomen"
+    "hint": "Slagboom"
    },
    {
     "word": "Perron",
@@ -9107,20 +8875,12 @@
     "hint": "Stekker"
    },
    {
-    "word": "Parkeerschijf",
-    "hint": "Tijd"
-   },
-   {
     "word": "Wegdek",
     "hint": "Onder"
    },
    {
     "word": "Asfalt",
     "hint": "Zwart"
-   },
-   {
-    "word": "Verkeersheuvel",
-    "hint": "Vertragen"
    },
    {
     "word": "Rijbaan",
@@ -9179,14 +8939,6 @@
     "hint": "Overvaart"
    },
    {
-    "word": "Rijtunnel",
-    "hint": "Berg"
-   },
-   {
-    "word": "Tolweg",
-    "hint": "Betalen"
-   },
-   {
     "word": "Parkeerwachter",
     "hint": "Boete"
    },
@@ -9205,10 +8957,6 @@
    {
     "word": "Luchtverkeersleider",
     "hint": "Toren"
-   },
-   {
-    "word": "Lokomotiefbestuurder",
-    "hint": "Machinist"
    },
    {
     "word": "Rangeerder",
@@ -9247,10 +8995,6 @@
     "hint": "Lading"
    },
    {
-    "word": "Vrachtrijder",
-    "hint": "Kilometers"
-   },
-   {
     "word": "Monteur",
     "hint": "Garage"
    },
@@ -9285,10 +9029,6 @@
    {
     "word": "Oplader",
     "hint": "Stroom"
-   },
-   {
-    "word": "Laadstation",
-    "hint": "Bliksem"
    },
    {
     "word": "Rijbewijs",
@@ -9363,10 +9103,6 @@
     "hint": "Actie"
    },
    {
-    "word": "Filevorming",
-    "hint": "Spits"
-   },
-   {
     "word": "Omleiding",
     "hint": "Bord"
    },
@@ -9377,10 +9113,6 @@
    {
     "word": "Pendelen",
     "hint": "Heen"
-   },
-   {
-    "word": "Autodelen",
-    "hint": "Gedeeld"
    },
    {
     "word": "Deelfiets",
@@ -9443,10 +9175,6 @@
     "hint": "Reclame"
    },
    {
-    "word": "Airship",
-    "hint": "Gas"
-   },
-   {
     "word": "Voetbalbus",
     "hint": "Supporters"
    },
@@ -9463,28 +9191,12 @@
     "hint": "Zwevend"
    },
    {
-    "word": "Intercitytrein",
-    "hint": "Grote steden"
-   },
-   {
     "word": "Spoorwagen",
     "hint": "Rails"
    },
    {
     "word": "Tandradtrein",
     "hint": "Helling"
-   },
-   {
-    "word": "Kabelspoor",
-    "hint": "Heuvel"
-   },
-   {
-    "word": "Gondelbaan",
-    "hint": "Lucht"
-   },
-   {
-    "word": "Stoeltjesbaan",
-    "hint": "Berg"
    },
    {
     "word": "Voertuig",
@@ -9497,26 +9209,6 @@
    {
     "word": "Camperplaats",
     "hint": "Kamperen"
-   },
-   {
-    "word": "Loopband",
-    "hint": "Lopen"
-   },
-   {
-    "word": "Bagagerek",
-    "hint": "Bovenop"
-   },
-   {
-    "word": "Bagageruimte",
-    "hint": "Achterin"
-   },
-   {
-    "word": "Stoelgordel",
-    "hint": "Klik"
-   },
-   {
-    "word": "Kinderstoeltje",
-    "hint": "Hoog"
    },
    {
     "word": "Stuurslot",
@@ -9535,10 +9227,6 @@
     "hint": "Zichtbaar"
    },
    {
-    "word": "Knipperlicht",
-    "hint": "Waarschuwen"
-   },
-   {
     "word": "Nachtzicht",
     "hint": "Donker"
    },
@@ -9551,18 +9239,6 @@
     "hint": "Foto"
    },
    {
-    "word": "Snelheidscamera",
-    "hint": "Cijfers"
-   },
-   {
-    "word": "Verkeerscamera",
-    "hint": "Bewaking"
-   },
-   {
-    "word": "Verkeersbegeleiding",
-    "hint": "Oranje"
-   },
-   {
     "word": "Verkeerskegel",
     "hint": "Oranje"
    },
@@ -9573,10 +9249,6 @@
    {
     "word": "Kilometerpaal",
     "hint": "Afstand"
-   },
-   {
-    "word": "Routebord",
-    "hint": "Nummer"
    },
    {
     "word": "Vliegtuigmotor",
@@ -9699,14 +9371,6 @@
     "hint": "Route"
    },
    {
-    "word": "Kanaalsluis",
-    "hint": "Hoogteverschil"
-   },
-   {
-    "word": "Passagiersterminal",
-    "hint": "Aanmeren"
-   },
-   {
     "word": "Rivierboot",
     "hint": "Stroom"
    },
@@ -9741,18 +9405,6 @@
    {
     "word": "Rendierslee",
     "hint": "Lapland"
-   },
-   {
-    "word": "Ski",
-    "hint": "Sneeuw"
-   },
-   {
-    "word": "Snowboard",
-    "hint": "Berg"
-   },
-   {
-    "word": "Rolschaatsen",
-    "hint": "Rollen"
    },
    {
     "word": "Monowiel",
@@ -9807,30 +9459,6 @@
     "hint": "Snel"
    },
    {
-    "word": "Driewielfiets",
-    "hint": "Stabiel"
-   },
-   {
-    "word": "Tricycle",
-    "hint": "Pedalen"
-   },
-   {
-    "word": "Vrachtauto",
-    "hint": "Laadbak"
-   },
-   {
-    "word": "Bestelauto",
-    "hint": "Pakketten"
-   },
-   {
-    "word": "Kipper",
-    "hint": "Zand"
-   },
-   {
-    "word": "Tankauto",
-    "hint": "Vloeistof"
-   },
-   {
     "word": "Koelwagen",
     "hint": "Vers"
    },
@@ -9871,14 +9499,6 @@
     "hint": "Grens"
    },
    {
-    "word": "Zwever",
-    "hint": "Lucht"
-   },
-   {
-    "word": "Ballon",
-    "hint": "Mand"
-   },
-   {
     "word": "Ruimteschip",
     "hint": "Sterren"
    },
@@ -9901,10 +9521,6 @@
    {
     "word": "Oprit",
     "hint": "Huis"
-   },
-   {
-    "word": "Afslag",
-    "hint": "Afrit"
    },
    {
     "word": "Knooppunt",
@@ -9931,10 +9547,6 @@
     "hint": "Borstels"
    },
    {
-    "word": "Parkeerdek",
-    "hint": "Verdieping"
-   },
-   {
     "word": "Pitstop",
     "hint": "Band"
    },
@@ -9951,20 +9563,12 @@
     "hint": "Rechte"
    },
    {
-    "word": "Karting",
-    "hint": "Klein"
-   },
-   {
     "word": "Startlijn",
     "hint": "Vlag"
    },
    {
     "word": "Finishlijn",
     "hint": "Winnaar"
-   },
-   {
-    "word": "Wandelpad",
-    "hint": "Lopen"
    },
    {
     "word": "Logistiek",
@@ -9993,14 +9597,6 @@
    {
     "word": "Excursie",
     "hint": "Uitstapje"
-   },
-   {
-    "word": "Autosnelweg",
-    "hint": "Vier rijstroken"
-   },
-   {
-    "word": "Autobaan",
-    "hint": "Duitsland"
    },
    {
     "word": "Hogesnelheidslijn",
@@ -10107,20 +9703,8 @@
     "hint": "Lift"
    },
    {
-    "word": "Kinderwagentje",
-    "hint": "Wandelen"
-   },
-   {
-    "word": "Buggy-wagen",
-    "hint": "Parc"
-   },
-   {
     "word": "Vouwwagen",
     "hint": "Kamperen"
-   },
-   {
-    "word": "Aanhangwagen",
-    "hint": "Trekhaak"
    },
    {
     "word": "Paardentram",
@@ -10153,10 +9737,6 @@
    {
     "word": "Zeppelinhangar",
     "hint": "Lucht"
-   },
-   {
-    "word": "Glider",
-    "hint": "Thermiek"
    },
    {
     "word": "Parapente",
@@ -10203,20 +9783,12 @@
     "hint": "Waakzaam"
    },
    {
-    "word": "Ferry",
-    "hint": "Overzetten"
-   },
-   {
     "word": "Jacht",
     "hint": "Rijke"
    },
    {
     "word": "Motorjacht",
     "hint": "Dek"
-   },
-   {
-    "word": "Zeilcatamaran",
-    "hint": "Twee rompen"
    },
    {
     "word": "Trimaran",
@@ -10231,40 +9803,12 @@
     "hint": "Slaapplaats"
    },
    {
-    "word": "Dinghy",
-    "hint": "Bijboot"
-   },
-   {
-    "word": "Schuitje",
-    "hint": "Sloot"
-   },
-   {
-    "word": "Vissersboot",
-    "hint": "Netten"
-   },
-   {
-    "word": "Vrachtboot",
-    "hint": "Lading"
-   },
-   {
-    "word": "Vrachtschepen",
-    "hint": "Haven"
-   },
-   {
-    "word": "Binnenschip",
-    "hint": "Kanaal"
-   },
-   {
     "word": "Duwbak",
     "hint": "Duwen"
    },
    {
     "word": "Pontonbrug",
     "hint": "Drijvend"
-   },
-   {
-    "word": "Houseboat",
-    "hint": "Woonschip"
    },
    {
     "word": "Woonboot",
@@ -10311,10 +9855,6 @@
     "hint": "Motor"
    },
    {
-    "word": "Brommerhelm",
-    "hint": "Hoofd"
-   },
-   {
     "word": "Motorhelm",
     "hint": "Veiligheid"
    },
@@ -10353,10 +9893,6 @@
    {
     "word": "Autoverhuur",
     "hint": "Sleutel"
-   },
-   {
-    "word": "Carpoolauto",
-    "hint": "Samen"
    },
    {
     "word": "Elektrische auto",
@@ -10443,10 +9979,6 @@
     "hint": "Filevrij"
    },
    {
-    "word": "Verkeersopstopping",
-    "hint": "Stilstand"
-   },
-   {
     "word": "Parkeervergunning",
     "hint": "Bewoners"
    },
@@ -10499,10 +10031,6 @@
     "hint": "Achter"
    },
    {
-    "word": "Kofferruimte",
-    "hint": "Laden"
-   },
-   {
     "word": "Handschoenenkastje",
     "hint": "Papieren"
    }
@@ -10543,7 +10071,7 @@
    },
    {
     "word": "Jas",
-    "hint": "Over de rest"
+    "hint": "Buitenlaag"
    },
    {
     "word": "Regenjas",
@@ -10743,7 +10271,7 @@
    },
    {
     "word": "Haarband",
-    "hint": "Retro haar"
+    "hint": "Retrolook"
    },
    {
     "word": "Oorwarmers",
@@ -10756,10 +10284,6 @@
    {
     "word": "Spijkerjasje",
     "hint": "Blauwe jas"
-   },
-   {
-    "word": "Mouwloze top",
-    "hint": "Zomers bovenstuk"
    },
    {
     "word": "Maillot",
@@ -10788,10 +10312,6 @@
    {
     "word": "Blazer",
     "hint": "Kantoorstijl"
-   },
-   {
-    "word": "Hemdje",
-    "hint": "Onder het shirt"
    },
    {
     "word": "Boxershort",
@@ -10827,7 +10347,7 @@
    },
    {
     "word": "Oorbel",
-    "hint": "Aan het oor"
+    "hint": "Sieraad"
    },
    {
     "word": "Broche",
@@ -10843,11 +10363,11 @@
    },
    {
     "word": "Rugzak",
-    "hint": "Stevig op rug"
+    "hint": "Wandelbagage"
    },
    {
     "word": "Handtas",
-    "hint": "Kleine tas"
+    "hint": "Damesaccessoire"
    },
    {
     "word": "Haarspeld",
@@ -10983,7 +10503,7 @@
    },
    {
     "word": "Plateauzolen",
-    "hint": "Dikke zool"
+    "hint": "Verhoogd"
    },
    {
     "word": "Derby",
@@ -10995,7 +10515,7 @@
    },
    {
     "word": "Enkellaarzen",
-    "hint": "Tot de enkel"
+    "hint": "Halfhoog"
    },
    {
     "word": "Waterschoenen",
@@ -11016,10 +10536,6 @@
    {
     "word": "Skischoenen",
     "hint": "Stijf en warm"
-   },
-   {
-    "word": "Sloffen",
-    "hint": "Thuis en lui"
    },
    {
     "word": "Katoen",
@@ -11064,10 +10580,6 @@
    {
     "word": "Fleece",
     "hint": "Pluizig en warm"
-   },
-   {
-    "word": "Velours",
-    "hint": "Fluweelachtig"
    },
    {
     "word": "Chiffon",
@@ -11198,18 +10710,6 @@
     "hint": "Leer voor rit"
    },
    {
-    "word": "Leren jack",
-    "hint": "Stoer leer"
-   },
-   {
-    "word": "Kostuum",
-    "hint": "Driedelig"
-   },
-   {
-    "word": "Smokingjasje",
-    "hint": "Zwart met revers"
-   },
-   {
     "word": "Visserstrui",
     "hint": "Dikke kabels"
    },
@@ -11228,14 +10728,6 @@
    {
     "word": "Tanktop",
     "hint": "Dunne bandjes"
-   },
-   {
-    "word": "Sweater",
-    "hint": "Losse trui"
-   },
-   {
-    "word": "Gebreide trui",
-    "hint": "Handwerk"
    },
    {
     "word": "Doorzichtig bovenstuk",
@@ -11258,10 +10750,6 @@
     "hint": "Haar droog"
    },
    {
-    "word": "Zwemslip",
-    "hint": "Strak voor zwemmen"
-   },
-   {
     "word": "Zwembroek",
     "hint": "Bij het water"
    },
@@ -11275,7 +10763,7 @@
    },
    {
     "word": "Lederhosen",
-    "hint": "Beiers en lederen"
+    "hint": "Beierse broek"
    },
    {
     "word": "Klederdracht",
@@ -11314,20 +10802,12 @@
     "hint": "Wijde zit"
    },
    {
-    "word": "Stretchbroek",
-    "hint": "Rekt mee"
-   },
-   {
     "word": "Sweatshirt",
     "hint": "Zachte trui"
    },
    {
     "word": "Zomerjurk",
     "hint": "Licht en luchtig"
-   },
-   {
-    "word": "Regenlaarzen",
-    "hint": "Rubber om been"
    },
    {
     "word": "Slobbertrui",
@@ -11394,10 +10874,6 @@
     "hint": "Festivalweekend"
    },
    {
-    "word": "Tuxedo",
-    "hint": "Galadiner"
-   },
-   {
     "word": "Frac",
     "hint": "Dirigent"
    },
@@ -11412,10 +10888,6 @@
    {
     "word": "Stormjas",
     "hint": "Noordzee"
-   },
-   {
-    "word": "Kraagje",
-    "hint": "Overhemd"
    },
    {
     "word": "Veldjas",
@@ -11454,10 +10926,6 @@
     "hint": "Rimpels"
    },
    {
-    "word": "Lamswol",
-    "hint": "Schapen"
-   },
-   {
     "word": "Angora",
     "hint": "Konijn"
    },
@@ -11480,10 +10948,6 @@
    {
     "word": "Neopreen",
     "hint": "Duikpak"
-   },
-   {
-    "word": "Polyamide",
-    "hint": "Synthetisch"
    },
    {
     "word": "Acryl",
@@ -11556,10 +11020,6 @@
    {
     "word": "Parelsnoer",
     "hint": "Chique avond"
-   },
-   {
-    "word": "Paraplu",
-    "hint": "Druppels"
    },
    {
     "word": "Gesp",
@@ -11674,10 +11134,6 @@
     "hint": "Sneeuwdag"
    },
    {
-    "word": "Gummilaars",
-    "hint": "Modder"
-   },
-   {
     "word": "Crinoline",
     "hint": "Victoriaans reif"
    },
@@ -11722,10 +11178,6 @@
     "hint": "Zomers gestreept"
    },
    {
-    "word": "Sateen",
-    "hint": "Glanskatoen"
-   },
-   {
     "word": "Calico",
     "hint": "Indiase stad"
    },
@@ -11766,10 +11218,6 @@
     "hint": "Pampa"
    },
    {
-    "word": "Windbreaker",
-    "hint": "Hardlopen"
-   },
-   {
     "word": "Dunjas",
     "hint": "Veren"
    },
@@ -11792,10 +11240,6 @@
    {
     "word": "Mackintosh",
     "hint": "Schotse uitvinder"
-   },
-   {
-    "word": "Dinnerjasje",
-    "hint": "Avondfeest"
    },
    {
     "word": "Waxjas",
@@ -11934,10 +11378,6 @@
     "hint": "Gymles"
    },
    {
-    "word": "Gymschoen",
-    "hint": "Sportzaal"
-   },
-   {
     "word": "Skibril",
     "hint": "Piste"
    },
@@ -11964,10 +11404,6 @@
    {
     "word": "Duikpak",
     "hint": "Onderwater"
-   },
-   {
-    "word": "Fietsbroek",
-    "hint": "Zadelpad"
    },
    {
     "word": "Schoolschort",
@@ -12026,38 +11462,6 @@
     "hint": "Meisjes"
    },
    {
-    "word": "Parasol",
-    "hint": "Terras"
-   },
-   {
-    "word": "Lorgnet",
-    "hint": "Operabezoek"
-   },
-   {
-    "word": "Waaier",
-    "hint": "Hitte"
-   },
-   {
-    "word": "Portemonnee",
-    "hint": "Geldvoorraad"
-   },
-   {
-    "word": "Etui",
-    "hint": "Brilhouder"
-   },
-   {
-    "word": "Sleutelhanger",
-    "hint": "Souvenir"
-   },
-   {
-    "word": "Schouderriem",
-    "hint": "Fotograaf"
-   },
-   {
-    "word": "Brillenkoord",
-    "hint": "Ouderen"
-   },
-   {
     "word": "Pinkring",
     "hint": "Verloving"
    },
@@ -12094,10 +11498,6 @@
     "hint": "Lang sieraad"
    },
    {
-    "word": "Oxfordschoen",
-    "hint": "Veters"
-   },
-   {
     "word": "Overknielaars",
     "hint": "Lange schacht"
    },
@@ -12126,20 +11526,12 @@
     "hint": "Kattenpoot"
    },
    {
-    "word": "Snowboots",
-    "hint": "Sneeuwballen"
-   },
-   {
     "word": "Georgette",
     "hint": "Doorschijnend"
    },
    {
     "word": "Chintz",
     "hint": "Bloemenprint"
-   },
-   {
-    "word": "Toile",
-    "hint": "Schilderdoek"
    },
    {
     "word": "Canvas",
@@ -12168,10 +11560,6 @@
    {
     "word": "Lurex",
     "hint": "Glinsterdraad"
-   },
-   {
-    "word": "Elastaan",
-    "hint": "Rekvezel"
    },
    {
     "word": "Vinyl",
@@ -12210,10 +11598,6 @@
     "hint": "Feestelijke"
    },
    {
-    "word": "Waistcoat",
-    "hint": "Ouderwets vest"
-   },
-   {
     "word": "Thermoshirt",
     "hint": "Basislaag"
    },
@@ -12228,10 +11612,6 @@
    {
     "word": "Regenbroek",
     "hint": "Plassen"
-   },
-   {
-    "word": "Bikinitop",
-    "hint": "Stranddag"
    },
    {
     "word": "Tankini",
@@ -12270,10 +11650,6 @@
     "hint": "Zeelieden"
    },
    {
-    "word": "Joggingpak",
-    "hint": "Ochtendloop"
-   },
-   {
     "word": "Wielerbroek",
     "hint": "Zadelcomfort"
    },
@@ -12288,10 +11664,6 @@
    {
     "word": "Dasclip",
     "hint": "Zakelijk"
-   },
-   {
-    "word": "Kniesok",
-    "hint": "Schooluniform"
    },
    {
     "word": "Voetbalshirt",
@@ -12507,7 +11879,7 @@
    },
    {
     "word": "Nachtpon",
-    "hint": "Winterse nachten"
+    "hint": "Slaaptenue"
    },
    {
     "word": "Haarnet",
@@ -12520,10 +11892,6 @@
    {
     "word": "Galon",
     "hint": "Gouden rand"
-   },
-   {
-    "word": "Lanyard",
-    "hint": "Congres"
    },
    {
     "word": "Ordeketen",
@@ -12539,7 +11907,7 @@
    },
    {
     "word": "Horlogeband",
-    "hint": "Polsband"
+    "hint": "Polsklem"
    },
    {
     "word": "Leesbril",
@@ -12548,10 +11916,6 @@
    {
     "word": "Plateausneaker",
     "hint": "Dikke zool"
-   },
-   {
-    "word": "Badslipper",
-    "hint": "Sauna"
    },
    {
     "word": "Hakschoen",
@@ -12570,16 +11934,8 @@
     "hint": "Kegels"
    },
    {
-    "word": "Ruiterlaars",
-    "hint": "Stijgbeugel"
-   },
-   {
     "word": "Lakschoen",
     "hint": "Glimmend"
-   },
-   {
-    "word": "Strandschoen",
-    "hint": "Zand"
    },
    {
     "word": "Jurkschoen",
@@ -12738,10 +12094,6 @@
     "hint": "Schoonheid"
    },
    {
-    "word": "Ovenhandschoen",
-    "hint": "Keuken"
-   },
-   {
     "word": "Reptielenriem",
     "hint": "Krokodil"
    },
@@ -12774,20 +12126,12 @@
     "hint": "Herfstwandeling"
    },
    {
-    "word": "Gilet met capuchon",
-    "hint": "Wandelpad"
-   },
-   {
     "word": "Carrévest",
     "hint": "Jachtpartij"
    },
    {
     "word": "Sneeuwlaarzen",
     "hint": "Pistes"
-   },
-   {
-    "word": "Bergschoen",
-    "hint": "Alpen"
    },
    {
     "word": "Klimgordel",
@@ -12906,10 +12250,6 @@
     "hint": "Westernstijl"
    },
    {
-    "word": "Vichy",
-    "hint": "Frans kuuroord"
-   },
-   {
     "word": "Hawaiihemd",
     "hint": "Strandfeest"
    },
@@ -12956,10 +12296,6 @@
    {
     "word": "Kamerjas",
     "hint": "Ochtendrust"
-   },
-   {
-    "word": "Hipsterslip",
-    "hint": "Lage taille"
    },
    {
     "word": "Zweetpak",
@@ -13018,10 +12354,6 @@
     "hint": "Japans"
    },
    {
-    "word": "Mules",
-    "hint": "Open hiel"
-   },
-   {
     "word": "Laars met plateau",
     "hint": "Jaren zeventig"
    },
@@ -13068,10 +12400,6 @@
    {
     "word": "Ramie",
     "hint": "Brandnetel"
-   },
-   {
-    "word": "Lyocell",
-    "hint": "Houtpulp"
    },
    {
     "word": "Cupro",
@@ -13210,10 +12538,6 @@
     "hint": "Vierkant"
    },
    {
-    "word": "Crepon",
-    "hint": "Gekreukt"
-   },
-   {
     "word": "Kameelhaar",
     "hint": "Woestijnhuisdier"
    },
@@ -13228,14 +12552,6 @@
    {
     "word": "Qiviut",
     "hint": "Muskusos"
-   },
-   {
-    "word": "Terrycloth",
-    "hint": "Handdoekstof"
-   },
-   {
-    "word": "Melton",
-    "hint": "Dikke wol"
    },
    {
     "word": "Cheviot",
@@ -13282,28 +12598,8 @@
     "hint": "Notaris"
    },
    {
-    "word": "Smartwatch",
-    "hint": "Stappenteller"
-   },
-   {
-    "word": "Fitnessband",
-    "hint": "Hartslag"
-   },
-   {
-    "word": "Oogmasker",
-    "hint": "Slapen"
-   },
-   {
-    "word": "Gehoorbeschermers",
-    "hint": "Schietbaan"
-   },
-   {
     "word": "Babyslofjes",
     "hint": "Eerste schoentjes"
-   },
-   {
-    "word": "Kniebroekje",
-    "hint": "Kleuter"
    },
    {
     "word": "Lichtschoen",
@@ -13392,10 +12688,6 @@
    {
     "word": "Oorstekers",
     "hint": "Zonder klem"
-   },
-   {
-    "word": "Sabot",
-    "hint": "Frans houtschoen"
    },
    {
     "word": "Lawn",
@@ -13526,10 +12818,6 @@
     "hint": "Zakelijk"
    },
    {
-    "word": "Overhemdblouse",
-    "hint": "Losvallend"
-   },
-   {
     "word": "Tuniekjurk",
     "hint": "Romeinen"
    },
@@ -13566,10 +12854,6 @@
     "hint": "Huwelijksreis"
    },
    {
-    "word": "Wollen sokken",
-    "hint": "Oma"
-   },
-   {
     "word": "Wandelsokken",
     "hint": "Blaren"
    },
@@ -13588,10 +12872,6 @@
    {
     "word": "Sweaterjurk",
     "hint": "Gebreid winter"
-   },
-   {
-    "word": "Halflange broek",
-    "hint": "Golfbaan"
    },
    {
     "word": "Strandjas",
@@ -13798,11 +13078,11 @@
    },
    {
     "word": "Kleurboek",
-    "hint": "Kleuren binnen lijntjes"
+    "hint": "Ontspannen"
    },
    {
     "word": "Quilten",
-    "hint": "Lappendeken"
+    "hint": "Naaiwerk"
    },
    {
     "word": "Borduren",
@@ -13965,10 +13245,6 @@
     "hint": "Plank in sneeuw"
    },
    {
-    "word": "Skeeleren",
-    "hint": "Wielen onder schoen"
-   },
-   {
     "word": "Roeien",
     "hint": "Riemen en ritme"
    },
@@ -13978,7 +13254,7 @@
    },
    {
     "word": "Zeilen",
-    "hint": "Wind in zeil"
+    "hint": "Wind en water"
    },
    {
     "word": "Windsurfen",
@@ -14093,10 +13369,6 @@
     "hint": "Schijven en bakken"
    },
    {
-    "word": "Petanque",
-    "hint": "Kogels naar cirkel"
-   },
-   {
     "word": "Minigolf",
     "hint": "Kleine baan"
    },
@@ -14162,7 +13434,7 @@
    },
    {
     "word": "Stempelen",
-    "hint": "Stempels en inkt"
+    "hint": "Inkt en papier"
    },
    {
     "word": "Kalligrafie",
@@ -14370,7 +13642,7 @@
    },
    {
     "word": "Speleologie",
-    "hint": "Grotten in"
+    "hint": "Donkere holen"
    },
    {
     "word": "Bergbeklimmen",
@@ -14383,10 +13655,6 @@
    {
     "word": "Hondensport",
     "hint": "Hindernis en fluit"
-   },
-   {
-    "word": "Hondentraining",
-    "hint": "Zitten en blijven"
    },
    {
     "word": "Oldtimers restaureren",
@@ -14471,10 +13739,6 @@
    {
     "word": "Vliegvissen",
     "hint": "Kunstaas"
-   },
-   {
-    "word": "Hengelen",
-    "hint": "Meer"
    },
    {
     "word": "Bootvaren",
@@ -14631,10 +13895,6 @@
    {
     "word": "Mennen",
     "hint": "Koets"
-   },
-   {
-    "word": "Freediving",
-    "hint": "Zonder tank"
    },
    {
     "word": "IJsvissen",
@@ -14849,10 +14109,6 @@
     "hint": "Hoofdstukken"
    },
    {
-    "word": "Dichten",
-    "hint": "Rijm"
-   },
-   {
     "word": "Vertalen",
     "hint": "Taal"
    },
@@ -14891,10 +14147,6 @@
    {
     "word": "Pizza bakken",
     "hint": "Oven"
-   },
-   {
-    "word": "Kanovaren",
-    "hint": "Peddel"
    },
    {
     "word": "Flyboarden",
@@ -14937,10 +14189,6 @@
     "hint": "Crashmat"
    },
    {
-    "word": "Touwklimmen",
-    "hint": "Gymzaal"
-   },
-   {
     "word": "Turnen",
     "hint": "Balk"
    },
@@ -14957,10 +14205,6 @@
     "hint": "Neusklem"
    },
    {
-    "word": "Discgolf",
-    "hint": "Mand"
-   },
-   {
     "word": "Paintball",
     "hint": "Verfbollen"
    },
@@ -14971,10 +14215,6 @@
    {
     "word": "Airsoft",
     "hint": "Veldspel"
-   },
-   {
-    "word": "Floret",
-    "hint": "Schermzaal"
    },
    {
     "word": "Ringsteken",
@@ -15054,7 +14294,7 @@
    },
    {
     "word": "Tuba",
-    "hint": "Brommer"
+    "hint": "Laagste blazer"
    },
    {
     "word": "Hoorn",
@@ -15165,10 +14405,6 @@
     "hint": "Casino"
    },
    {
-    "word": "Kegelen",
-    "hint": "Pinnen"
-   },
-   {
     "word": "Tafelvoetbal",
     "hint": "Stangen"
    },
@@ -15209,10 +14445,6 @@
     "hint": "Kaartjes"
    },
    {
-    "word": "Dineren met vrienden",
-    "hint": "Gourmet"
-   },
-   {
     "word": "Boekenclub",
     "hint": "Discussie"
    },
@@ -15221,28 +14453,12 @@
     "hint": "Ingrediënten"
    },
    {
-    "word": "Vrijwilligerswerk",
-    "hint": "Buurt"
-   },
-   {
     "word": "Stoelendans",
     "hint": "Muziek stopt"
    },
    {
-    "word": "Netwerken",
-    "hint": "Visitekaartje"
-   },
-   {
-    "word": "Pubquiz",
-    "hint": "Kroeg"
-   },
-   {
     "word": "Mindfulness",
     "hint": "Ademhaling"
-   },
-   {
-    "word": "Journaling",
-    "hint": "Notities"
    },
    {
     "word": "Ansichtkaarten sturen",
@@ -15275,10 +14491,6 @@
    {
     "word": "Kombucha brouwen",
     "hint": "Scoby"
-   },
-   {
-    "word": "Koffie zetten",
-    "hint": "Druppelen"
    },
    {
     "word": "Macarons maken",
@@ -15363,10 +14575,6 @@
    {
     "word": "HIIT",
     "hint": "Intervallen"
-   },
-   {
-    "word": "Step aerobics",
-    "hint": "Bankje"
    },
    {
     "word": "Bootcamp",
@@ -15473,10 +14681,6 @@
     "hint": "Vouwblad"
    },
    {
-    "word": "Papiervouwen",
-    "hint": "Kraanvogel"
-   },
-   {
     "word": "Typografie",
     "hint": "Vormgeving"
    },
@@ -15518,7 +14722,7 @@
    },
    {
     "word": "Zeepbellen blazen",
-    "hint": "Zeepsop"
+    "hint": "Blaaspijpje"
    },
    {
     "word": "Schaakclub",
@@ -15547,10 +14751,6 @@
    {
     "word": "Operazang",
     "hint": "Arie"
-   },
-   {
-    "word": "Jazzimprovisatie",
-    "hint": "Solo"
    },
    {
     "word": "Mandoline",
@@ -15593,16 +14793,8 @@
     "hint": "Mengpaneel"
    },
    {
-    "word": "Tekstschrijven",
-    "hint": "Refrein"
-   },
-   {
     "word": "Componeren",
     "hint": "Partituur"
-   },
-   {
-    "word": "Fluiten",
-    "hint": "Lippen"
    },
    {
     "word": "Gospelzang",
@@ -15697,16 +14889,12 @@
     "hint": "Kikkervisje"
    },
    {
-    "word": "Vissen kweken",
-    "hint": "Vijver"
-   },
-   {
     "word": "Knikkeren",
     "hint": "Kinderspel"
    },
    {
     "word": "Touwtjespringen",
-    "hint": "Kinderlied"
+    "hint": "Buitenspel"
    },
    {
     "word": "Hinkelen",
@@ -15754,7 +14942,7 @@
    },
    {
     "word": "Boekenruilen",
-    "hint": "Ruilkast"
+    "hint": "Wisselkast"
    },
    {
     "word": "Poetry slam",
@@ -15765,16 +14953,8 @@
     "hint": "Staand peddelen"
    },
    {
-    "word": "Fietsroute plannen",
-    "hint": "Kaart"
-   },
-   {
     "word": "Ultimate",
     "hint": "Schijfsport"
-   },
-   {
-    "word": "Flagfootball",
-    "hint": "Vlaggetjes"
    },
    {
     "word": "American football",
@@ -15961,10 +15141,6 @@
     "hint": "Bladvorm"
    },
    {
-    "word": "Paddenstoelen kweken",
-    "hint": "Substraat"
-   },
-   {
     "word": "Kassen beheren",
     "hint": "Broeibak"
    },
@@ -15979,10 +15155,6 @@
    {
     "word": "Vier op een rij",
     "hint": "Schijven"
-   },
-   {
-    "word": "Ludo",
-    "hint": "Pionnen"
    },
    {
     "word": "Galgje",
@@ -16083,10 +15255,6 @@
    {
     "word": "Aromatherapie",
     "hint": "Etherische olie"
-   },
-   {
-    "word": "Ontspullen",
-    "hint": "Minimalisme"
    },
    {
     "word": "Reisdagboek",
@@ -16191,10 +15359,6 @@
    {
     "word": "Gaelic football",
     "hint": "Ierland"
-   },
-   {
-    "word": "Muurklimmen",
-    "hint": "Klimwand"
    },
    {
     "word": "Wadlopen",
@@ -16342,7 +15506,7 @@
    },
    {
     "word": "Fotojournalistiek",
-    "hint": "Persfoto"
+    "hint": "Nieuwsbeeld"
    },
    {
     "word": "Reportages maken",
@@ -16351,10 +15515,6 @@
    {
     "word": "Kinderboeken schrijven",
     "hint": "Illustratie"
-   },
-   {
-    "word": "Kattenopvang",
-    "hint": "Vrijwilliger"
    },
    {
     "word": "Alpacawandelen",
@@ -16449,24 +15609,8 @@
     "hint": "Envelop"
    },
    {
-    "word": "Kinderfeestjes organiseren",
-    "hint": "Verjaardag"
-   },
-   {
-    "word": "Bruiloften plannen",
-    "hint": "Draaiboek"
-   },
-   {
-    "word": "Tafelschikking",
-    "hint": "Servetten"
-   },
-   {
     "word": "Tafeldecoreren",
     "hint": "Kaarsen"
-   },
-   {
-    "word": "Schoenen poetsen",
-    "hint": "Glans"
    },
    {
     "word": "Kleding repareren",
@@ -16545,10 +15689,6 @@
     "hint": "Hoed"
    },
    {
-    "word": "Broodjes bakken",
-    "hint": "Deeg rijzen"
-   },
-   {
     "word": "Croissants bakken",
     "hint": "Laminaat"
    },
@@ -16575,10 +15715,6 @@
    {
     "word": "Hummus maken",
     "hint": "Kikkererwten"
-   },
-   {
-    "word": "Kaas rijpen",
-    "hint": "Kelder"
    },
    {
     "word": "Windmeten",
@@ -16633,10 +15769,6 @@
     "hint": "Stemvork"
    },
    {
-    "word": "Rapbattles",
-    "hint": "Woordspel"
-   },
-   {
     "word": "Freestylen",
     "hint": "Kruisvers"
    },
@@ -16645,24 +15777,12 @@
     "hint": "Figuren"
    },
    {
-    "word": "Modelspoorbaan",
-    "hint": "Lokomotief"
-   },
-   {
-    "word": "Miniatuurtuinen",
-    "hint": "Diorama"
-   },
-   {
     "word": "Diorama's maken",
     "hint": "Schaalmodel"
    },
    {
     "word": "Vliegerwedstrijden",
     "hint": "Windkracht"
-   },
-   {
-    "word": "Tuinaanleg",
-    "hint": "Border"
    },
    {
     "word": "Bloembollen kweken",
@@ -16738,10 +15858,6 @@
    {
     "word": "Nieuwjaar",
     "hint": "Aftellen om twaalf"
-   },
-   {
-    "word": "Oud en Nieuw",
-    "hint": "Avond vol vonken"
    },
    {
     "word": "Valentijnsdag",
@@ -16825,7 +15941,7 @@
    },
    {
     "word": "Vrijgezellenfeest",
-    "hint": "Laatste avond vrij"
+    "hint": "Laatste rondje"
    },
    {
     "word": "Kinderfeestje",
@@ -16909,11 +16025,11 @@
    },
    {
     "word": "Kerstavond",
-    "hint": "Vooravond van feest"
+    "hint": "Kaarslicht"
    },
    {
     "word": "Oudejaarsavond",
-    "hint": "Laatste avond jaar"
+    "hint": "Klokslag"
    },
    {
     "word": "Oliebollen",
@@ -16965,7 +16081,7 @@
    },
    {
     "word": "Zomerfeest",
-    "hint": "Tuinfeest met parasols"
+    "hint": "Zonneschijn"
    },
    {
     "word": "Vuurwerk",
@@ -16977,7 +16093,7 @@
    },
    {
     "word": "Kerststal",
-    "hint": "Beeldjes in stal"
+    "hint": "Herder"
    },
    {
     "word": "Paasontbijt",
@@ -16986,10 +16102,6 @@
    {
     "word": "Paasvuur",
     "hint": "Vlammen op heuvel"
-   },
-   {
-    "word": "Jaarwisseling",
-    "hint": "Einde van jaar"
    },
    {
     "word": "Nieuwjaarsreceptie",
@@ -17357,7 +16469,7 @@
    },
    {
     "word": "Trouwring",
-    "hint": "Ring om vinger"
+    "hint": "Gouden band"
    },
    {
     "word": "Gouden bruiloft",
@@ -17388,20 +16500,12 @@
     "hint": "Snel en hoog"
    },
    {
-    "word": "Vlooienmarkt",
-    "hint": "Tweedehands schatten"
-   },
-   {
-    "word": "Rommelmarkt",
-    "hint": "Spullen voor weinig"
-   },
-   {
     "word": "Braderie",
     "hint": "Straat vol koopjes"
    },
    {
     "word": "Dorpsfeest",
-    "hint": "Heel het dorp"
+    "hint": "Hele gemeenschap"
    },
    {
     "word": "Buurtbarbecue",
@@ -17426,10 +16530,6 @@
    {
     "word": "Tombola",
     "hint": "Lootjes trekken"
-   },
-   {
-    "word": "Veiling",
-    "hint": "Hoogste bod"
    },
    {
     "word": "Ballonvaart",
@@ -17513,7 +16613,7 @@
    },
    {
     "word": "Vogelschieten",
-    "hint": "Vogel op paal"
+    "hint": "Schutterij"
    },
    {
     "word": "Bruidsschat",
@@ -17521,7 +16621,7 @@
    },
    {
     "word": "Bruidsmeisje",
-    "hint": "Naast de bruid"
+    "hint": "Hoofdvriendin"
    },
    {
     "word": "Getuige",
@@ -17561,7 +16661,7 @@
    },
    {
     "word": "Koffietafel",
-    "hint": "Koffie en gebak"
+    "hint": "Gebak"
    },
    {
     "word": "Bevrijdingsfestival",
@@ -17952,10 +17052,6 @@
     "hint": "Mayonaise"
    },
    {
-    "word": "Krentenbol",
-    "hint": "Ontbijt"
-   },
-   {
     "word": "Vlaggenlijn",
     "hint": "Touw"
    },
@@ -18012,10 +17108,6 @@
     "hint": "Walsen"
    },
    {
-    "word": "Carnavalsfeest",
-    "hint": "Polonaise"
-   },
-   {
     "word": "Polonaise",
     "hint": "Rij"
    },
@@ -18052,14 +17144,6 @@
     "hint": "Catwalk"
    },
    {
-    "word": "Kunstmarkt",
-    "hint": "Schilders"
-   },
-   {
-    "word": "Boekenbeurs",
-    "hint": "Auteurs"
-   },
-   {
     "word": "Filmfestival",
     "hint": "Gouden palm"
    },
@@ -18074,10 +17158,6 @@
    {
     "word": "Huisfeest",
     "hint": "Gastheer"
-   },
-   {
-    "word": "Jaarbeurs",
-    "hint": "Standhouders"
    },
    {
     "word": "Verjaardagskrans",
@@ -18180,10 +17260,6 @@
     "hint": "Kaassaus"
    },
    {
-    "word": "Gehaktballen",
-    "hint": "Tomatensaus"
-   },
-   {
     "word": "Kipsaté",
     "hint": "Pindasaus"
    },
@@ -18192,20 +17268,12 @@
     "hint": "Rijstvel"
    },
    {
-    "word": "Spring rolls",
-    "hint": "Frituur"
-   },
-   {
     "word": "Gyoza",
     "hint": "Vouwen"
    },
    {
     "word": "Kaasfondue",
     "hint": "Pot"
-   },
-   {
-    "word": "Gehaktbrood",
-    "hint": "Plakje"
    },
    {
     "word": "Kerstrollade",
@@ -18218,10 +17286,6 @@
    {
     "word": "Tompouce",
     "hint": "Roze glazuur"
-   },
-   {
-    "word": "Appelflap",
-    "hint": "Bakkerij"
    },
    {
     "word": "Bossche bol",
@@ -18341,7 +17405,7 @@
    },
    {
     "word": "Feestbeest",
-    "hint": "Feestganger"
+    "hint": "Vrolijke gast"
    },
    {
     "word": "Festivalpolsbandje",
@@ -18384,10 +17448,6 @@
     "hint": "Spiegels"
    },
    {
-    "word": "Walkman",
-    "hint": "Muziekspeler"
-   },
-   {
     "word": "Cassettebandje",
     "hint": "Mixtape"
    },
@@ -18406,10 +17466,6 @@
    {
     "word": "Vuurwerkshow",
     "hint": "Kanonschot"
-   },
-   {
-    "word": "Oudejaarsnacht",
-    "hint": "Klokslag"
    },
    {
     "word": "Nieuwjaarsbrunch",
@@ -18433,7 +17489,7 @@
    },
    {
     "word": "Glühwijnavond",
-    "hint": "Hut"
+    "hint": "Winterse kraam"
    },
    {
     "word": "Vuurkorfavond",
@@ -18496,10 +17552,6 @@
     "hint": "Hoed"
    },
    {
-    "word": "Eerste werkdag",
-    "hint": "Koffie"
-   },
-   {
     "word": "Sollicitatieborrel",
     "hint": "Nerveus"
    },
@@ -18514,10 +17566,6 @@
    {
     "word": "Personeelsfeest",
     "hint": "Vrijdagmiddag"
-   },
-   {
-    "word": "Gouden handdruk",
-    "hint": "Afscheid"
    },
    {
     "word": "Uitzwaaien",
@@ -18538,10 +17586,6 @@
    {
     "word": "Eerste steen",
     "hint": "Metselaar"
-   },
-   {
-    "word": "Speech",
-    "hint": "Microfoon"
    },
    {
     "word": "Huldeblijk",
@@ -18576,10 +17620,6 @@
     "hint": "Ledenlijst"
    },
    {
-    "word": "Paasvuurfeest",
-    "hint": "Rook"
-   },
-   {
     "word": "Paasjacht",
     "hint": "Eieren zoeken"
    },
@@ -18612,16 +17652,8 @@
     "hint": "Rondedans"
    },
    {
-    "word": "Wijnlezing",
-    "hint": "Druivenpers"
-   },
-   {
     "word": "Herfstmarkt",
     "hint": "Pompoen"
-   },
-   {
-    "word": "Halloweenfeest",
-    "hint": "Pompoenlantaarn"
    },
    {
     "word": "Kostuumwedstrijd",
@@ -18648,18 +17680,6 @@
     "hint": "Angst"
    },
    {
-    "word": "Sinterklaasjournaal",
-    "hint": "Televisie"
-   },
-   {
-    "word": "Driekoningenzingen",
-    "hint": "Ster"
-   },
-   {
-    "word": "Kerstnachtdienst",
-    "hint": "Kerk"
-   },
-   {
     "word": "Kerstversiering",
     "hint": "Ornamenten"
    },
@@ -18670,10 +17690,6 @@
    {
     "word": "Paasstokken",
     "hint": "Vuur"
-   },
-   {
-    "word": "Pinksterbloem",
-    "hint": "Lente"
    },
    {
     "word": "Koningsspelen",
@@ -18690,10 +17706,6 @@
    {
     "word": "Dierendag",
     "hint": "Huisdier"
-   },
-   {
-    "word": "Internationale Vrouwendag",
-    "hint": "Gelijkheid"
    },
    {
     "word": "Galentine's Day",
@@ -18718,10 +17730,6 @@
    {
     "word": "Filmpremière",
     "hint": "Rode loper"
-   },
-   {
-    "word": "Première",
-    "hint": "Zaal vol"
    },
    {
     "word": "Prijsuitreiking",
@@ -18876,10 +17884,6 @@
     "hint": "Houten staven"
    },
    {
-    "word": "Wie is de mol",
-    "hint": "Verborgen"
-   },
-   {
     "word": "Casinoavond",
     "hint": "Roulette"
    },
@@ -18894,10 +17898,6 @@
    {
     "word": "Kienen",
     "hint": "Nummerbord"
-   },
-   {
-    "word": "Rad van fortuin",
-    "hint": "Draaien"
    },
    {
     "word": "Gezichtsschilderen",
@@ -18960,10 +17960,6 @@
     "hint": "Ring"
    },
    {
-    "word": "Trouwbeurs",
-    "hint": "Jurkjes"
-   },
-   {
     "word": "Bruidsjurk",
     "hint": "Sleep"
    },
@@ -19004,32 +18000,12 @@
     "hint": "Envelop"
    },
    {
-    "word": "Vrijgezellenparty",
-    "hint": "Sjerpen"
-   },
-   {
     "word": "Kraamfeest",
     "hint": "Bezoek"
    },
    {
     "word": "Kraamvisite",
     "hint": "Taart"
-   },
-   {
-    "word": "Kinderwagenbeurs",
-    "hint": "Tweedehands"
-   },
-   {
-    "word": "Babykleding",
-    "hint": "Rompertjes"
-   },
-   {
-    "word": "Babybad",
-    "hint": "Eendjes"
-   },
-   {
-    "word": "Eendje",
-    "hint": "Badkuip"
    },
    {
     "word": "Kinderfeest",
@@ -19048,52 +18024,16 @@
     "hint": "Konijn"
    },
    {
-    "word": "Kinderfotograaf",
-    "hint": "Lach"
-   },
-   {
-    "word": "Speurtocht voor kinderen",
-    "hint": "Aanwijzingen"
-   },
-   {
     "word": "Piratenschatzoeken",
     "hint": "Kaart"
-   },
-   {
-    "word": "Paardrijden",
-    "hint": "Hoefgetrappel"
    },
    {
     "word": "Pony-feest",
     "hint": "Stal"
    },
    {
-    "word": "Ponyrijden",
-    "hint": "Zadel"
-   },
-   {
-    "word": "Kinderdisco op school",
-    "hint": "Boksen"
-   },
-   {
-    "word": "Zomerschool",
-    "hint": "Vakantie"
-   },
-   {
-    "word": "Sportdag op school",
-    "hint": "Ren"
-   },
-   {
-    "word": "Schoolreisje",
-    "hint": "Bus"
-   },
-   {
     "word": "Klassenfeest",
     "hint": "Juf"
-   },
-   {
-    "word": "Afscheidsreceptie",
-    "hint": "Pensioen"
    },
    {
     "word": "Jubileumfeest",
@@ -19102,10 +18042,6 @@
    {
     "word": "Jaarbal",
     "hint": "Vereniging"
-   },
-   {
-    "word": "Galavond",
-    "hint": "Jurken"
    },
    {
     "word": "Galajurk",
@@ -19160,10 +18096,6 @@
     "hint": "Plattegrond"
    },
    {
-    "word": "Bloemenbol",
-    "hint": "Lente"
-   },
-   {
     "word": "Partytent",
     "hint": "Schuilplaats"
    },
@@ -19200,36 +18132,8 @@
     "hint": "Knallen"
    },
    {
-    "word": "Kerstvakantie",
-    "hint": "Rust"
-   },
-   {
-    "word": "Paasweekend",
-    "hint": "Vrije dagen"
-   },
-   {
-    "word": "Meivakantie",
-    "hint": "Zon"
-   },
-   {
-    "word": "Zomervakantie",
-    "hint": "Strand"
-   },
-   {
-    "word": "Herfstvakantie",
-    "hint": "Bladeren"
-   },
-   {
-    "word": "Krokusvakantie",
-    "hint": "Bloemen"
-   },
-   {
     "word": "Vrijdagmiddagborrel",
     "hint": "Weekend"
-   },
-   {
-    "word": "Wijnfeest",
-    "hint": "Rood"
    },
    {
     "word": "Zomerborrel",
@@ -19248,10 +18152,6 @@
     "hint": "Lantaarns"
    },
    {
-    "word": "Winterlichtfestival",
-    "hint": "Duisternis"
-   },
-   {
     "word": "Glowparty",
     "hint": "Neon"
    },
@@ -19268,14 +18168,6 @@
     "hint": "Kleding"
    },
    {
-    "word": "Rode loper",
-    "hint": "Beroemdheden"
-   },
-   {
-    "word": "Kermisbeurs",
-    "hint": "Suikerspin"
-   },
-   {
     "word": "Suikerspin",
     "hint": "Kleurig"
    },
@@ -19290,14 +18182,6 @@
    {
     "word": "Stroopwafel",
     "hint": "Caramel"
-   },
-   {
-    "word": "Oliebollenkraam",
-    "hint": "Vet"
-   },
-   {
-    "word": "Hete chocolademelk",
-    "hint": "Slagroom"
    },
    {
     "word": "Glühkruiden",
@@ -19336,20 +18220,12 @@
     "hint": "Potjes"
    },
    {
-    "word": "Candybar",
-    "hint": "Glazen potten"
-   },
-   {
     "word": "Kaasbuffet",
     "hint": "Blokjes"
    },
    {
     "word": "Dessertkraam",
     "hint": "Taartjes"
-   },
-   {
-    "word": "Gevulde koek",
-    "hint": "Amandel"
    },
    {
     "word": "Kerststol",
@@ -19362,10 +18238,6 @@
    {
     "word": "Vastenbrood",
     "hint": "Bruin"
-   },
-   {
-    "word": "Hagelslag",
-    "hint": "Vlokken"
    },
    {
     "word": "Carnavalsbrood",
@@ -19424,10 +18296,6 @@
     "hint": "Stoet"
    },
    {
-    "word": "Kerstnachtmis",
-    "hint": "Middernacht"
-   },
-   {
     "word": "Middernachtmis",
     "hint": "Klokken"
    },
@@ -19450,10 +18318,6 @@
    {
     "word": "Dreidel",
     "hint": "Tol"
-   },
-   {
-    "word": "Kerstboomverlichting",
-    "hint": "Knipperen"
    },
    {
     "word": "Kerstman",
@@ -19592,10 +18456,6 @@
     "hint": "Spanje"
    },
    {
-    "word": "Piekfijn",
-    "hint": "Chic"
-   },
-   {
     "word": "Hoedjesavond",
     "hint": "Pet"
    },
@@ -19620,10 +18480,6 @@
     "hint": "Vlag"
    },
    {
-    "word": "Kampioenschapsfeest",
-    "hint": "Trompet"
-   },
-   {
     "word": "Vrijdagavondfeest",
     "hint": "Ontspanning"
    },
@@ -19632,20 +18488,12 @@
     "hint": "Stadsgezicht"
    },
    {
-    "word": "Rooftopparty",
-    "hint": "Uitzicht"
-   },
-   {
     "word": "Bootfeest",
     "hint": "Golven"
    },
    {
     "word": "Grachtenfeest",
     "hint": "Brug"
-   },
-   {
-    "word": "Bootjesparty",
-    "hint": "Gracht"
    },
    {
     "word": "Vlotfeest",
@@ -19704,14 +18552,6 @@
     "hint": "Tent"
    },
    {
-    "word": "Kampeerfeest",
-    "hint": "Slaapzak"
-   },
-   {
-    "word": "Zomerkampvuur",
-    "hint": "Gitaar"
-   },
-   {
     "word": "Gitaarspelen om het vuur",
     "hint": "Snaren"
    },
@@ -19742,14 +18582,6 @@
    {
     "word": "Comedyfestival",
     "hint": "Lachen"
-   },
-   {
-    "word": "Lachfestival",
-    "hint": "Hilarisch"
-   },
-   {
-    "word": "Vrijgezellenavond",
-    "hint": "Laatste keer"
    },
    {
     "word": "Wensballon",
@@ -19800,20 +18632,12 @@
     "hint": "Hamer"
    },
    {
-    "word": "Sjoelbak",
-    "hint": "Schijfjes"
-   },
-   {
     "word": "Hengelen op de kermis",
     "hint": "Vissen"
    },
    {
     "word": "Vlaggenstok",
     "hint": "Hijsen"
-   },
-   {
-    "word": "Kampioensfeest",
-    "hint": "Beker"
    },
    {
     "word": "Oranjekoek",
@@ -19868,7 +18692,7 @@
    },
    {
     "word": "Klein Duimpje",
-    "hint": "Kleine held"
+    "hint": "Dappere dwerg"
    },
    {
     "word": "Het lelijke eendje",
@@ -20164,7 +18988,7 @@
    },
    {
     "word": "De Gouden Gans",
-    "hint": "Goud in veren"
+    "hint": "Eierlegger"
    },
    {
     "word": "Schoonheid en het Beest",
@@ -20384,7 +19208,7 @@
    },
    {
     "word": "Zeeslang",
-    "hint": "Lange slang"
+    "hint": "Kronkelend dier"
    },
    {
     "word": "Dryade",
@@ -20508,7 +19332,7 @@
    },
    {
     "word": "Dwergenkoning",
-    "hint": "Koning der mijnen"
+    "hint": "Mijnbaas"
    },
    {
     "word": "Bigfoot",
@@ -20544,11 +19368,11 @@
    },
    {
     "word": "Tijdmachine",
-    "hint": "Terug in tijd"
+    "hint": "Terugreis"
    },
    {
     "word": "Levenselixer",
-    "hint": "Lang leven"
+    "hint": "Eeuwige jeugd"
    },
    {
     "word": "Toverspiegel",
@@ -20799,14 +19623,6 @@
     "hint": "Oude taal"
    },
    {
-    "word": "Verre koninkrijk",
-    "hint": "Onbekend land"
-   },
-   {
-    "word": "Betoverde spiegel",
-    "hint": "Waarheid"
-   },
-   {
     "word": "Zwarte magie",
     "hint": "Verboden kennis"
    },
@@ -20815,16 +19631,12 @@
     "hint": "Broedsel"
    },
    {
-    "word": "Tovenaarsschool",
-    "hint": "Leerjaar"
-   },
-   {
     "word": "Kristalgrot",
     "hint": "Edelstenen"
    },
    {
     "word": "Onderaardse gang",
-    "hint": "Geheime doorgang"
+    "hint": "Verborgen tunnel"
    },
    {
     "word": "Reuzenspin",
@@ -20833,10 +19645,6 @@
    {
     "word": "Wolvenroedel",
     "hint": "Jacht"
-   },
-   {
-    "word": "Betoverde ring",
-    "hint": "Macht"
    },
    {
     "word": "Held der profetie",
@@ -20867,20 +19675,12 @@
     "hint": "Duel"
    },
    {
-    "word": "Betoverd kasteel",
-    "hint": "Vervloekt"
-   },
-   {
     "word": "Krijgsmagie",
     "hint": "Slagveld"
    },
    {
     "word": "Tijdreiziger",
     "hint": "Verleden en toekomst"
-   },
-   {
-    "word": "Wachters van het rijk",
-    "hint": "Grenspost"
    },
    {
     "word": "Onsterfelijke",
@@ -20935,16 +19735,12 @@
     "hint": "Eed"
    },
    {
-    "word": "Tovenaarsstaf",
-    "hint": "Krachtbron"
-   },
-   {
     "word": "Runenzwaard",
     "hint": "Vervloeking"
    },
    {
     "word": "Elfenbos",
-    "hint": "Sluiereffect"
+    "hint": "Nevel"
    },
    {
     "word": "Woudspin",
@@ -20963,16 +19759,12 @@
     "hint": "Duistere kennis"
    },
    {
-    "word": "Betoverd meer",
-    "hint": "Spiegelbeeld"
-   },
-   {
     "word": "Onderwereld",
     "hint": "Schimmenrijk"
    },
    {
     "word": "Godenrijk",
-    "hint": "Olympus"
+    "hint": "Hemelse hoofdstad"
    },
    {
     "word": "Titanenstrijd",
@@ -20983,24 +19775,8 @@
     "hint": "Voorzegging"
    },
    {
-    "word": "Betoverde harp",
-    "hint": "Melodie"
-   },
-   {
     "word": "Wraakgeest",
     "hint": "Vergelding"
-   },
-   {
-    "word": "Feniksveer",
-    "hint": "Loutering"
-   },
-   {
-    "word": "Betoverd amulet",
-    "hint": "Talisman"
-   },
-   {
-    "word": "De Kikkerprins",
-    "hint": "Gouden bal"
    },
    {
     "word": "De Wilde Zwanen",
@@ -21060,7 +19836,7 @@
    },
    {
     "word": "Radagast",
-    "hint": "Bruine"
+    "hint": "Dierenvriend"
    },
    {
     "word": "Beorn",
@@ -21195,10 +19971,6 @@
     "hint": "Regenboog"
    },
    {
-    "word": "Cerberus",
-    "hint": "Drie koppen"
-   },
-   {
     "word": "Persephone",
     "hint": "Granaatappel"
    },
@@ -21247,10 +20019,6 @@
     "hint": "Draaikolk"
    },
    {
-    "word": "Sirenen",
-    "hint": "Zang"
-   },
-   {
     "word": "Tartarus",
     "hint": "Diepte"
    },
@@ -21292,7 +20060,7 @@
    },
    {
     "word": "Qilin",
-    "hint": "Chinees"
+    "hint": "Fabeldier"
    },
    {
     "word": "Naga",
@@ -21399,10 +20167,6 @@
     "hint": "Zeemonster"
    },
    {
-    "word": "Bezem",
-    "hint": "Steel"
-   },
-   {
     "word": "Toverbezem",
     "hint": "Vliegen"
    },
@@ -21417,10 +20181,6 @@
    {
     "word": "Toverlantaarn",
     "hint": "Schijnsel"
-   },
-   {
-    "word": "Toverring",
-    "hint": "Vinger"
    },
    {
     "word": "Wereldboom",
@@ -21441,14 +20201,6 @@
    {
     "word": "Verloren stad",
     "hint": "Jungle"
-   },
-   {
-    "word": "Spookschip",
-    "hint": "Mist"
-   },
-   {
-    "word": "Geheime doorgang",
-    "hint": "Boekenkast"
    },
    {
     "word": "Kerker",
@@ -21679,10 +20431,6 @@
     "hint": "Maan"
    },
    {
-    "word": "Drakenvleugels",
-    "hint": "Membraan"
-   },
-   {
     "word": "Drakenbloed",
     "hint": "Rood"
    },
@@ -21707,28 +20455,8 @@
     "hint": "Lucht"
    },
    {
-    "word": "Eenhoornhoorn",
-    "hint": "Gouden"
-   },
-   {
-    "word": "Witte eenhoorn",
-    "hint": "Maagd"
-   },
-   {
-    "word": "Engelenvleugels",
-    "hint": "Gloed"
-   },
-   {
     "word": "Vleugelpaard",
     "hint": "Wolk"
-   },
-   {
-    "word": "Tweekoppige draak",
-    "hint": "Dubbel"
-   },
-   {
-    "word": "Driekoppige hond",
-    "hint": "Onderwereld"
    },
    {
     "word": "Helhond",
@@ -21919,18 +20647,6 @@
     "hint": "Rood"
    },
    {
-    "word": "Sextant van de zeeman",
-    "hint": "Sterren"
-   },
-   {
-    "word": "Verloren kaart",
-    "hint": "Verborgen"
-   },
-   {
-    "word": "Zeilschip van de elfen",
-    "hint": "Zilvergrijs"
-   },
-   {
     "word": "Vliegend schip",
     "hint": "Lucht"
    },
@@ -21939,16 +20655,8 @@
     "hint": "Zeppelin"
    },
    {
-    "word": "Stoomtrein van de tovenaar",
-    "hint": "Rook"
-   },
-   {
     "word": "Sprookjesbos",
     "hint": "Rood pad"
-   },
-   {
-    "word": "Bloeiend woud",
-    "hint": "Bloesem"
    },
    {
     "word": "Kristallen paleis",
@@ -21967,14 +20675,6 @@
     "hint": "Ridder"
    },
    {
-    "word": "Vergeten land",
-    "hint": "Herinnering"
-   },
-   {
-    "word": "Woestijn van de geesten",
-    "hint": "Zand"
-   },
-   {
     "word": "Eiland van de sirenen",
     "hint": "Klif"
    },
@@ -21985,10 +20685,6 @@
    {
     "word": "Rijk van de dwergen",
     "hint": "Diep"
-   },
-   {
-    "word": "Rijk onder de zee",
-    "hint": "Atlantis"
    },
    {
     "word": "Onderwaterpaleis",
@@ -22019,16 +20715,8 @@
     "hint": "Tentakel"
    },
    {
-    "word": "Reuzenzeeslang",
-    "hint": "Kolossaal"
-   },
-   {
     "word": "Drakenkroon",
     "hint": "Schubben"
-   },
-   {
-    "word": "Griffioenenei",
-    "hint": "Adelaar"
    },
    {
     "word": "Ridderschild",
@@ -22077,14 +20765,6 @@
    {
     "word": "Spiegelwereld",
     "hint": "Achterkant"
-   },
-   {
-    "word": "Droomwereld",
-    "hint": "Slaap"
-   },
-   {
-    "word": "Nachtwereld",
-    "hint": "Maan"
    },
    {
     "word": "Dromenvanger",
@@ -22168,7 +20848,7 @@
    },
    {
     "word": "Puca",
-    "hint": "Ierse"
+    "hint": "Keltische geest"
    },
    {
     "word": "Nix",
@@ -22189,10 +20869,6 @@
    {
     "word": "Peri",
     "hint": "Engelachtig"
-   },
-   {
-    "word": "Lycanthroop",
-    "hint": "Maanlicht"
    },
    {
     "word": "Berserker",
@@ -22547,10 +21223,6 @@
     "hint": "Hoorns"
    },
    {
-    "word": "Halfbloed",
-    "hint": "Gemengd"
-   },
-   {
     "word": "Oorlog der goden",
     "hint": "Hemel"
    },
@@ -22611,10 +21283,6 @@
     "hint": "Kringloop"
    },
    {
-    "word": "Vuurtoren der goden",
-    "hint": "Licht"
-   },
-   {
     "word": "Goudvlinderkoning",
     "hint": "Vleugels"
    },
@@ -22663,36 +21331,12 @@
     "hint": "Pagina"
    },
    {
-    "word": "Woudkapel",
-    "hint": "Gebed"
-   },
-   {
-    "word": "Heilige lantaarn",
-    "hint": "Licht"
-   },
-   {
-    "word": "Kerkhof van de vergeten",
-    "hint": "Stilte"
-   },
-   {
     "word": "Moeras van de doden",
     "hint": "Mist"
    },
    {
     "word": "Nevelbos",
     "hint": "Schemer"
-   },
-   {
-    "word": "Donkere bossen",
-    "hint": "Wolven"
-   },
-   {
-    "word": "Wolvenspoor",
-    "hint": "Sneeuw"
-   },
-   {
-    "word": "Drakenspoor",
-    "hint": "Verbrand"
    },
    {
     "word": "Kraaienbos",
@@ -22717,10 +21361,6 @@
    {
     "word": "Kristallen kroon",
     "hint": "Glinsteren"
-   },
-   {
-    "word": "Vloedgolf van magie",
-    "hint": "Stroom"
    },
    {
     "word": "Donderwolk",
@@ -22791,36 +21431,8 @@
     "hint": "Vloek"
    },
    {
-    "word": "Schaduwboog",
-    "hint": "Donker"
-   },
-   {
     "word": "Zielenjager",
     "hint": "Netten"
-   },
-   {
-    "word": "Onzichtbaar wezen",
-    "hint": "Stem"
-   },
-   {
-    "word": "Raadsel van de sfinx",
-    "hint": "Ochtend"
-   },
-   {
-    "word": "Orakel van Delphi",
-    "hint": "Dampen"
-   },
-   {
-    "word": "Ziener",
-    "hint": "Visioen"
-   },
-   {
-    "word": "Voorspelling",
-    "hint": "Profeet"
-   },
-   {
-    "word": "Droombeeld",
-    "hint": "Slapen"
    },
    {
     "word": "Waterval van zilver",
@@ -22844,7 +21456,7 @@
    },
    {
     "word": "Speer van licht",
-    "hint": "Lichtstraal"
+    "hint": "Schittering"
    },
    {
     "word": "Harp van de bard",
@@ -22883,24 +21495,12 @@
     "hint": "Schild"
    },
    {
-    "word": "Gnoom van het moeras",
-    "hint": "Modder"
-   },
-   {
     "word": "Vliegende olifant",
     "hint": "Oren"
    },
    {
     "word": "Sprekende spiegel",
     "hint": "Antwoord"
-   },
-   {
-    "word": "Sprekend beeld",
-    "hint": "Marmer"
-   },
-   {
-    "word": "Levend beeld",
-    "hint": "Gedaante"
    },
    {
     "word": "Trollenkoning",
@@ -22925,18 +21525,6 @@
    {
     "word": "Gepantserde ridder",
     "hint": "Helm"
-   },
-   {
-    "word": "Lichtgevende draak",
-    "hint": "Vuurvliegjes"
-   },
-   {
-    "word": "Dansende schaduw",
-    "hint": "Lichtbron"
-   },
-   {
-    "word": "Zwervende ziel",
-    "hint": "Rusteloos"
    },
    {
     "word": "Droomfee",
@@ -23011,20 +21599,12 @@
     "hint": "Bezwering"
    },
    {
-    "word": "Spookhuis van de tovenaar",
-    "hint": "Kelder"
-   },
-   {
     "word": "Dwaaldoolhof",
     "hint": "Hagen"
    },
    {
     "word": "Spiegelgrot",
     "hint": "Reflectie"
-   },
-   {
-    "word": "Kristalgrot van de draak",
-    "hint": "Schittering"
    },
    {
     "word": "Vuurgrot",
@@ -23063,10 +21643,6 @@
     "hint": "Palmen"
    },
    {
-    "word": "Verdwaalde karavaan",
-    "hint": "Kamelen"
-   },
-   {
     "word": "Sultan",
     "hint": "Paleiskoning"
    },
@@ -23095,14 +21671,6 @@
     "hint": "Altaar"
    },
    {
-    "word": "Altaar van het vuur",
-    "hint": "Vlam"
-   },
-   {
-    "word": "Heiligdom van de god",
-    "hint": "Beeld"
-   },
-   {
     "word": "Priesteres",
     "hint": "Wijding"
    },
@@ -23123,10 +21691,6 @@
     "hint": "Macht"
    },
    {
-    "word": "Wandelstok van de tovenaar",
-    "hint": "Kristal"
-   },
-   {
     "word": "Boomstaf",
     "hint": "Takken"
    },
@@ -23141,14 +21705,6 @@
    {
     "word": "Ketting van de heks",
     "hint": "Hanger"
-   },
-   {
-    "word": "Hanger met runen",
-    "hint": "Metaal"
-   },
-   {
-    "word": "Armband van de elfenkoning",
-    "hint": "Zilver"
    },
    {
     "word": "Diadeem",
@@ -23207,36 +21763,12 @@
     "hint": "Storm"
    },
    {
-    "word": "Vergif van de slang",
-    "hint": "Tanden"
-   },
-   {
     "word": "Slangenmagie",
     "hint": "Verleiding"
    },
    {
-    "word": "Betoverde appel",
-    "hint": "Eeuwig"
-   },
-   {
     "word": "Slaapbloem",
     "hint": "Veld"
-   },
-   {
-    "word": "Wijnkelder van de god",
-    "hint": "Dionysos"
-   },
-   {
-    "word": "Zeemeermansbloed",
-    "hint": "Rood"
-   },
-   {
-    "word": "Griffioenenveer",
-    "hint": "Hoorn"
-   },
-   {
-    "word": "Eenhoornbloed",
-    "hint": "Genezing"
    },
    {
     "word": "Drakentand",
@@ -23245,14 +21777,6 @@
    {
     "word": "Trollenhuid",
     "hint": "Steen"
-   },
-   {
-    "word": "Elfenbloed",
-    "hint": "Glans"
-   },
-   {
-    "word": "Kraaienoog",
-    "hint": "Glas"
    },
    {
     "word": "Hekserij",
@@ -23283,24 +21807,12 @@
     "hint": "Zwaard"
    },
    {
-    "word": "Engelenwacht",
-    "hint": "Vleugels"
-   },
-   {
     "word": "Duivelspact",
     "hint": "Ziel"
    },
    {
     "word": "Demonenkoning",
     "hint": "Hel"
-   },
-   {
-    "word": "Demonenhuid",
-    "hint": "Schubben"
-   },
-   {
-    "word": "Hellehond van de duivel",
-    "hint": "Keten"
    },
    {
     "word": "Helse vlammen",
@@ -23313,18 +21825,6 @@
    {
     "word": "Kwade geest",
     "hint": "Mist"
-   },
-   {
-    "word": "Waanzinnige profeet",
-    "hint": "Gekte"
-   },
-   {
-    "word": "Verloren kroniek",
-    "hint": "Oude tekst"
-   },
-   {
-    "word": "Droomboek",
-    "hint": "Verhalen"
    },
    {
     "word": "Eddaliederen",
@@ -23351,20 +21851,12 @@
     "hint": "Zwerftocht"
    },
    {
-    "word": "Roodbaard",
-    "hint": "Kaper"
-   },
-   {
     "word": "Verloren jongens",
     "hint": "Nooit volwassen"
    },
    {
     "word": "Nooitgedacht",
     "hint": "Eiland"
-   },
-   {
-    "word": "Eiland van de verloren kinderen",
-    "hint": "Nooitgedacht"
    },
    {
     "word": "Kapitein Zwartbaard",
@@ -23401,10 +21893,6 @@
    {
     "word": "Visser",
     "hint": "Net"
-   },
-   {
-    "word": "Sprookjesbewoner",
-    "hint": "Hut"
    },
    {
     "word": "Toverkoekje",
