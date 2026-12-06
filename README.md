@@ -84,6 +84,18 @@ Charades-formaat:
   "words": [ "Fietsen", "Tanden poetsen" ] }
 ```
 
+### Updates zonder nieuwe app-versie
+
+De app haalt bij het opstarten `Vimposter/Resources/wordlists.json` op van de standaardbranch van deze repo (via raw.githubusercontent.com). Staat daar een hoger `version` dan de app heeft, dan downloadt de app alle lijsten (`imposter_a` t/m `imposter_d` en `charades`), controleert ze en gebruikt ze vanaf de volgende start. Lukt iets niet, dan blijven de ingebouwde lijsten in gebruik.
+
+Zo breng je een update uit:
+
+1. Pas de JSON-bestanden in `Vimposter/Resources/` aan.
+2. Verhoog `version` in `Vimposter/Resources/wordlists.json` met 1.
+3. Commit en push naar de standaardbranch.
+
+Nieuwe bestandsnamen worden niet via de lucht opgepikt: die hebben een nieuwe app-versie nodig.
+
 ## Licentie
 
 Copyright 2026 Tygo-lex

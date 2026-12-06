@@ -29,6 +29,8 @@ struct VimposterApp: App {
             HomeView()
                 .preferredColorScheme(.dark)
                 .onAppear { UIApplication.shared.isIdleTimerDisabled = true }
+                // Nieuwe woordenlijsten ophalen; gelden vanaf de volgende start.
+                .task(priority: .background) { await WordStore.checkForUpdates() }
                 .onChange(of: scenePhase) { _, phase in
                     // Scherm blijft aan zolang de app open is.
                     UIApplication.shared.isIdleTimerDisabled = phase == .active
