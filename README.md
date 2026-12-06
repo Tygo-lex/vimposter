@@ -11,7 +11,7 @@ Gelijk aan de webversie op [imposter.lxls.nl](https://imposter.lxls.nl/). Iedere
 - **Mysterieus**: de Imposter krijgt een verwant woord en weet zelf niet dat hij de Imposter is, Mr. White krijgt niets
 - **Chaos**: zoals Mysterieus, maar het aantal Imposters en Mr. Whites is elke ronde een verrassing
 - 3 tot 24 spelers, namen en volgorde worden onthouden
-- 26 pakketten met elk 500+ woorden (waarvan 2 voor 18+), of elke ronde een willekeurig pakket (18+ doet daar nooit mee)
+- 27 pakketten met elk 500+ woorden, waaronder Algemene Kennis+ met 1.000+ woorden (waarvan 2 voor 18+), of elke ronde een willekeurig pakket (18+ doet daar nooit mee)
 - Aftellen, discussietimer (1 tot 10 minuten), stemmen, spanning en uitslag met confetti
 - Een uitgestemde Mr. White mag het woord nog raden
 - Rondes (3, 5, 7 of 10) met 5 punten per speler van het winnende team en een ranglijst

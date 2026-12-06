@@ -15024,5 +15024,4388 @@
     "hint": "Kussen en lach"
    }
   ]
+ },
+ {
+  "id": "kennis",
+  "name": "Algemene Kennis+",
+  "emoji": "🧠",
+  "words": [
+   {
+    "word": "Placebo-effect",
+    "hint": "Suikerpil"
+   },
+   {
+    "word": "Ockhams scheermes",
+    "hint": "Eenvoud"
+   },
+   {
+    "word": "Schrödingers kat",
+    "hint": "Gesloten doos"
+   },
+   {
+    "word": "Dunning-Krugereffect",
+    "hint": "Overschatting"
+   },
+   {
+    "word": "Pyrrusoverwinning",
+    "hint": "Dure zege"
+   },
+   {
+    "word": "Zenons paradox",
+    "hint": "Schildpad"
+   },
+   {
+    "word": "Russells paradox",
+    "hint": "Verzamelingen"
+   },
+   {
+    "word": "Hilbert-hotel",
+    "hint": "Vol bezet"
+   },
+   {
+    "word": "Monty Hall-probleem",
+    "hint": "Gokshow"
+   },
+   {
+    "word": "Simpson-paradox",
+    "hint": "Groepsverdeling"
+   },
+   {
+    "word": "Bayes-stelling",
+    "hint": "Bijstelling"
+   },
+   {
+    "word": "Gödels onvolledigheidsstelling",
+    "hint": "Logische grenzen"
+   },
+   {
+    "word": "Halteprobleem",
+    "hint": "Vastlopen"
+   },
+   {
+    "word": "Turingtest",
+    "hint": "Denkende machine"
+   },
+   {
+    "word": "Booleaanse algebra",
+    "hint": "Schakelaars"
+   },
+   {
+    "word": "Eulergetal",
+    "hint": "Natuurlijke groei"
+   },
+   {
+    "word": "Gulden snede",
+    "hint": "Schoonheidsverhouding"
+   },
+   {
+    "word": "Priemgetal",
+    "hint": "Ondeelbaar"
+   },
+   {
+    "word": "Goldbachvermoeden",
+    "hint": "Even getallen"
+   },
+   {
+    "word": "Fermats laatste stelling",
+    "hint": "Randnotitie"
+   },
+   {
+    "word": "Vierkleurenstelling",
+    "hint": "Landkaart"
+   },
+   {
+    "word": "Zeven bruggen van Königsberg",
+    "hint": "Stadswandeling"
+   },
+   {
+    "word": "Maxwells demon",
+    "hint": "Deurtje"
+   },
+   {
+    "word": "Dubbelspleetexperiment",
+    "hint": "Muurgaten"
+   },
+   {
+    "word": "Michelson-Morley-experiment",
+    "hint": "Verborgen medium"
+   },
+   {
+    "word": "Oliedruppelexperiment",
+    "hint": "Lading meten"
+   },
+   {
+    "word": "Rutherfords goudfolieproef",
+    "hint": "Kogels terug"
+   },
+   {
+    "word": "Stanford-gevangenisexperiment",
+    "hint": "Rollenspel"
+   },
+   {
+    "word": "Milgram-experiment",
+    "hint": "Schokken"
+   },
+   {
+    "word": "Asch-conformiteitstest",
+    "hint": "Meeloopgedrag"
+   },
+   {
+    "word": "Marshmallowtest",
+    "hint": "Geduldsproef"
+   },
+   {
+    "word": "Hawthorne-effect",
+    "hint": "Waargenomen gedrag"
+   },
+   {
+    "word": "Pygmalion-effect",
+    "hint": "Standbeeld"
+   },
+   {
+    "word": "Nocebo-effect",
+    "hint": "Slechte verwachting"
+   },
+   {
+    "word": "Baader-Meinhof-fenomeen",
+    "hint": "Ineens overal"
+   },
+   {
+    "word": "Streisandeffect",
+    "hint": "Averechts resultaat"
+   },
+   {
+    "word": "Mandela-effect",
+    "hint": "Gedeelde vergissing"
+   },
+   {
+    "word": "Zeigarnik-effect",
+    "hint": "Onvoltooide taak"
+   },
+   {
+    "word": "Ringelmann-effect",
+    "hint": "Minder inspanning"
+   },
+   {
+    "word": "Dunbargetal",
+    "hint": "Vriendenkring"
+   },
+   {
+    "word": "Stockholmsyndroom",
+    "hint": "Gijzelaarsband"
+   },
+   {
+    "word": "Peterprincipe",
+    "hint": "Hogerop"
+   },
+   {
+    "word": "Wet van Parkinson",
+    "hint": "Eindeloos werk"
+   },
+   {
+    "word": "Wet van Murphy",
+    "hint": "Pechdag"
+   },
+   {
+    "word": "Scheermes van Hanlon",
+    "hint": "Domme fout"
+   },
+   {
+    "word": "Wet van Goodhart",
+    "hint": "Maatstaf"
+   },
+   {
+    "word": "Lindy-effect",
+    "hint": "Oude ideeën"
+   },
+   {
+    "word": "Wet van Moore",
+    "hint": "Snelle chips"
+   },
+   {
+    "word": "Wet van Benford",
+    "hint": "Cijfergebruik"
+   },
+   {
+    "word": "Wet van Zipf",
+    "hint": "Rangorde woorden"
+   },
+   {
+    "word": "Wet van Hooke",
+    "hint": "Uitrekken"
+   },
+   {
+    "word": "Wet van Boyle",
+    "hint": "Samendrukken"
+   },
+   {
+    "word": "Wet van Snellius",
+    "hint": "Lichtknik"
+   },
+   {
+    "word": "Wet van Coulomb",
+    "hint": "Ladingen trekken"
+   },
+   {
+    "word": "Derde wet van Newton",
+    "hint": "Terugduw"
+   },
+   {
+    "word": "Eerste wet van Newton",
+    "hint": "Blijft liggen"
+   },
+   {
+    "word": "Wet van Hubble",
+    "hint": "Uitdijend heelal"
+   },
+   {
+    "word": "Pareto-principe",
+    "hint": "Tachtig twintig"
+   },
+   {
+    "word": "Entropie",
+    "hint": "Wanorde"
+   },
+   {
+    "word": "Verstrengeling",
+    "hint": "Spookachtig"
+   },
+   {
+    "word": "Tweelingparadox",
+    "hint": "Ruimtereis"
+   },
+   {
+    "word": "Olbers-paradox",
+    "hint": "Donkere nachthemel"
+   },
+   {
+    "word": "Newtons wieg",
+    "hint": "Ballen klikken"
+   },
+   {
+    "word": "Cavendish-experiment",
+    "hint": "Massa meten"
+   },
+   {
+    "word": "Zeef van Eratosthenes",
+    "hint": "Priemgetallen"
+   },
+   {
+    "word": "Omtrek van de Aarde",
+    "hint": "Schaduwstok"
+   },
+   {
+    "word": "Mendels erwtenproef",
+    "hint": "Kruisingen"
+   },
+   {
+    "word": "Zwanenhalskolf",
+    "hint": "Steriel bouillon"
+   },
+   {
+    "word": "Semmelweis-reflex",
+    "hint": "Kraamafdeling"
+   },
+   {
+    "word": "Doos van Pandora",
+    "hint": "Griekse mythe"
+   },
+   {
+    "word": "Zandhoopparadox",
+    "hint": "Korrel extra"
+   },
+   {
+    "word": "Schip van Theseus",
+    "hint": "Vervangen onderdelen"
+   },
+   {
+    "word": "Trolleyprobleem",
+    "hint": "Wissel omzetten"
+   },
+   {
+    "word": "Ezel van Buridan",
+    "hint": "Hooihoop"
+   },
+   {
+    "word": "Leugenaarsparadox",
+    "hint": "Zelfverwijzing"
+   },
+   {
+    "word": "Gevangenendilemma",
+    "hint": "Verraad kiezen"
+   },
+   {
+    "word": "Pascals wedde",
+    "hint": "Hemelgok"
+   },
+   {
+    "word": "Sint-Petersburgse paradox",
+    "hint": "Verdubbelspel"
+   },
+   {
+    "word": "Gokkersmisvatting",
+    "hint": "Rode serie"
+   },
+   {
+    "word": "Fermi-vraag",
+    "hint": "Pianostemmers"
+   },
+   {
+    "word": "Buffons naaldproef",
+    "hint": "Naaldenspel"
+   },
+   {
+    "word": "Monte Carlo-methode",
+    "hint": "Willekeurig simuleren"
+   },
+   {
+    "word": "Afgeleide",
+    "hint": "Helling"
+   },
+   {
+    "word": "Integraal",
+    "hint": "Oppervlakte"
+   },
+   {
+    "word": "Matrix",
+    "hint": "Getallenrooster"
+   },
+   {
+    "word": "Vector",
+    "hint": "Richting"
+   },
+   {
+    "word": "Fractal",
+    "hint": "Eindeloos patroon"
+   },
+   {
+    "word": "Topologie",
+    "hint": "Rekbaar"
+   },
+   {
+    "word": "Möbiusband",
+    "hint": "Half gedraaid"
+   },
+   {
+    "word": "Mediaan",
+    "hint": "Middelste waarde"
+   },
+   {
+    "word": "Standaarddeviatie",
+    "hint": "Spreiding"
+   },
+   {
+    "word": "Normaalverdeling",
+    "hint": "Klokvorm"
+   },
+   {
+    "word": "Imaginair getal",
+    "hint": "Denkbeeldig"
+   },
+   {
+    "word": "Getal pi",
+    "hint": "Cirkelratio"
+   },
+   {
+    "word": "Syllogisme",
+    "hint": "Drie beweringen"
+   },
+   {
+    "word": "Contrapositie",
+    "hint": "Omgekeerd redeneren"
+   },
+   {
+    "word": "Modus tollens",
+    "hint": "Tegenspraak"
+   },
+   {
+    "word": "Ad hominem",
+    "hint": "Afleidende aanval"
+   },
+   {
+    "word": "Stropopredenering",
+    "hint": "Verdraaid standpunt"
+   },
+   {
+    "word": "Tu quoque",
+    "hint": "Jij ook"
+   },
+   {
+    "word": "Uitgesloten derde",
+    "hint": "Twee waarden"
+   },
+   {
+    "word": "Fantoompijn",
+    "hint": "Ledemaat weg"
+   },
+   {
+    "word": "Stroop-effect",
+    "hint": "Kleurwoorden"
+   },
+   {
+    "word": "Cocktailparty-effect",
+    "hint": "Eigen naam"
+   },
+   {
+    "word": "Vergeetcurve",
+    "hint": "Dagen later"
+   },
+   {
+    "word": "Klassieke conditionering",
+    "hint": "Speeksel"
+   },
+   {
+    "word": "Mozart-effect",
+    "hint": "Klassieke klanken"
+   },
+   {
+    "word": "Halo-effect",
+    "hint": "Eerste indruk"
+   },
+   {
+    "word": "Barnum-effect",
+    "hint": "Algemene zinnen"
+   },
+   {
+    "word": "Bevestigingsbias",
+    "hint": "Eigen gelijk"
+   },
+   {
+    "word": "Verloren kosten",
+    "hint": "Al geïnvesteerd"
+   },
+   {
+    "word": "Ankereffect",
+    "hint": "Eerste getal"
+   },
+   {
+    "word": "Pareidolie",
+    "hint": "Wolkengezichten"
+   },
+   {
+    "word": "Venturi-effect",
+    "hint": "Snelle stroom"
+   },
+   {
+    "word": "Magnus-effect",
+    "hint": "Gekrulde trap"
+   },
+   {
+    "word": "Casimir-effect",
+    "hint": "Lege ruimte"
+   },
+   {
+    "word": "Tunneleffect",
+    "hint": "Door muur"
+   },
+   {
+    "word": "Foto-elektrisch effect",
+    "hint": "Lichtelektronen"
+   },
+   {
+    "word": "Corioliseffect",
+    "hint": "Wervelende wind"
+   },
+   {
+    "word": "Mpemba-effect",
+    "hint": "Heet water"
+   },
+   {
+    "word": "Leidenfrost-effect",
+    "hint": "Dansende druppels"
+   },
+   {
+    "word": "Warmte-eiland",
+    "hint": "Stadsklimaat"
+   },
+   {
+    "word": "Hippocampus",
+    "hint": "Geheugen"
+   },
+   {
+    "word": "Brocagebied",
+    "hint": "Spraak"
+   },
+   {
+    "word": "Hippocratische eed",
+    "hint": "Artsenbelofte"
+   },
+   {
+    "word": "Apgarscore",
+    "hint": "Pasgeborene"
+   },
+   {
+    "word": "Hypochondrie",
+    "hint": "Ziekteangst"
+   },
+   {
+    "word": "Münchhausen-syndroom",
+    "hint": "Ziek spelen"
+   },
+   {
+    "word": "Hindsight-bias",
+    "hint": "Achteraf wijsheid"
+   },
+   {
+    "word": "Dubbelblinde proef",
+    "hint": "Niemand wijzer"
+   },
+   {
+    "word": "Harlow-experiment",
+    "hint": "Pluchen moeder"
+   },
+   {
+    "word": "Bobopop-experiment",
+    "hint": "Agressie kijken"
+   },
+   {
+    "word": "Miller-Ureyexperiment",
+    "hint": "Oersoep"
+   },
+   {
+    "word": "USB",
+    "hint": "Omkeerbare stekker"
+   },
+   {
+    "word": "Blockchain",
+    "hint": "Gedeeld grootboek"
+   },
+   {
+    "word": "Hashfunctie",
+    "hint": "Vingerafdruk"
+   },
+   {
+    "word": "Enigma",
+    "hint": "Codemachine"
+   },
+   {
+    "word": "Pixel",
+    "hint": "Beeldpuntje"
+   },
+   {
+    "word": "Opensource",
+    "hint": "Vrije broncode"
+   },
+   {
+    "word": "Linux",
+    "hint": "Pinguïnlogo"
+   },
+   {
+    "word": "Tor-netwerk",
+    "hint": "Gelaagd"
+   },
+   {
+    "word": "Jaar 2000-probleem",
+    "hint": "Kalenderfout"
+   },
+   {
+    "word": "Neuraal netwerk",
+    "hint": "Hersenen nagebootst"
+   },
+   {
+    "word": "Qubit",
+    "hint": "Kwantumtoestand"
+   },
+   {
+    "word": "Binair",
+    "hint": "Twee cijfers"
+   },
+   {
+    "word": "Cloud computing",
+    "hint": "Online opslag"
+   },
+   {
+    "word": "Babbage",
+    "hint": "Rekenmachine"
+   },
+   {
+    "word": "Shannon",
+    "hint": "Bits"
+   },
+   {
+    "word": "Pagerank",
+    "hint": "Linkgewicht"
+   },
+   {
+    "word": "Deep Blue",
+    "hint": "Schaakkampioen"
+   },
+   {
+    "word": "AlphaGo",
+    "hint": "Oosters bordspel"
+   },
+   {
+    "word": "Ethernet",
+    "hint": "Bekabeld netwerk"
+   },
+   {
+    "word": "Kogellager",
+    "hint": "Ronde balletjes"
+   },
+   {
+    "word": "ABS-systeem",
+    "hint": "Antiblokkering"
+   },
+   {
+    "word": "Kettingreactie",
+    "hint": "Dominoeffect"
+   },
+   {
+    "word": "Bernoulli-principe",
+    "hint": "Snelheidsdruk"
+   },
+   {
+    "word": "Vaccin op mRNA",
+    "hint": "Eiwitrecept"
+   },
+   {
+    "word": "Gentherapie",
+    "hint": "Defect gen"
+   },
+   {
+    "word": "CRISPR",
+    "hint": "Genen knippen"
+   },
+   {
+    "word": "Quarantaine",
+    "hint": "Veertig dagen"
+   },
+   {
+    "word": "Aspirine",
+    "hint": "Wilgenbast"
+   },
+   {
+    "word": "Hemofilie",
+    "hint": "Stolling"
+   },
+   {
+    "word": "Tuberculose",
+    "hint": "Hoest bloed"
+   },
+   {
+    "word": "Kinkhoest",
+    "hint": "Inentingsplicht"
+   },
+   {
+    "word": "Hybride auto",
+    "hint": "Twee motoren"
+   },
+   {
+    "word": "Morfine",
+    "hint": "Papaverplant"
+   },
+   {
+    "word": "MRI",
+    "hint": "Lawaaiige buis"
+   },
+   {
+    "word": "Echografie",
+    "hint": "Zwangerschapsscan"
+   },
+   {
+    "word": "Endorfine",
+    "hint": "Pijnstiller"
+   },
+   {
+    "word": "Cafeïne",
+    "hint": "Wakker blijven"
+   },
+   {
+    "word": "Nicotine",
+    "hint": "Verslavende stof"
+   },
+   {
+    "word": "Hepatitis",
+    "hint": "Gele ogen"
+   },
+   {
+    "word": "Avogadro-getal",
+    "hint": "Deeltjes tellen"
+   },
+   {
+    "word": "Ideale gaswet",
+    "hint": "Gastemperatuur"
+   },
+   {
+    "word": "Wet van Kirchhoff",
+    "hint": "Stroomknooppunt"
+   },
+   {
+    "word": "Lorentzkracht",
+    "hint": "Bewegende lading"
+   },
+   {
+    "word": "Halfgeleider",
+    "hint": "Chipmateriaal"
+   },
+   {
+    "word": "Bose-Einsteincondensaat",
+    "hint": "Ultrakoud gas"
+   },
+   {
+    "word": "Nulpuntsenergie",
+    "hint": "Nooit stilstaan"
+   },
+   {
+    "word": "Titan",
+    "hint": "Zware atmosfeer"
+   },
+   {
+    "word": "Europa",
+    "hint": "IJzige oceaan"
+   },
+   {
+    "word": "Enceladus",
+    "hint": "IJspluimen"
+   },
+   {
+    "word": "Copernicus",
+    "hint": "Zon centraal"
+   },
+   {
+    "word": "Ptolemaeus",
+    "hint": "Cirkelbanen"
+   },
+   {
+    "word": "Albert Einstein",
+    "hint": "Patentkantoor"
+   },
+   {
+    "word": "Bohr",
+    "hint": "Elektronbaan"
+   },
+   {
+    "word": "Planck-constante",
+    "hint": "Minimale energie"
+   },
+   {
+    "word": "De Broglie-golflengte",
+    "hint": "Deeltjesgolven"
+   },
+   {
+    "word": "Machgetal",
+    "hint": "Supersonisch"
+   },
+   {
+    "word": "Carnot-rendement",
+    "hint": "Theoretisch maximum"
+   },
+   {
+    "word": "Pauli-principe",
+    "hint": "Uitsluiting"
+   },
+   {
+    "word": "Zwarte doos",
+    "hint": "Opnamesysteem"
+   },
+   {
+    "word": "Radiobuis",
+    "hint": "Ouderwets apparaat"
+   },
+   {
+    "word": "Seismograaf",
+    "hint": "Bodem trilt"
+   },
+   {
+    "word": "Chronometer",
+    "hint": "Precieze klok"
+   },
+   {
+    "word": "Spectroscoop",
+    "hint": "Lichtontleding"
+   },
+   {
+    "word": "Fluorescentie",
+    "hint": "Lichtuitstraling"
+   },
+   {
+    "word": "Fosforescentie",
+    "hint": "Lang gloeien"
+   },
+   {
+    "word": "Chromatografie",
+    "hint": "Kleurenpatroon"
+   },
+   {
+    "word": "Titratie",
+    "hint": "Druppelen"
+   },
+   {
+    "word": "Kooldioxide",
+    "hint": "Frisdrankgas"
+   },
+   {
+    "word": "Methaan",
+    "hint": "Veeboerderij"
+   },
+   {
+    "word": "Argon",
+    "hint": "Gloeilamp vulling"
+   },
+   {
+    "word": "Neon",
+    "hint": "Lichtreclame"
+   },
+   {
+    "word": "Radon",
+    "hint": "Onzichtbaar gas"
+   },
+   {
+    "word": "Lithium",
+    "hint": "Licht metaal"
+   },
+   {
+    "word": "Wet van Faraday",
+    "hint": "Veranderend veld"
+   },
+   {
+    "word": "Wet van Gresham",
+    "hint": "Slecht geld"
+   },
+   {
+    "word": "Wet van Sturgeon",
+    "hint": "Meeste rommel"
+   },
+   {
+    "word": "Utilitarisme",
+    "hint": "Grootste goed"
+   },
+   {
+    "word": "Categorische imperatief",
+    "hint": "Morele plicht"
+   },
+   {
+    "word": "Kloof van Hume",
+    "hint": "Feiten waarden"
+   },
+   {
+    "word": "Solipsisme",
+    "hint": "Ik alleen"
+   },
+   {
+    "word": "Dualisme",
+    "hint": "Twee substanties"
+   },
+   {
+    "word": "Empirisme",
+    "hint": "Waarneming telt"
+   },
+   {
+    "word": "Rationalisme",
+    "hint": "Denken eerst"
+   },
+   {
+    "word": "Determinisme",
+    "hint": "Voorbestemd"
+   },
+   {
+    "word": "Existentialisme",
+    "hint": "Zin zoeken"
+   },
+   {
+    "word": "Nihilisme",
+    "hint": "Zinloosheid"
+   },
+   {
+    "word": "Stoïcijnen",
+    "hint": "Zelfbeheersing"
+   },
+   {
+    "word": "Epicurisme",
+    "hint": "Matig plezier"
+   },
+   {
+    "word": "Hedonisme",
+    "hint": "Lol zoeken"
+   },
+   {
+    "word": "Relativisme",
+    "hint": "Niet absoluut"
+   },
+   {
+    "word": "Pragmatisme",
+    "hint": "Wat werkt"
+   },
+   {
+    "word": "Materialisme",
+    "hint": "Stoffelijke wereld"
+   },
+   {
+    "word": "Big O",
+    "hint": "Rekentijd"
+   },
+   {
+    "word": "P versus NP",
+    "hint": "Miljoenenprijs"
+   },
+   {
+    "word": "Handelsreizigersprobleem",
+    "hint": "Kortste route"
+   },
+   {
+    "word": "Recursie",
+    "hint": "Zelfaanroep"
+   },
+   {
+    "word": "Compiler",
+    "hint": "Vertaler"
+   },
+   {
+    "word": "Hexadecimaal",
+    "hint": "Zestien tekens"
+   },
+   {
+    "word": "Dataset",
+    "hint": "Verzameling gegevens"
+   },
+   {
+    "word": "Veiligheidsrem",
+    "hint": "Noodstop"
+   },
+   {
+    "word": "Oscilloscoop",
+    "hint": "Golfvormen tonen"
+   },
+   {
+    "word": "Schuifmaat",
+    "hint": "Precisie meten"
+   },
+   {
+    "word": "Loodlijn",
+    "hint": "Rechte hoek"
+   },
+   {
+    "word": "Schroefdraad",
+    "hint": "Spiraal"
+   },
+   {
+    "word": "Sirius",
+    "hint": "Helderste ster"
+   },
+   {
+    "word": "Betelgeuze",
+    "hint": "Oranje ster"
+   },
+   {
+    "word": "Halley",
+    "hint": "Terugkerende staart"
+   },
+   {
+    "word": "Cassini",
+    "hint": "Ringensonde"
+   },
+   {
+    "word": "Lysosoom",
+    "hint": "Cel opruimer"
+   },
+   {
+    "word": "Ribosoom",
+    "hint": "Eiwitfabriek"
+   },
+   {
+    "word": "Bloedgroepen",
+    "hint": "Typering"
+   },
+   {
+    "word": "Rhesusfactor",
+    "hint": "Positief negatief"
+   },
+   {
+    "word": "Alzheimer",
+    "hint": "Geheugenverlies"
+   },
+   {
+    "word": "Glaucoom",
+    "hint": "Hoge oogdruk"
+   },
+   {
+    "word": "Magna Carta",
+    "hint": "Koning Jan"
+   },
+   {
+    "word": "Trias politica",
+    "hint": "Drie machten"
+   },
+   {
+    "word": "Verdrag van Verdun",
+    "hint": "Karolingers"
+   },
+   {
+    "word": "Vrede van Utrecht",
+    "hint": "Bourbons"
+   },
+   {
+    "word": "Vrede van Augsburg",
+    "hint": "Geloofskwestie"
+   },
+   {
+    "word": "Vrede van Rijswijk",
+    "hint": "Franse grenzen"
+   },
+   {
+    "word": "Vrede van Breda",
+    "hint": "Ruilhandel"
+   },
+   {
+    "word": "Vrede van Aken",
+    "hint": "Successieoorlog"
+   },
+   {
+    "word": "Vrede van Frankfurt",
+    "hint": "Elzas"
+   },
+   {
+    "word": "Vrede van Brest-Litovsk",
+    "hint": "Oostfront"
+   },
+   {
+    "word": "Vrede van Tilsit",
+    "hint": "Oostelijke vorst"
+   },
+   {
+    "word": "Vrede van Nystad",
+    "hint": "Noordse Oorlog"
+   },
+   {
+    "word": "Verdrag van Gent",
+    "hint": "Amerikaans conflict"
+   },
+   {
+    "word": "Verdrag van Nanking",
+    "hint": "Chinese havens"
+   },
+   {
+    "word": "Verdrag van Sèvres",
+    "hint": "Ottomaans einde"
+   },
+   {
+    "word": "Verdrag van Trianon",
+    "hint": "Hongaars verlies"
+   },
+   {
+    "word": "Verdrag van Rapallo",
+    "hint": "Sovjet-Duitse banden"
+   },
+   {
+    "word": "Verdrag van Locarno",
+    "hint": "Westelijke grenzen"
+   },
+   {
+    "word": "Verdrag van Rome",
+    "hint": "Gemeenschappelijke markt"
+   },
+   {
+    "word": "Verdrag van Lissabon",
+    "hint": "Europese hervorming"
+   },
+   {
+    "word": "Verdrag van Amsterdam",
+    "hint": "Europese samenwerking"
+   },
+   {
+    "word": "Verdrag van Nice",
+    "hint": "Stemverdeling"
+   },
+   {
+    "word": "Moskouverdrag",
+    "hint": "Oder-Neisse"
+   },
+   {
+    "word": "Élysée-verdrag",
+    "hint": "Frans-Duitse vriendschap"
+   },
+   {
+    "word": "Kellogg-Briandpact",
+    "hint": "Oorlog verbieden"
+   },
+   {
+    "word": "Atlantisch Handvest",
+    "hint": "Oorlogsdoelen"
+   },
+   {
+    "word": "Akkoord van München",
+    "hint": "Vier mogendheden"
+   },
+   {
+    "word": "Molotov-Ribbentroppact",
+    "hint": "Niet-aanvalsverdrag"
+   },
+   {
+    "word": "Pact van Staal",
+    "hint": "Berlijn-Rome"
+   },
+   {
+    "word": "Balfourverklaring",
+    "hint": "Joodse thuisland"
+   },
+   {
+    "word": "Sykes-Picot-akkoord",
+    "hint": "Midden-Oosten verdeling"
+   },
+   {
+    "word": "Oslo-akkoorden",
+    "hint": "Palestijnen"
+   },
+   {
+    "word": "Camp David-akkoord",
+    "hint": "Egypte"
+   },
+   {
+    "word": "Akkoord van Dayton",
+    "hint": "Bosnië"
+   },
+   {
+    "word": "Schumanplan",
+    "hint": "Kolenmijnen"
+   },
+   {
+    "word": "Benelux",
+    "hint": "Drie landen"
+   },
+   {
+    "word": "Schengenakkoord",
+    "hint": "Grenzeloos reizen"
+   },
+   {
+    "word": "Bretton Woods",
+    "hint": "Dollarstelsel"
+   },
+   {
+    "word": "Glorieuze Revolutie",
+    "hint": "Engelse troon"
+   },
+   {
+    "word": "Engelse Revolutie",
+    "hint": "Parlementaire strijd"
+   },
+   {
+    "word": "Amerikaanse Revolutie",
+    "hint": "Koloniale opstand"
+   },
+   {
+    "word": "Julirevolutie",
+    "hint": "Karel X"
+   },
+   {
+    "word": "Februarirevolutie",
+    "hint": "Parijse barricades"
+   },
+   {
+    "word": "Revoluties van 1848",
+    "hint": "Europees voorjaar"
+   },
+   {
+    "word": "Mexicaanse Revolutie",
+    "hint": "Landarbeiders"
+   },
+   {
+    "word": "Oktoberrevolutie",
+    "hint": "Winterpaleis"
+   },
+   {
+    "word": "Culturele Revolutie",
+    "hint": "Rode Garde"
+   },
+   {
+    "word": "Iraanse Revolutie",
+    "hint": "Sjah verdreven"
+   },
+   {
+    "word": "Fluwelen Revolutie",
+    "hint": "Zachte omwenteling"
+   },
+   {
+    "word": "Arabische Lente",
+    "hint": "Noord-Afrika"
+   },
+   {
+    "word": "Groene Revolutie",
+    "hint": "Voedselproductie"
+   },
+   {
+    "word": "Haïtiaanse Revolutie",
+    "hint": "Caribisch eiland"
+   },
+   {
+    "word": "Taiping-opstand",
+    "hint": "Christelijke rebellen"
+   },
+   {
+    "word": "Boxeropstand",
+    "hint": "Vreemde mogendheden"
+   },
+   {
+    "word": "Mongoolse Rijk",
+    "hint": "Steppe-ruiters"
+   },
+   {
+    "word": "Byzantijnse Rijk",
+    "hint": "Oost-Romeinen"
+   },
+   {
+    "word": "Heilige Roomse Rijk",
+    "hint": "Middeleeuwse keizers"
+   },
+   {
+    "word": "Britse Rijk",
+    "hint": "Wereldwijd bezit"
+   },
+   {
+    "word": "Habsburgse Monarchie",
+    "hint": "Oostenrijkse dynastie"
+   },
+   {
+    "word": "Oostenrijks-Hongaarse Monarchie",
+    "hint": "Dubbel bewind"
+   },
+   {
+    "word": "Assyrische Rijk",
+    "hint": "Krijgshaftig volk"
+   },
+   {
+    "word": "Khmerrijk",
+    "hint": "Tempelstad"
+   },
+   {
+    "word": "Rijk van Ghana",
+    "hint": "Goudhandel"
+   },
+   {
+    "word": "Rijk van Mali",
+    "hint": "Pelgrimstocht"
+   },
+   {
+    "word": "Zoeloe-rijk",
+    "hint": "Zuid-Afrikaans"
+   },
+   {
+    "word": "Russische Rijk",
+    "hint": "Tsaristisch"
+   },
+   {
+    "word": "Pruisen",
+    "hint": "Hohenzollern"
+   },
+   {
+    "word": "Kalifaat",
+    "hint": "Profeetsopvolger"
+   },
+   {
+    "word": "Tang-dynastie",
+    "hint": "Zijderoute"
+   },
+   {
+    "word": "Han-dynastie",
+    "hint": "Oud China"
+   },
+   {
+    "word": "Qin-dynastie",
+    "hint": "Eerste keizer"
+   },
+   {
+    "word": "Zhou-dynastie",
+    "hint": "Hemelse opdracht"
+   },
+   {
+    "word": "Edo-periode",
+    "hint": "Gesloten land"
+   },
+   {
+    "word": "Meiji-restauratie",
+    "hint": "Moderniseren"
+   },
+   {
+    "word": "Heian-periode",
+    "hint": "Hofcultuur"
+   },
+   {
+    "word": "Teotihuacán",
+    "hint": "Piramidestad"
+   },
+   {
+    "word": "Majapahit",
+    "hint": "Java"
+   },
+   {
+    "word": "Ashanti-rijk",
+    "hint": "Goudkust"
+   },
+   {
+    "word": "Venetiaanse Republiek",
+    "hint": "Stadstaat"
+   },
+   {
+    "word": "Dsjengis Khan",
+    "hint": "Steppe-veroveraar"
+   },
+   {
+    "word": "Kublai Khan",
+    "hint": "Yuan-keizer"
+   },
+   {
+    "word": "Tamerlan",
+    "hint": "Turks-Mongoolse"
+   },
+   {
+    "word": "Karel Martel",
+    "hint": "Hamerdrager"
+   },
+   {
+    "word": "Karel V",
+    "hint": "Spaanse koning"
+   },
+   {
+    "word": "Filips II",
+    "hint": "Karels zoon"
+   },
+   {
+    "word": "Frederik de Grote",
+    "hint": "Fluitspeler"
+   },
+   {
+    "word": "Peter de Grote",
+    "hint": "Scheepsbouw"
+   },
+   {
+    "word": "Ivan de Verschrikkelijke",
+    "hint": "Angstaanjagend"
+   },
+   {
+    "word": "Karel I",
+    "hint": "Burgeroorlog"
+   },
+   {
+    "word": "Cromwell",
+    "hint": "Puriteinse leider"
+   },
+   {
+    "word": "Lodewijk XVI",
+    "hint": "Gevangen koning"
+   },
+   {
+    "word": "Richelieu",
+    "hint": "Machtige kardinaal"
+   },
+   {
+    "word": "Mazarin",
+    "hint": "Frans minister"
+   },
+   {
+    "word": "Colbert",
+    "hint": "Lodewijks minister"
+   },
+   {
+    "word": "Vauban",
+    "hint": "Vestingbouwer"
+   },
+   {
+    "word": "Mirabeau",
+    "hint": "Redenaar"
+   },
+   {
+    "word": "Danton",
+    "hint": "Opstandeling"
+   },
+   {
+    "word": "Marat",
+    "hint": "Journalist"
+   },
+   {
+    "word": "Lafayette",
+    "hint": "Markies"
+   },
+   {
+    "word": "Toussaint Louverture",
+    "hint": "Haïtiaanse leider"
+   },
+   {
+    "word": "Benito Juárez",
+    "hint": "Mexicaanse president"
+   },
+   {
+    "word": "Sun Yat-sen",
+    "hint": "Nationalistische leider"
+   },
+   {
+    "word": "Chiang Kai-shek",
+    "hint": "Taiwan"
+   },
+   {
+    "word": "Atatürk",
+    "hint": "Turkse hervormer"
+   },
+   {
+    "word": "Nehru",
+    "hint": "Indiase premier"
+   },
+   {
+    "word": "Jinnah",
+    "hint": "Pakistaanse oprichter"
+   },
+   {
+    "word": "Lumumba",
+    "hint": "Congolese premier"
+   },
+   {
+    "word": "Nkrumah",
+    "hint": "Afrikaanse pionier"
+   },
+   {
+    "word": "Haile Selassie",
+    "hint": "Ethiopische keizer"
+   },
+   {
+    "word": "Lincoln",
+    "hint": "Zestiende president"
+   },
+   {
+    "word": "Franklin",
+    "hint": "Bliksemafleider"
+   },
+   {
+    "word": "Hobbes",
+    "hint": "Wolven"
+   },
+   {
+    "word": "Hegel",
+    "hint": "Duitse denker"
+   },
+   {
+    "word": "Friedrich Engels",
+    "hint": "Fabrikantenzoon"
+   },
+   {
+    "word": "Thomas Paine",
+    "hint": "Gezond verstand"
+   },
+   {
+    "word": "Olympe de Gouges",
+    "hint": "Pamfletschrijfster"
+   },
+   {
+    "word": "Qin Shi Huangdi",
+    "hint": "Chinese keizer"
+   },
+   {
+    "word": "Sargon",
+    "hint": "Akkadische koning"
+   },
+   {
+    "word": "Nebukadnezar",
+    "hint": "Babylonische koning"
+   },
+   {
+    "word": "Cyrus",
+    "hint": "Perzische stichter"
+   },
+   {
+    "word": "Xerxes",
+    "hint": "Grote koning"
+   },
+   {
+    "word": "Solon",
+    "hint": "Athener wetgever"
+   },
+   {
+    "word": "Brutus",
+    "hint": "Sluwe senator"
+   },
+   {
+    "word": "Caligula",
+    "hint": "Gekke keizer"
+   },
+   {
+    "word": "Justinianus",
+    "hint": "Byzantijnse keizer"
+   },
+   {
+    "word": "Montezuma",
+    "hint": "Azteekse vorst"
+   },
+   {
+    "word": "Atahualpa",
+    "hint": "Laatste keizer"
+   },
+   {
+    "word": "Bartolomeu Dias",
+    "hint": "Stormkaap"
+   },
+   {
+    "word": "Maurits van Nassau",
+    "hint": "Legerhervormer"
+   },
+   {
+    "word": "Lodewijk van Nassau",
+    "hint": "Broer Willem"
+   },
+   {
+    "word": "Margaretha van Parma",
+    "hint": "Landvoogdes"
+   },
+   {
+    "word": "Van Heutsz",
+    "hint": "Koloniale generaal"
+   },
+   {
+    "word": "Troelstra",
+    "hint": "Sociaal leider"
+   },
+   {
+    "word": "Willem Drees",
+    "hint": "Naoorlogse premier"
+   },
+   {
+    "word": "Den Uyl",
+    "hint": "Jaren zeventig"
+   },
+   {
+    "word": "Colijn",
+    "hint": "Crisisleider"
+   },
+   {
+    "word": "Fortuyn",
+    "hint": "Lijsttrekker"
+   },
+   {
+    "word": "Monnet",
+    "hint": "Europees architect"
+   },
+   {
+    "word": "Adenauer",
+    "hint": "Duitse kanselier"
+   },
+   {
+    "word": "Brandt",
+    "hint": "Oostpolitiek"
+   },
+   {
+    "word": "Kohl",
+    "hint": "Duitse hereniging"
+   },
+   {
+    "word": "Chamberlain",
+    "hint": "Engelse premier"
+   },
+   {
+    "word": "Churchill",
+    "hint": "Britse oorlogspremier"
+   },
+   {
+    "word": "De Gaulle",
+    "hint": "Vijfde Republiek"
+   },
+   {
+    "word": "Thatcher",
+    "hint": "Britse premier"
+   },
+   {
+    "word": "Mitterrand",
+    "hint": "Socialistische president"
+   },
+   {
+    "word": "Nasser",
+    "hint": "Egyptische leider"
+   },
+   {
+    "word": "Sadat",
+    "hint": "Nobelprijs"
+   },
+   {
+    "word": "Ben-Gurion",
+    "hint": "Israëlische premier"
+   },
+   {
+    "word": "Trotski",
+    "hint": "Verbannen revolutionair"
+   },
+   {
+    "word": "Deng Xiaoping",
+    "hint": "Economische opening"
+   },
+   {
+    "word": "Tito",
+    "hint": "Balkanleider"
+   },
+   {
+    "word": "Jeltsin",
+    "hint": "Eerste president"
+   },
+   {
+    "word": "Chroesjtsjov",
+    "hint": "Sovjetleider"
+   },
+   {
+    "word": "Nixon",
+    "hint": "Aftredende president"
+   },
+   {
+    "word": "Reagan",
+    "hint": "Oude acteur"
+   },
+   {
+    "word": "Kerenski",
+    "hint": "Voorlopige regering"
+   },
+   {
+    "word": "Nicolaas II",
+    "hint": "Laatste tsaar"
+   },
+   {
+    "word": "Rasputin",
+    "hint": "Mysterieuze monnik"
+   },
+   {
+    "word": "Mussolini",
+    "hint": "Il Duce"
+   },
+   {
+    "word": "Goebbels",
+    "hint": "Propagandaminister"
+   },
+   {
+    "word": "Himmler",
+    "hint": "SS-leider"
+   },
+   {
+    "word": "Eisenhower",
+    "hint": "Opperbevelhebber"
+   },
+   {
+    "word": "Montgomery",
+    "hint": "Veldmaarschalk"
+   },
+   {
+    "word": "Rommel",
+    "hint": "Woestijnvos"
+   },
+   {
+    "word": "Pinochet",
+    "hint": "Chileense dictator"
+   },
+   {
+    "word": "Perón",
+    "hint": "Argentijnse president"
+   },
+   {
+    "word": "Allende",
+    "hint": "Chileense president"
+   },
+   {
+    "word": "Walesa",
+    "hint": "Poolse vakbondsleider"
+   },
+   {
+    "word": "Johannes Paulus II",
+    "hint": "Poolse paus"
+   },
+   {
+    "word": "Ignatius van Loyola",
+    "hint": "Jezuïetenstichter"
+   },
+   {
+    "word": "Calvijn",
+    "hint": "Predikant Genève"
+   },
+   {
+    "word": "Maarten Luther",
+    "hint": "Kerkhervormer"
+   },
+   {
+    "word": "Zwingli",
+    "hint": "Zwitserse hervormer"
+   },
+   {
+    "word": "Wilhelm II",
+    "hint": "Laatste keizer"
+   },
+   {
+    "word": "Ceaușescu",
+    "hint": "Roemeense dictator"
+   },
+   {
+    "word": "Frans Ferdinand",
+    "hint": "Aartshertog"
+   },
+   {
+    "word": "Deflatie",
+    "hint": "Prijsdaling"
+   },
+   {
+    "word": "Stagflatie",
+    "hint": "Stilstaande groei"
+   },
+   {
+    "word": "Recessie",
+    "hint": "Krimp"
+   },
+   {
+    "word": "Monetaire unie",
+    "hint": "Gemeenschappelijke munt"
+   },
+   {
+    "word": "Begrotingstekort",
+    "hint": "Uitgavenoverschot"
+   },
+   {
+    "word": "Staatsschuld",
+    "hint": "Overheidsleningen"
+   },
+   {
+    "word": "Obligatie",
+    "hint": "Vastrente"
+   },
+   {
+    "word": "Aandeel",
+    "hint": "Bedrijfsbezit"
+   },
+   {
+    "word": "Dividend",
+    "hint": "Winstuitkering"
+   },
+   {
+    "word": "Bankrun",
+    "hint": "Massale opname"
+   },
+   {
+    "word": "Hypotheek",
+    "hint": "Woonlening"
+   },
+   {
+    "word": "Rente",
+    "hint": "Geldhuur"
+   },
+   {
+    "word": "Wisselkoers",
+    "hint": "Valutaprijs"
+   },
+   {
+    "word": "Valuta",
+    "hint": "Buitenlands geld"
+   },
+   {
+    "word": "Devaluatie",
+    "hint": "Munt zwakt"
+   },
+   {
+    "word": "Koopkracht",
+    "hint": "Portemonnee"
+   },
+   {
+    "word": "Bruto binnenlands product",
+    "hint": "Totale waarde"
+   },
+   {
+    "word": "Werkloosheid",
+    "hint": "Geen baan"
+   },
+   {
+    "word": "Vermogensbelasting",
+    "hint": "Rijkdom"
+   },
+   {
+    "word": "Accijns",
+    "hint": "Drankbelasting"
+   },
+   {
+    "word": "Omzetbelasting",
+    "hint": "Verkoopheffing"
+   },
+   {
+    "word": "Protectionisme",
+    "hint": "Importmuur"
+   },
+   {
+    "word": "Vrijhandel",
+    "hint": "Zonder tarieven"
+   },
+   {
+    "word": "Dumping",
+    "hint": "Onder kostprijs"
+   },
+   {
+    "word": "Kartel",
+    "hint": "Prijsafspraak"
+   },
+   {
+    "word": "Oligopolie",
+    "hint": "Weinig aanbieders"
+   },
+   {
+    "word": "Concurrentie",
+    "hint": "Rivaliteit"
+   },
+   {
+    "word": "Schaarste",
+    "hint": "Gebrek"
+   },
+   {
+    "word": "Export",
+    "hint": "Verkoop buitenland"
+   },
+   {
+    "word": "Import",
+    "hint": "Aankoop buitenland"
+   },
+   {
+    "word": "Handelsbalans",
+    "hint": "Saldo"
+   },
+   {
+    "word": "Betalingsbalans",
+    "hint": "Internationale stromen"
+   },
+   {
+    "word": "Derivaat",
+    "hint": "Afgeleid contract"
+   },
+   {
+    "word": "Optie",
+    "hint": "Keuzerecht"
+   },
+   {
+    "word": "Hedgefonds",
+    "hint": "Risicobeleggers"
+   },
+   {
+    "word": "Beleggingsfonds",
+    "hint": "Gezamenlijk geld"
+   },
+   {
+    "word": "Ponzi-schema",
+    "hint": "Piramidespel"
+   },
+   {
+    "word": "Speculatiebubbel",
+    "hint": "Opgeblazen markt"
+   },
+   {
+    "word": "Kredietcrisis",
+    "hint": "Huizenmarkt"
+   },
+   {
+    "word": "Subprime",
+    "hint": "Riskante hypotheek"
+   },
+   {
+    "word": "Bullmarkt",
+    "hint": "Stijgende koersen"
+   },
+   {
+    "word": "Aanbodeconomie",
+    "hint": "Lagere belasting"
+   },
+   {
+    "word": "Belastingparadijs",
+    "hint": "Lage heffingen"
+   },
+   {
+    "word": "Lobbyisme",
+    "hint": "Invloed"
+   },
+   {
+    "word": "Corruptie",
+    "hint": "Omkoping"
+   },
+   {
+    "word": "Nepotisme",
+    "hint": "Familievoorkeur"
+   },
+   {
+    "word": "Plutocratie",
+    "hint": "Rijkenbestuur"
+   },
+   {
+    "word": "Oliecrisis",
+    "hint": "Opec-embargo"
+   },
+   {
+    "word": "OPEC",
+    "hint": "Oliekartel"
+   },
+   {
+    "word": "Rothschild",
+    "hint": "Bankiersfamilie"
+   },
+   {
+    "word": "Fugger",
+    "hint": "Renaissancebankier"
+   },
+   {
+    "word": "Zwarte Donderdag",
+    "hint": "Koersval"
+   },
+   {
+    "word": "Mercantilisme",
+    "hint": "Goudvoorraad"
+   },
+   {
+    "word": "Kapitalisme",
+    "hint": "Privébezit"
+   },
+   {
+    "word": "Fysiocratie",
+    "hint": "Landbouwdenkers"
+   },
+   {
+    "word": "Consumptie",
+    "hint": "Uitgavenpatroon"
+   },
+   {
+    "word": "Spaarquote",
+    "hint": "Inkomensdeel"
+   },
+   {
+    "word": "Economische kringloop",
+    "hint": "Geldstroom"
+   },
+   {
+    "word": "Monarchie",
+    "hint": "Erfelijk staatshoofd"
+   },
+   {
+    "word": "Republiek",
+    "hint": "Geen koning"
+   },
+   {
+    "word": "Oligarchie",
+    "hint": "Machtige groep"
+   },
+   {
+    "word": "Autocratie",
+    "hint": "Alleenheerser"
+   },
+   {
+    "word": "Theocratie",
+    "hint": "Godsstaat"
+   },
+   {
+    "word": "Anarchie",
+    "hint": "Zonder regering"
+   },
+   {
+    "word": "Federalisme",
+    "hint": "Deelstaten"
+   },
+   {
+    "word": "Confederatie",
+    "hint": "Losse bond"
+   },
+   {
+    "word": "Eenheidsstaat",
+    "hint": "Centraal gezag"
+   },
+   {
+    "word": "Parlementarisme",
+    "hint": "Volksvertegenwoordiging"
+   },
+   {
+    "word": "Presidentieel stelsel",
+    "hint": "Verkozen leider"
+   },
+   {
+    "word": "Raad van State",
+    "hint": "Adviesorgaan"
+   },
+   {
+    "word": "Kiesdrempel",
+    "hint": "Minimumstemmen"
+   },
+   {
+    "word": "Evenredige vertegenwoordiging",
+    "hint": "Zetelverdeling"
+   },
+   {
+    "word": "Districtenstelsel",
+    "hint": "Eén zetel"
+   },
+   {
+    "word": "Meerderheidsstelsel",
+    "hint": "Winnaar neemt"
+   },
+   {
+    "word": "Coalitie",
+    "hint": "Regeringssamenwerking"
+   },
+   {
+    "word": "Formatie",
+    "hint": "Kabinetsbouw"
+   },
+   {
+    "word": "Motie van wantrouwen",
+    "hint": "Kabinetsval"
+   },
+   {
+    "word": "Interpellatie",
+    "hint": "Vragenuur"
+   },
+   {
+    "word": "Enquêtecommissie",
+    "hint": "Parlementair onderzoek"
+   },
+   {
+    "word": "Amendement",
+    "hint": "Wetswijziging"
+   },
+   {
+    "word": "Staatsgreep",
+    "hint": "Machtsovername"
+   },
+   {
+    "word": "Veto",
+    "hint": "Blokkade"
+   },
+   {
+    "word": "Referendum",
+    "hint": "Volksstemming"
+   },
+   {
+    "word": "Cordon sanitaire",
+    "hint": "Politieke muur"
+   },
+   {
+    "word": "Populisme",
+    "hint": "Volkstribuun"
+   },
+   {
+    "word": "Technocratie",
+    "hint": "Deskundigen regeren"
+   },
+   {
+    "word": "Sociaaldemocratie",
+    "hint": "Welvaartsstaat"
+   },
+   {
+    "word": "Liberalisme",
+    "hint": "Vrijheidsdenken"
+   },
+   {
+    "word": "Conservatisme",
+    "hint": "Behoudend denken"
+   },
+   {
+    "word": "Communisme",
+    "hint": "Gemeenbezit"
+   },
+   {
+    "word": "Fascisme",
+    "hint": "Zwarthemden"
+   },
+   {
+    "word": "Nationalisme",
+    "hint": "Vaderlandsliefde"
+   },
+   {
+    "word": "Pacifisme",
+    "hint": "Geweldloos"
+   },
+   {
+    "word": "Isolationisme",
+    "hint": "Afzijdig blijven"
+   },
+   {
+    "word": "Imperialisme",
+    "hint": "Veroveringsdrang"
+   },
+   {
+    "word": "Kolonialisme",
+    "hint": "Overheerszucht"
+   },
+   {
+    "word": "Neoliberalisme",
+    "hint": "Vrije markt"
+   },
+   {
+    "word": "Corporatisme",
+    "hint": "Samenwerkingsmodel"
+   },
+   {
+    "word": "Poldermodel",
+    "hint": "Overleggen"
+   },
+   {
+    "word": "Schaduwkabinet",
+    "hint": "Oppositie"
+   },
+   {
+    "word": "Oppositie",
+    "hint": "Tegenspeler"
+   },
+   {
+    "word": "Gedeputeerde",
+    "hint": "Provinciebestuur"
+   },
+   {
+    "word": "Gemeenteraad",
+    "hint": "Lokaal parlement"
+   },
+   {
+    "word": "Provinciale Staten",
+    "hint": "Provinciaal parlement"
+   },
+   {
+    "word": "Algemene Rekenkamer",
+    "hint": "Geldcontroleur"
+   },
+   {
+    "word": "Grondwet",
+    "hint": "Basiswet"
+   },
+   {
+    "word": "Soevereiniteit",
+    "hint": "Opperste macht"
+   },
+   {
+    "word": "Rechtsstaat",
+    "hint": "Wetsgetrouw"
+   },
+   {
+    "word": "Zelfbeschikkingsrecht",
+    "hint": "Eigen toekomst"
+   },
+   {
+    "word": "Kabinet",
+    "hint": "Ministersploeg"
+   },
+   {
+    "word": "Ministerie",
+    "hint": "Departement"
+   },
+   {
+    "word": "Gezant",
+    "hint": "Vertegenwoordiger"
+   },
+   {
+    "word": "Diplomatie",
+    "hint": "Onderhandelen"
+   },
+   {
+    "word": "Propaganda",
+    "hint": "Beïnvloeding"
+   },
+   {
+    "word": "Censuur",
+    "hint": "Verboden informatie"
+   },
+   {
+    "word": "Spionage",
+    "hint": "Geheime dienst"
+   },
+   {
+    "word": "Inlichtingendienst",
+    "hint": "Geheim werk"
+   },
+   {
+    "word": "Koninklijk Besluit",
+    "hint": "Regeringsmaatregel"
+   },
+   {
+    "word": "Dienstplicht",
+    "hint": "Militaire verplichting"
+   },
+   {
+    "word": "Ministeriële verantwoordelijkheid",
+    "hint": "Verantwoording"
+   },
+   {
+    "word": "Vrouwenkiesrecht",
+    "hint": "Stemmen 1919"
+   },
+   {
+    "word": "Habeas corpus",
+    "hint": "Vrijheidsrecht"
+   },
+   {
+    "word": "Rechtsgelijkheid",
+    "hint": "Gelijke behandeling"
+   },
+   {
+    "word": "Vermoeden van onschuld",
+    "hint": "Strafproces"
+   },
+   {
+    "word": "Pacta sunt servanda",
+    "hint": "Afspraken nakomen"
+   },
+   {
+    "word": "Strafrecht",
+    "hint": "Misdrijven"
+   },
+   {
+    "word": "Burgerlijk recht",
+    "hint": "Contracten"
+   },
+   {
+    "word": "Grondrechten",
+    "hint": "Basisvrijheden"
+   },
+   {
+    "word": "Vrijheid van meningsuiting",
+    "hint": "Spreekrecht"
+   },
+   {
+    "word": "Vrijheid van godsdienst",
+    "hint": "Geloofskeuze"
+   },
+   {
+    "word": "Rechtsbijstand",
+    "hint": "Advocaatkosten"
+   },
+   {
+    "word": "Dagvaarding",
+    "hint": "Oproep rechter"
+   },
+   {
+    "word": "Verjaring",
+    "hint": "Tijdslimiet"
+   },
+   {
+    "word": "Hoger beroep",
+    "hint": "Tweede ronde"
+   },
+   {
+    "word": "Strafmaat",
+    "hint": "Vonnis"
+   },
+   {
+    "word": "Vonnis",
+    "hint": "Uitspraak"
+   },
+   {
+    "word": "Jury",
+    "hint": "Volksrechters"
+   },
+   {
+    "word": "Schadevergoeding",
+    "hint": "Compensatie"
+   },
+   {
+    "word": "Onrechtmatige daad",
+    "hint": "Aansprakelijkheid"
+   },
+   {
+    "word": "Erfrecht",
+    "hint": "Nalatenschap"
+   },
+   {
+    "word": "Testament",
+    "hint": "Laatste wil"
+   },
+   {
+    "word": "Kroongetuige",
+    "hint": "Verklikker"
+   },
+   {
+    "word": "Immuniteit",
+    "hint": "Vrijstelling"
+   },
+   {
+    "word": "Clementie",
+    "hint": "Strafkwijtschelding"
+   },
+   {
+    "word": "Amnestie",
+    "hint": "Algemene vergeving"
+   },
+   {
+    "word": "Jurisprudentie",
+    "hint": "Eerdere uitspraken"
+   },
+   {
+    "word": "Precedent",
+    "hint": "Voorgaande zaak"
+   },
+   {
+    "word": "Common law",
+    "hint": "Gewoonterecht"
+   },
+   {
+    "word": "Huurrecht",
+    "hint": "Woonruimte"
+   },
+   {
+    "word": "Arbeidsrecht",
+    "hint": "Werknemers"
+   },
+   {
+    "word": "Octrooi",
+    "hint": "Uitvinderrecht"
+   },
+   {
+    "word": "Auteursrecht",
+    "hint": "Kunstwerk"
+   },
+   {
+    "word": "Bewijslast",
+    "hint": "Verplichting"
+   },
+   {
+    "word": "Eed",
+    "hint": "Getuigenis"
+   },
+   {
+    "word": "Wetboek",
+    "hint": "Regelgeving"
+   },
+   {
+    "word": "Europese Unie",
+    "hint": "Lidstaten"
+   },
+   {
+    "word": "Europese Commissie",
+    "hint": "Voorstelrecht"
+   },
+   {
+    "word": "Hof van Justitie",
+    "hint": "Europese rechters"
+   },
+   {
+    "word": "Europese Centrale Bank",
+    "hint": "Rentebeleid"
+   },
+   {
+    "word": "Europese Raad",
+    "hint": "Regeringsleiders"
+   },
+   {
+    "word": "ESM",
+    "hint": "Noodfonds"
+   },
+   {
+    "word": "Wereldbank",
+    "hint": "Ontwikkelingsfinanciering"
+   },
+   {
+    "word": "Internationaal Monetair Fonds",
+    "hint": "Noodkrediet"
+   },
+   {
+    "word": "Wereldhandelsorganisatie",
+    "hint": "Handelsregels"
+   },
+   {
+    "word": "OESO",
+    "hint": "Economische club"
+   },
+   {
+    "word": "Raad van Europa",
+    "hint": "Mensenrechtenbewaker"
+   },
+   {
+    "word": "Interpol",
+    "hint": "Politiesamenwerking"
+   },
+   {
+    "word": "Europol",
+    "hint": "Opsporingsdienst"
+   },
+   {
+    "word": "Volkenbond",
+    "hint": "Voorganger"
+   },
+   {
+    "word": "EFTA",
+    "hint": "Alternatief handelsblok"
+   },
+   {
+    "word": "ASEAN",
+    "hint": "Aziatisch blok"
+   },
+   {
+    "word": "Mercosur",
+    "hint": "Zuid-Amerikaans blok"
+   },
+   {
+    "word": "NAFTA",
+    "hint": "Noord-Amerikaans verdrag"
+   },
+   {
+    "word": "G20",
+    "hint": "Grote economieën"
+   },
+   {
+    "word": "Afrikaanse Unie",
+    "hint": "Continentale samenwerking"
+   },
+   {
+    "word": "Arabische Liga",
+    "hint": "Midden-Oosterse"
+   },
+   {
+    "word": "Commonwealth",
+    "hint": "Britse gemeenschap"
+   },
+   {
+    "word": "Rode Kruis",
+    "hint": "Noodhulp"
+   },
+   {
+    "word": "Wereldgezondheidsorganisatie",
+    "hint": "Pandemieën"
+   },
+   {
+    "word": "Unesco",
+    "hint": "Erfgoedlijst"
+   },
+   {
+    "word": "Internationaal Strafhof",
+    "hint": "Oorlogsrechters"
+   },
+   {
+    "word": "Vluchtelingenverdrag",
+    "hint": "Genève"
+   },
+   {
+    "word": "Veiligheidsraad",
+    "hint": "Vetorecht"
+   },
+   {
+    "word": "EGKS",
+    "hint": "Kolenmijnen"
+   },
+   {
+    "word": "Euratom",
+    "hint": "Atoomgemeenschap"
+   },
+   {
+    "word": "OVSE",
+    "hint": "Helsinki-akkoorden"
+   },
+   {
+    "word": "Verenigde Staten van Europa",
+    "hint": "Federale droom"
+   },
+   {
+    "word": "Amnesty International",
+    "hint": "Brievenactie"
+   },
+   {
+    "word": "Greenpeace",
+    "hint": "Walvissen"
+   },
+   {
+    "word": "UNICEF",
+    "hint": "Kinderfonds"
+   },
+   {
+    "word": "Wereldvoedselprogramma",
+    "hint": "Honger"
+   },
+   {
+    "word": "UNHCR",
+    "hint": "Ontheemden"
+   },
+   {
+    "word": "Opiumoorlog",
+    "hint": "Britse handel"
+   },
+   {
+    "word": "Zevenjarige Oorlog",
+    "hint": "Europees conflict"
+   },
+   {
+    "word": "Negenjarige Oorlog",
+    "hint": "Grote Alliantie"
+   },
+   {
+    "word": "Spaanse Successieoorlog",
+    "hint": "Erfopvolging"
+   },
+   {
+    "word": "Oostenrijkse Successieoorlog",
+    "hint": "Maria Theresia"
+   },
+   {
+    "word": "Krimoorlog",
+    "hint": "Zwarte Zee"
+   },
+   {
+    "word": "Amerikaanse Burgeroorlog",
+    "hint": "Zuidelijke staten"
+   },
+   {
+    "word": "Frans-Duitse Oorlog",
+    "hint": "Sedan"
+   },
+   {
+    "word": "Russisch-Japanse Oorlog",
+    "hint": "Mantsjoerije"
+   },
+   {
+    "word": "Balkanoorlogen",
+    "hint": "Kruitvat"
+   },
+   {
+    "word": "Boerenoorlog",
+    "hint": "Engelse overmacht"
+   },
+   {
+    "word": "Nederlands-Indië",
+    "hint": "Archipel"
+   },
+   {
+    "word": "Cultuurstelsel",
+    "hint": "Dwangteelt"
+   },
+   {
+    "word": "Slag bij Austerlitz",
+    "hint": "Drie keizers"
+   },
+   {
+    "word": "Slag bij Trafalgar",
+    "hint": "Admiraal Nelson"
+   },
+   {
+    "word": "Slag bij Leipzig",
+    "hint": "Volkenstrijd"
+   },
+   {
+    "word": "Slag bij Lepanto",
+    "hint": "Turkse vloot"
+   },
+   {
+    "word": "Slag bij Tannenberg",
+    "hint": "Oost-Pruisen"
+   },
+   {
+    "word": "Stalingrad",
+    "hint": "Keerpunt Oostfront"
+   },
+   {
+    "word": "Slag bij Kursk",
+    "hint": "Tankgevecht"
+   },
+   {
+    "word": "Midway",
+    "hint": "Pacifisch keerpunt"
+   },
+   {
+    "word": "Slag om Engeland",
+    "hint": "Luchtgevecht"
+   },
+   {
+    "word": "Operatie Barbarossa",
+    "hint": "Oostelijke invasie"
+   },
+   {
+    "word": "Berlijnse Blokkade",
+    "hint": "Luchtbrug"
+   },
+   {
+    "word": "Koreaanse Oorlog",
+    "hint": "Breedtegraad"
+   },
+   {
+    "word": "Vietnamoorlog",
+    "hint": "Tet-offensief"
+   },
+   {
+    "word": "Golfoorlog",
+    "hint": "Koeweit"
+   },
+   {
+    "word": "Irakoorlog",
+    "hint": "Saddam Hoessein"
+   },
+   {
+    "word": "Joegoslavische oorlogen",
+    "hint": "Srebrenica"
+   },
+   {
+    "word": "Sovjet-Afghaanse Oorlog",
+    "hint": "Mujahedin"
+   },
+   {
+    "word": "Watergate",
+    "hint": "Afluistering"
+   },
+   {
+    "word": "Annexatie van de Krim",
+    "hint": "Schiereiland"
+   },
+   {
+    "word": "Brexit",
+    "hint": "Brits vertrek"
+   },
+   {
+    "word": "Dolkstootlegende",
+    "hint": "Verraad"
+   },
+   {
+    "word": "Anschluss",
+    "hint": "Eenwording Oostenrijk"
+   },
+   {
+    "word": "Sudetenland",
+    "hint": "Duitse minderheid"
+   },
+   {
+    "word": "Rampjaar",
+    "hint": "Franse invasie"
+   },
+   {
+    "word": "Twaalfjarig Bestand",
+    "hint": "Tijdelijke rust"
+   },
+   {
+    "word": "Edict van Nantes",
+    "hint": "Hugenotentolerantie"
+   },
+   {
+    "word": "Hugenoten",
+    "hint": "Franse protestanten"
+   },
+   {
+    "word": "Kubisme",
+    "hint": "Facetten"
+   },
+   {
+    "word": "Surrealisme",
+    "hint": "Droomwereld"
+   },
+   {
+    "word": "Expressionisme",
+    "hint": "Heftige emoties"
+   },
+   {
+    "word": "Dadaïsme",
+    "hint": "Provocatie"
+   },
+   {
+    "word": "Fauvisme",
+    "hint": "Wilde kleuren"
+   },
+   {
+    "word": "Pointillisme",
+    "hint": "Kleine stipjes"
+   },
+   {
+    "word": "Realisme",
+    "hint": "Alledaags leven"
+   },
+   {
+    "word": "Pop-art",
+    "hint": "Reclamewereld"
+   },
+   {
+    "word": "De Stijl",
+    "hint": "Rechte lijnen"
+   },
+   {
+    "word": "Rembrandt van Rijn",
+    "hint": "Zelfportretten"
+   },
+   {
+    "word": "Chiaroscuro",
+    "hint": "Contrast"
+   },
+   {
+    "word": "Plein-air",
+    "hint": "Buiten schilderen"
+   },
+   {
+    "word": "Fresco",
+    "hint": "Natte pleister"
+   },
+   {
+    "word": "Triptiek",
+    "hint": "Drie panelen"
+   },
+   {
+    "word": "Miniatuur",
+    "hint": "Boekversiering"
+   },
+   {
+    "word": "Pietà",
+    "hint": "Rouwende moeder"
+   },
+   {
+    "word": "Collage",
+    "hint": "Knipsel"
+   },
+   {
+    "word": "Art nouveau",
+    "hint": "Slingerlijnen"
+   },
+   {
+    "word": "Manierisme",
+    "hint": "Gekunsteld"
+   },
+   {
+    "word": "Naïeve kunst",
+    "hint": "Eenvoud"
+   },
+   {
+    "word": "Pastel",
+    "hint": "Krijtstift"
+   },
+   {
+    "word": "Ets",
+    "hint": "Koperplaat"
+   },
+   {
+    "word": "Rodin",
+    "hint": "Brons"
+   },
+   {
+    "word": "Jheronimus Bosch",
+    "hint": "Helse visioenen"
+   },
+   {
+    "word": "Diego Velázquez",
+    "hint": "Hofschilder"
+   },
+   {
+    "word": "Francisco Goya",
+    "hint": "Spaanse schilder"
+   },
+   {
+    "word": "Kazimir Malevitsj",
+    "hint": "Zwarte vlakken"
+   },
+   {
+    "word": "Mark Rothko",
+    "hint": "Kleurveld"
+   },
+   {
+    "word": "Edward Hopper",
+    "hint": "Stille straten"
+   },
+   {
+    "word": "Georges Seurat",
+    "hint": "Zondagmiddag"
+   },
+   {
+    "word": "Amedeo Modigliani",
+    "hint": "Langgerekte figuren"
+   },
+   {
+    "word": "Functionalisme",
+    "hint": "Praktische vormen"
+   },
+   {
+    "word": "Brutalisme",
+    "hint": "Ruw beton"
+   },
+   {
+    "word": "Postmodernisme",
+    "hint": "Ironie"
+   },
+   {
+    "word": "Neoklassicisme",
+    "hint": "Griekse zuilen"
+   },
+   {
+    "word": "Palladianisme",
+    "hint": "Noord-Italiaans"
+   },
+   {
+    "word": "Andrea Palladio",
+    "hint": "Vicenza"
+   },
+   {
+    "word": "Le Corbusier",
+    "hint": "Zwitserse architect"
+   },
+   {
+    "word": "Villa Savoye",
+    "hint": "Witte kubus"
+   },
+   {
+    "word": "Frank Lloyd Wright",
+    "hint": "Amerikaanse ontwerper"
+   },
+   {
+    "word": "Mies van der Rohe",
+    "hint": "Glazen paviljoen"
+   },
+   {
+    "word": "Antoni Gaudí",
+    "hint": "Kerkbouw"
+   },
+   {
+    "word": "Dorische zuil",
+    "hint": "Nuchter"
+   },
+   {
+    "word": "Korinthische zuil",
+    "hint": "Bladversiering"
+   },
+   {
+    "word": "Ionische zuil",
+    "hint": "Krullen"
+   },
+   {
+    "word": "Kapiteel",
+    "hint": "Zuilkop"
+   },
+   {
+    "word": "Fronton",
+    "hint": "Driehoekige gevel"
+   },
+   {
+    "word": "Atrium",
+    "hint": "Binnenhof"
+   },
+   {
+    "word": "Kolonnade",
+    "hint": "Rij zuilen"
+   },
+   {
+    "word": "Mansardedak",
+    "hint": "Gebroken helling"
+   },
+   {
+    "word": "Transept",
+    "hint": "Kruisvorm"
+   },
+   {
+    "word": "Apsis",
+    "hint": "Halfronde nis"
+   },
+   {
+    "word": "Roosvenster",
+    "hint": "Cirkelraam"
+   },
+   {
+    "word": "Vliegende steunbeer",
+    "hint": "Boogsteun"
+   },
+   {
+    "word": "Sagrada Família",
+    "hint": "Onafgebouwde kerk"
+   },
+   {
+    "word": "Eiffeltoren",
+    "hint": "IJzeren dame"
+   },
+   {
+    "word": "Opera van Sydney",
+    "hint": "Witte schelpen"
+   },
+   {
+    "word": "Alhambra",
+    "hint": "Granada"
+   },
+   {
+    "word": "Basiliek",
+    "hint": "Grote kerk"
+   },
+   {
+    "word": "Agora",
+    "hint": "Ontmoetingsplek"
+   },
+   {
+    "word": "Parthenon",
+    "hint": "Akropolis"
+   },
+   {
+    "word": "Art deco",
+    "hint": "Jaren twintig"
+   },
+   {
+    "word": "Modernisme",
+    "hint": "Nieuwe bouwstijl"
+   },
+   {
+    "word": "Deconstructivisme",
+    "hint": "Ontwrichte vormen"
+   },
+   {
+    "word": "Hoogbouw",
+    "hint": "Flats"
+   },
+   {
+    "word": "Pergola",
+    "hint": "Klimplanten"
+   },
+   {
+    "word": "Loggia",
+    "hint": "Open gang"
+   },
+   {
+    "word": "Wenteltrap",
+    "hint": "Spiraal"
+   },
+   {
+    "word": "Bastion",
+    "hint": "Vestingwerk"
+   },
+   {
+    "word": "Kroonlijst",
+    "hint": "Rand bovenaan"
+   },
+   {
+    "word": "Empirestijl",
+    "hint": "Keizerlijk"
+   },
+   {
+    "word": "Vakwerk",
+    "hint": "Houten driehoeken"
+   },
+   {
+    "word": "Kloostergang",
+    "hint": "Binnenplein"
+   },
+   {
+    "word": "Galerij",
+    "hint": "Balkonrand"
+   },
+   {
+    "word": "De goddelijke komedie",
+    "hint": "Hellereis"
+   },
+   {
+    "word": "Hamlet",
+    "hint": "Deense prins"
+   },
+   {
+    "word": "Macbeth",
+    "hint": "Heksen"
+   },
+   {
+    "word": "Faust",
+    "hint": "Verkocht ziel"
+   },
+   {
+    "word": "Mefistofeles",
+    "hint": "Kwade geest"
+   },
+   {
+    "word": "Sonnet",
+    "hint": "Vaste vorm"
+   },
+   {
+    "word": "Haiku",
+    "hint": "Lettergrepen"
+   },
+   {
+    "word": "Alexandrijn",
+    "hint": "Franse versmaat"
+   },
+   {
+    "word": "Elegie",
+    "hint": "Verdriet"
+   },
+   {
+    "word": "Ode",
+    "hint": "Lofzang"
+   },
+   {
+    "word": "Pastorale",
+    "hint": "Herdersgedicht"
+   },
+   {
+    "word": "Novelle",
+    "hint": "Korte vorm"
+   },
+   {
+    "word": "Briefroman",
+    "hint": "Correspondentie"
+   },
+   {
+    "word": "Schelmenroman",
+    "hint": "Landloper"
+   },
+   {
+    "word": "Naturalisme",
+    "hint": "Harde werkelijkheid"
+   },
+   {
+    "word": "Émile Zola",
+    "hint": "Franse romancier"
+   },
+   {
+    "word": "Madame Bovary",
+    "hint": "Ontevreden vrouw"
+   },
+   {
+    "word": "Anna Karenina",
+    "hint": "Russische klassieker"
+   },
+   {
+    "word": "Oorlog en vrede",
+    "hint": "Tolstojs meesterwerk"
+   },
+   {
+    "word": "Robinson Crusoe",
+    "hint": "Schipbreuk"
+   },
+   {
+    "word": "Gulliver's reizen",
+    "hint": "Reuzenland"
+   },
+   {
+    "word": "Moby Dick",
+    "hint": "Kapitein Achab"
+   },
+   {
+    "word": "Oliver Twist",
+    "hint": "Weeshuis"
+   },
+   {
+    "word": "De stille kracht",
+    "hint": "Indische"
+   },
+   {
+    "word": "Marcel Proust",
+    "hint": "Herinneringen"
+   },
+   {
+    "word": "James Joyce",
+    "hint": "Dublin"
+   },
+   {
+    "word": "Ulysses",
+    "hint": "Eén dag"
+   },
+   {
+    "word": "Virginia Woolf",
+    "hint": "Bloomsbury"
+   },
+   {
+    "word": "George Orwell",
+    "hint": "Grote broer"
+   },
+   {
+    "word": "Aldous Huxley",
+    "hint": "Soma"
+   },
+   {
+    "word": "Albert Camus",
+    "hint": "Zonnehitte"
+   },
+   {
+    "word": "Samuel Beckett",
+    "hint": "Wachten"
+   },
+   {
+    "word": "Bertolt Brecht",
+    "hint": "Episch theater"
+   },
+   {
+    "word": "Stoïcisme",
+    "hint": "Zelfbeheersing"
+   },
+   {
+    "word": "Cynisme",
+    "hint": "Minachting"
+   },
+   {
+    "word": "Scepticisme",
+    "hint": "Zekerheid"
+   },
+   {
+    "word": "Dialectiek",
+    "hint": "Tegenspraak"
+   },
+   {
+    "word": "Übermensch",
+    "hint": "Bovenmens"
+   },
+   {
+    "word": "Eeuwige terugkeer",
+    "hint": "Herhaling"
+   },
+   {
+    "word": "Arthur Schopenhauer",
+    "hint": "Pessimist"
+   },
+   {
+    "word": "Edmund Husserl",
+    "hint": "Bewustzijn"
+   },
+   {
+    "word": "Martin Heidegger",
+    "hint": "Zwarte Woud"
+   },
+   {
+    "word": "Simone de Beauvoir",
+    "hint": "Feminisme"
+   },
+   {
+    "word": "Ludwig Wittgenstein",
+    "hint": "Taalfilosoof"
+   },
+   {
+    "word": "Karl Popper",
+    "hint": "Kritisch denken"
+   },
+   {
+    "word": "Paradigmaverschuiving",
+    "hint": "Wetenschapsrevolutie"
+   },
+   {
+    "word": "Blaise Pascal",
+    "hint": "Gokken"
+   },
+   {
+    "word": "David Hume",
+    "hint": "Schotse denker"
+   },
+   {
+    "word": "Tabula rasa",
+    "hint": "Schoon blad"
+   },
+   {
+    "word": "Utopia",
+    "hint": "Nergensland"
+   },
+   {
+    "word": "Diogenes",
+    "hint": "Lantaarn"
+   },
+   {
+    "word": "Heraclitus",
+    "hint": "Voortdurende verandering"
+   },
+   {
+    "word": "Panta rhei",
+    "hint": "Rivierstroom"
+   },
+   {
+    "word": "Paradox van Zeno",
+    "hint": "Schildpad"
+   },
+   {
+    "word": "Thales",
+    "hint": "Milete"
+   },
+   {
+    "word": "Sofisten",
+    "hint": "Welsprekendheid"
+   },
+   {
+    "word": "Protagoras",
+    "hint": "Relativisme"
+   },
+   {
+    "word": "Epicurus",
+    "hint": "Tuin"
+   },
+   {
+    "word": "Tao Te King",
+    "hint": "Chinese klassieker"
+   },
+   {
+    "word": "Boeddha",
+    "hint": "Ontwaken"
+   },
+   {
+    "word": "Idealisme",
+    "hint": "Gedachten"
+   },
+   {
+    "word": "Georg Friedrich Händel",
+    "hint": "Watermuziek"
+   },
+   {
+    "word": "De vier seizoenen",
+    "hint": "Vioolconcerten"
+   },
+   {
+    "word": "Wolfgang Amadeus Mozart",
+    "hint": "Wonderkind"
+   },
+   {
+    "word": "De toverfluit",
+    "hint": "Tovenaar"
+   },
+   {
+    "word": "Ludwig van Beethoven",
+    "hint": "Dove componist"
+   },
+   {
+    "word": "Negende symfonie",
+    "hint": "Vreugde"
+   },
+   {
+    "word": "Franz Schubert",
+    "hint": "Liederen"
+   },
+   {
+    "word": "Onvoltooide symfonie",
+    "hint": "Onafgemaakt"
+   },
+   {
+    "word": "De Ring van de Nibelungen",
+    "hint": "Vier opera's"
+   },
+   {
+    "word": "Aida",
+    "hint": "Triomfmars"
+   },
+   {
+    "word": "Giacomo Puccini",
+    "hint": "Italiaanse componist"
+   },
+   {
+    "word": "La bohème",
+    "hint": "Parijse zolder"
+   },
+   {
+    "word": "Carmen",
+    "hint": "Sevilla"
+   },
+   {
+    "word": "De notenkraker",
+    "hint": "Kerstballet"
+   },
+   {
+    "word": "Zwanenmeer",
+    "hint": "Balletmuziek"
+   },
+   {
+    "word": "Anton Bruckner",
+    "hint": "Orgelspeler"
+   },
+   {
+    "word": "Finlandia",
+    "hint": "Symfonisch gedicht"
+   },
+   {
+    "word": "Peer Gynt",
+    "hint": "Suite"
+   },
+   {
+    "word": "Bedřich Smetana",
+    "hint": "Ma vlast"
+   },
+   {
+    "word": "Camille Saint-Saëns",
+    "hint": "Karnaval"
+   },
+   {
+    "word": "Gustav Holst",
+    "hint": "Ruimtesuite"
+   },
+   {
+    "word": "Carl Orff",
+    "hint": "Middeleeuwse liederen"
+   },
+   {
+    "word": "Carmina Burana",
+    "hint": "Fortuna"
+   },
+   {
+    "word": "Christoph Willibald Gluck",
+    "hint": "Hervormer"
+   },
+   {
+    "word": "Claudio Monteverdi",
+    "hint": "Vroege opera"
+   },
+   {
+    "word": "Recitatief",
+    "hint": "Gesproken zang"
+   },
+   {
+    "word": "Aria",
+    "hint": "Solozang"
+   },
+   {
+    "word": "Libretto",
+    "hint": "Tekstboekje"
+   },
+   {
+    "word": "Rondo",
+    "hint": "Terugkerend thema"
+   },
+   {
+    "word": "Icarus",
+    "hint": "Wassen vleugels"
+   },
+   {
+    "word": "Cerberus",
+    "hint": "Drie koppen"
+   },
+   {
+    "word": "Narcissus",
+    "hint": "Waterspiegel"
+   },
+   {
+    "word": "Sirenen",
+    "hint": "Lokkende zang"
+   },
+   {
+    "word": "Janus",
+    "hint": "Twee gezichten"
+   },
+   {
+    "word": "Bacchus",
+    "hint": "Feestgod"
+   },
+   {
+    "word": "Aeneas",
+    "hint": "Vluchtende held"
+   },
+   {
+    "word": "Romulus",
+    "hint": "Wolvin"
+   },
+   {
+    "word": "Ceres",
+    "hint": "Akkerbouw"
+   },
+   {
+    "word": "Minerva",
+    "hint": "Krijgskunst"
+   },
+   {
+    "word": "Faunus",
+    "hint": "Bosgeest"
+   },
+   {
+    "word": "Cincinnatus",
+    "hint": "Teruggekeerde boer"
+   },
+   {
+    "word": "Jörmungandr",
+    "hint": "Oceaanslang"
+   },
+   {
+    "word": "Balder",
+    "hint": "Zachtste god"
+   },
+   {
+    "word": "Sekhmet",
+    "hint": "Leeuwenkop"
+   },
+   {
+    "word": "Hathor",
+    "hint": "Liefdesgodin"
+   },
+   {
+    "word": "Sobek",
+    "hint": "Rivierbeest"
+   },
+   {
+    "word": "Ptah",
+    "hint": "Schepper"
+   },
+   {
+    "word": "Donau",
+    "hint": "Wenen"
+   },
+   {
+    "word": "Mississippi",
+    "hint": "Mark Twain"
+   },
+   {
+    "word": "Yangtze",
+    "hint": "Drie Kloven"
+   },
+   {
+    "word": "Ganges",
+    "hint": "Varanasi"
+   },
+   {
+    "word": "Mekong",
+    "hint": "Indochina"
+   },
+   {
+    "word": "Volga",
+    "hint": "Russische"
+   },
+   {
+    "word": "Rijn",
+    "hint": "Duitse grens"
+   },
+   {
+    "word": "Moezel",
+    "hint": "Wijnstreek"
+   },
+   {
+    "word": "Seine",
+    "hint": "Franse stroom"
+   },
+   {
+    "word": "Theems",
+    "hint": "Big Ben"
+   },
+   {
+    "word": "Orinoco",
+    "hint": "Venezolaanse"
+   },
+   {
+    "word": "Indus",
+    "hint": "Pakistaanse"
+   },
+   {
+    "word": "Zambezi",
+    "hint": "Victoriavallen"
+   },
+   {
+    "word": "Elbe",
+    "hint": "Hamburg"
+   },
+   {
+    "word": "Loire",
+    "hint": "Kastelen"
+   },
+   {
+    "word": "Ebro",
+    "hint": "Spaanse"
+   },
+   {
+    "word": "Douro",
+    "hint": "Portwijn"
+   },
+   {
+    "word": "Rhône",
+    "hint": "Genève"
+   },
+   {
+    "word": "Colorado",
+    "hint": "Grand Canyon"
+   },
+   {
+    "word": "Yukon",
+    "hint": "Klondike"
+   },
+   {
+    "word": "Dnjepr",
+    "hint": "Kiev"
+   },
+   {
+    "word": "Lena",
+    "hint": "Siberië"
+   },
+   {
+    "word": "Limpopo",
+    "hint": "Zuid-Afrika"
+   },
+   {
+    "word": "Irrawaddy",
+    "hint": "Myanmar"
+   },
+   {
+    "word": "Brahmaputra",
+    "hint": "Assam"
+   },
+   {
+    "word": "Murray",
+    "hint": "Australische"
+   },
+   {
+    "word": "Oder",
+    "hint": "Grensrivier"
+   },
+   {
+    "word": "Rio Grande",
+    "hint": "Texas"
+   },
+   {
+    "word": "Himalaya",
+    "hint": "Hoogste bergketen"
+   },
+   {
+    "word": "Andes",
+    "hint": "Lama's"
+   },
+   {
+    "word": "Alpen",
+    "hint": "Zwitserland"
+   },
+   {
+    "word": "Rocky Mountains",
+    "hint": "Canadese"
+   },
+   {
+    "word": "Ural",
+    "hint": "Europa-Azië"
+   },
+   {
+    "word": "Pyreneeën",
+    "hint": "Andorra"
+   },
+   {
+    "word": "Karakoram",
+    "hint": "K2"
+   },
+   {
+    "word": "Kilimanjaro",
+    "hint": "Tanzania"
+   },
+   {
+    "word": "Mont Blanc",
+    "hint": "Chamonix"
+   },
+   {
+    "word": "Matterhorn",
+    "hint": "Zermatt"
+   },
+   {
+    "word": "Apennijnen",
+    "hint": "Laars"
+   },
+   {
+    "word": "Kaukasus",
+    "hint": "Georgië"
+   },
+   {
+    "word": "Etna",
+    "hint": "Sicilië"
+   },
+   {
+    "word": "Vesuvius",
+    "hint": "Pompeii"
+   },
+   {
+    "word": "Fuji",
+    "hint": "Japanse"
+   },
+   {
+    "word": "Denali",
+    "hint": "Alaska"
+   },
+   {
+    "word": "Ben Nevis",
+    "hint": "Schotland"
+   },
+   {
+    "word": "Gobi",
+    "hint": "Mongolië"
+   },
+   {
+    "word": "Atacama",
+    "hint": "Chili"
+   },
+   {
+    "word": "Kalahari",
+    "hint": "Botswana"
+   },
+   {
+    "word": "Mojave",
+    "hint": "Californië"
+   },
+   {
+    "word": "Taklamakan",
+    "hint": "Zijderoute"
+   },
+   {
+    "word": "Namib",
+    "hint": "Kustwoestijn"
+   },
+   {
+    "word": "Negev",
+    "hint": "Israël"
+   },
+   {
+    "word": "Thar",
+    "hint": "Grensgebied"
+   },
+   {
+    "word": "Karoo",
+    "hint": "Zuid-Afrika"
+   },
+   {
+    "word": "Dodenvallei",
+    "hint": "Hitterecord"
+   },
+   {
+    "word": "Sonora",
+    "hint": "Cactussen"
+   },
+   {
+    "word": "Rub al-Khali",
+    "hint": "Saoedi-Arabië"
+   },
+   {
+    "word": "Fata Morgana",
+    "hint": "Luchtspiegeling"
+   },
+   {
+    "word": "El Niño",
+    "hint": "Oceaanstroming"
+   },
+   {
+    "word": "La Niña",
+    "hint": "Tegenhanger"
+   },
+   {
+    "word": "Ringbliksem",
+    "hint": "Ongewoon"
+   },
+   {
+    "word": "Sint-Elmusvuur",
+    "hint": "Scheepsmast"
+   },
+   {
+    "word": "Bioluminescentie",
+    "hint": "Lichtgevend"
+   },
+   {
+    "word": "Haboob",
+    "hint": "Stofmuur"
+   },
+   {
+    "word": "IJzel",
+    "hint": "Gladheid"
+   },
+   {
+    "word": "Vulkanisch onweer",
+    "hint": "Askolom"
+   },
+   {
+    "word": "Kogelbliksem",
+    "hint": "Bol"
+   },
+   {
+    "word": "Zeemist",
+    "hint": "Koude wind"
+   },
+   {
+    "word": "Mistbank",
+    "hint": "Grondwolk"
+   },
+   {
+    "word": "Wervelwind",
+    "hint": "Stofhoos"
+   },
+   {
+    "word": "Poolwervel",
+    "hint": "Koude kolk"
+   },
+   {
+    "word": "Foehn",
+    "hint": "Warme valwind"
+   },
+   {
+    "word": "Chinook",
+    "hint": "Bergwind"
+   },
+   {
+    "word": "Bora",
+    "hint": "Adriatische wind"
+   },
+   {
+    "word": "Sneeuwstorm",
+    "hint": "Witte wind"
+   },
+   {
+    "word": "Grand Canyon",
+    "hint": "Kloof"
+   },
+   {
+    "word": "Colossus van Rhodos",
+    "hint": "Havenbeeld"
+   },
+   {
+    "word": "Mausoleum van Halicarnassus",
+    "hint": "Koningsgraf"
+   },
+   {
+    "word": "Artemistempel",
+    "hint": "Efeze"
+   },
+   {
+    "word": "Vuurtoren van Alexandrië",
+    "hint": "Haven"
+   },
+   {
+    "word": "Standbeeld van Zeus",
+    "hint": "Olympia"
+   },
+   {
+    "word": "Chichén Itzá",
+    "hint": "Yucatán"
+   },
+   {
+    "word": "Petra",
+    "hint": "Jordanië"
+   },
+   {
+    "word": "Christus de Verlosser",
+    "hint": "Brazilië"
+   },
+   {
+    "word": "Angkor Wat",
+    "hint": "Khmer"
+   },
+   {
+    "word": "Chinese Muur",
+    "hint": "Lange verdediging"
+   },
+   {
+    "word": "Stonehenge",
+    "hint": "Steencirkel"
+   },
+   {
+    "word": "Basiliuskathedraal",
+    "hint": "Rode Plein"
+   },
+   {
+    "word": "Nazca-lijnen",
+    "hint": "Woestijnfiguren"
+   },
+   {
+    "word": "Metafoor",
+    "hint": "Beeldspraak"
+   },
+   {
+    "word": "Metonymie",
+    "hint": "Vervanging"
+   },
+   {
+    "word": "Synecdoche",
+    "hint": "Onderdeel"
+   },
+   {
+    "word": "Hyperbool",
+    "hint": "Opgeblazen"
+   },
+   {
+    "word": "Litotes",
+    "hint": "Ontkenning"
+   },
+   {
+    "word": "Chiasme",
+    "hint": "Omgekeerd"
+   },
+   {
+    "word": "Oxymoron",
+    "hint": "Tegenstelling"
+   },
+   {
+    "word": "Synesthesie",
+    "hint": "Gekleurde klanken"
+   },
+   {
+    "word": "Personificatie",
+    "hint": "Mensenpraat"
+   },
+   {
+    "word": "Anafoor",
+    "hint": "Herhalend"
+   },
+   {
+    "word": "Epifoor",
+    "hint": "Slotwoord"
+   },
+   {
+    "word": "Alliteratie",
+    "hint": "Zelfde letter"
+   },
+   {
+    "word": "Zeugma",
+    "hint": "Gedeeld werkwoord"
+   },
+   {
+    "word": "Antithese",
+    "hint": "Tegenover"
+   },
+   {
+    "word": "Apostrofe",
+    "hint": "Aanroep"
+   },
+   {
+    "word": "Eufemisme",
+    "hint": "Zachter gezegd"
+   },
+   {
+    "word": "Pleonasme",
+    "hint": "Overbodig"
+   },
+   {
+    "word": "Retorische vraag",
+    "hint": "Geen antwoord"
+   },
+   {
+    "word": "Ironie",
+    "hint": "Spot"
+   },
+   {
+    "word": "Paradox",
+    "hint": "Raadsel"
+   },
+   {
+    "word": "Climax",
+    "hint": "Toppunt"
+   },
+   {
+    "word": "Anticlimax",
+    "hint": "Neerwaarts"
+   },
+   {
+    "word": "Onomatopee",
+    "hint": "Geluidswoord"
+   },
+   {
+    "word": "Assonantie",
+    "hint": "Klinkerklank"
+   },
+   {
+    "word": "De kat de bel aanbinden",
+    "hint": "Durven"
+   },
+   {
+    "word": "Schoon schip maken",
+    "hint": "Opruimen"
+   },
+   {
+    "word": "Geen blad voor de mond nemen",
+    "hint": "Openhartig"
+   },
+   {
+    "word": "Met twee maten meten",
+    "hint": "Oneerlijk"
+   },
+   {
+    "word": "Op zijn tenen lopen",
+    "hint": "Voorzichtig"
+   },
+   {
+    "word": "Iemand in de maling nemen",
+    "hint": "Bedotten"
+   },
+   {
+    "word": "Van de regen in de drop raken",
+    "hint": "Erger"
+   },
+   {
+    "word": "Het hoofd boven water houden",
+    "hint": "Overleven"
+   },
+   {
+    "word": "Als een kip zonder kop",
+    "hint": "Paniek"
+   },
+   {
+    "word": "Aan de bak komen",
+    "hint": "Werk"
+   },
+   {
+    "word": "Iemand een hak zetten",
+    "hint": "Dwarsbomen"
+   },
+   {
+    "word": "Met de deur in huis vallen",
+    "hint": "Direct"
+   },
+   {
+    "word": "De hort op gaan",
+    "hint": "Uitgaan"
+   },
+   {
+    "word": "Hoge ogen gooien",
+    "hint": "Succes"
+   },
+   {
+    "word": "Het mes op de keel zetten",
+    "hint": "Dwang"
+   },
+   {
+    "word": "Iemand om de tuin leiden",
+    "hint": "Bedriegen"
+   },
+   {
+    "word": "Wie A zegt moet ook B zeggen",
+    "hint": "Consequent"
+   },
+   {
+    "word": "Over de brug komen",
+    "hint": "Betalen"
+   },
+   {
+    "word": "Een schot in de roos",
+    "hint": "Raak"
+   },
+   {
+    "word": "Water bij de wijn doen",
+    "hint": "Toegeven"
+   },
+   {
+    "word": "De broek aanhebben",
+    "hint": "Gezag"
+   },
+   {
+    "word": "Iets op de lange baan schuiven",
+    "hint": "Uitstellen"
+   },
+   {
+    "word": "Blauw zien",
+    "hint": "Woede"
+   },
+   {
+    "word": "Gat in de markt",
+    "hint": "Kans"
+   },
+   {
+    "word": "Iemand de wind uit de zeilen nemen",
+    "hint": "Ontkrachten"
+   },
+   {
+    "word": "Swahili",
+    "hint": "Oost-Afrika"
+   },
+   {
+    "word": "Baskisch",
+    "hint": "Geïsoleerd"
+   },
+   {
+    "word": "Sanskriet",
+    "hint": "Oude Indiase"
+   },
+   {
+    "word": "IJslands",
+    "hint": "Sagen"
+   },
+   {
+    "word": "Fries",
+    "hint": "Noordelijk"
+   },
+   {
+    "word": "Hindi",
+    "hint": "Bollywood"
+   },
+   {
+    "word": "Afrikaans",
+    "hint": "Boerentaal"
+   },
+   {
+    "word": "Tagalog",
+    "hint": "Manilla"
+   },
+   {
+    "word": "Tamil",
+    "hint": "Chennai"
+   },
+   {
+    "word": "Quechua",
+    "hint": "Andes"
+   },
+   {
+    "word": "Georgisch",
+    "hint": "Eigen schrift"
+   },
+   {
+    "word": "Fins",
+    "hint": "Sauna"
+   },
+   {
+    "word": "Hongaars",
+    "hint": "Magyar"
+   },
+   {
+    "word": "Koerdisch",
+    "hint": "Staatloos volk"
+   },
+   {
+    "word": "Mongools",
+    "hint": "Steppe"
+   },
+   {
+    "word": "Vietnamees",
+    "hint": "Hanoi"
+   },
+   {
+    "word": "Hawaiiaans",
+    "hint": "Ukelele"
+   },
+   {
+    "word": "Zulu",
+    "hint": "Shaka"
+   },
+   {
+    "word": "Boeddhisme",
+    "hint": "Siddhartha"
+   },
+   {
+    "word": "Jaïnisme",
+    "hint": "Niet-geweld"
+   },
+   {
+    "word": "Zoroastrisme",
+    "hint": "Vuurtempel"
+   },
+   {
+    "word": "Shinto",
+    "hint": "Torii"
+   },
+   {
+    "word": "Taoïsme",
+    "hint": "Yin-yang"
+   },
+   {
+    "word": "Sikhisme",
+    "hint": "Gurdwara"
+   },
+   {
+    "word": "Confucianisme",
+    "hint": "Kongfuzi"
+   },
+   {
+    "word": "Bahá'í",
+    "hint": "Haifa"
+   },
+   {
+    "word": "Jom Kipoer",
+    "hint": "Vastendag"
+   },
+   {
+    "word": "Diwali",
+    "hint": "Lichtfeest"
+   },
+   {
+    "word": "Mantra",
+    "hint": "Meditatie"
+   },
+   {
+    "word": "Karma",
+    "hint": "Gevolg"
+   },
+   {
+    "word": "Nirwana",
+    "hint": "Verlossing"
+   },
+   {
+    "word": "Sufisme",
+    "hint": "Mystiek"
+   },
+   {
+    "word": "Kabbala",
+    "hint": "Sefirot"
+   },
+   {
+    "word": "Quakers",
+    "hint": "Vrienden"
+   },
+   {
+    "word": "Ikebana",
+    "hint": "Japans"
+   },
+   {
+    "word": "Talmoed",
+    "hint": "Rabbijnen"
+   },
+   {
+    "word": "Koran",
+    "hint": "Profeet"
+   },
+   {
+    "word": "Hadj",
+    "hint": "Mekka"
+   },
+   {
+    "word": "Hindoeïsme",
+    "hint": "Oudste religie"
+   },
+   {
+    "word": "Shamanisme",
+    "hint": "Trommel"
+   },
+   {
+    "word": "Mormonen",
+    "hint": "Utah"
+   },
+   {
+    "word": "Rastafari",
+    "hint": "Jamaica"
+   },
+   {
+    "word": "Druïden",
+    "hint": "Eiken"
+   },
+   {
+    "word": "Veertigdagentijd",
+    "hint": "Aswoensdag"
+   },
+   {
+    "word": "Gokkersdwaling",
+    "hint": "Roulette"
+   },
+   {
+    "word": "Omstandereffect",
+    "hint": "Hulp"
+   },
+   {
+    "word": "Stanford-experiment",
+    "hint": "Rollen"
+   },
+   {
+    "word": "Blootstellingseffect",
+    "hint": "Vertrouwd"
+   },
+   {
+    "word": "Maslows behoeftenpiramide",
+    "hint": "Hiërarchie"
+   },
+   {
+    "word": "Cognitieve dissonantie",
+    "hint": "Tegenstrijdig"
+   },
+   {
+    "word": "Pavlov-conditionering",
+    "hint": "Bel"
+   },
+   {
+    "word": "Ebbinghaus-vergeetcurve",
+    "hint": "Geheugen"
+   },
+   {
+    "word": "Yerkes-Dodson-wet",
+    "hint": "Spanning"
+   },
+   {
+    "word": "Flow-theorie",
+    "hint": "Opgaan"
+   },
+   {
+    "word": "Attributiefout",
+    "hint": "Oorzaak"
+   },
+   {
+    "word": "Groepsdenken",
+    "hint": "Eensgezind"
+   },
+   {
+    "word": "Sociale facilitatie",
+    "hint": "Publiek"
+   },
+   {
+    "word": "Asch-experiment",
+    "hint": "Lijnentest"
+   },
+   {
+    "word": "Deïndividuatie",
+    "hint": "Menigte"
+   },
+   {
+    "word": "Matteüseffect",
+    "hint": "Wie heeft"
+   },
+   {
+    "word": "Parkinsons wet",
+    "hint": "Deadline"
+   },
+   {
+    "word": "Hanlons scheermes",
+    "hint": "Onwetendheid"
+   },
+   {
+    "word": "Beschikbaarheidsheuristiek",
+    "hint": "Recente voorbeelden"
+   },
+   {
+    "word": "Verzonken kosten",
+    "hint": "Eerdere uitgaven"
+   },
+   {
+    "word": "Meeloopeffect",
+    "hint": "Massagedrag"
+   },
+   {
+    "word": "Anomie",
+    "hint": "Ontwrichting"
+   },
+   {
+    "word": "Habitus",
+    "hint": "Aangeleerd gedrag"
+   },
+   {
+    "word": "IJzeren wet van de oligarchie",
+    "hint": "Elite"
+   },
+   {
+    "word": "Panopticum",
+    "hint": "Bewaking"
+   },
+   {
+    "word": "Labeltheorie",
+    "hint": "Etiket"
+   },
+   {
+    "word": "Sociaal kapitaal",
+    "hint": "Contacten"
+   },
+   {
+    "word": "Thomas-theorema",
+    "hint": "Definitie"
+   },
+   {
+    "word": "Gemeenschap en maatschappij",
+    "hint": "Dorp"
+   },
+   {
+    "word": "Cultuurrelativisme",
+    "hint": "Eigen maatstaf"
+   },
+   {
+    "word": "Sapir-Whorf-hypothese",
+    "hint": "Woorden"
+   },
+   {
+    "word": "Zipf-wet",
+    "hint": "Rangorde"
+   },
+   {
+    "word": "Piaget-stadia",
+    "hint": "Kinderen"
+   },
+   {
+    "word": "Id, ego en superego",
+    "hint": "Driften"
+   },
+   {
+    "word": "Jung-archetype",
+    "hint": "Oermodel"
+   },
+   {
+    "word": "Nevelvlek",
+    "hint": "Gaswolk"
+   },
+   {
+    "word": "Polaris",
+    "hint": "Noordelijk"
+   },
+   {
+    "word": "Cepheïde",
+    "hint": "Pulseert"
+   },
+   {
+    "word": "Rode dwerg",
+    "hint": "Koel"
+   },
+   {
+    "word": "Zenit",
+    "hint": "Bovenpunt"
+   },
+   {
+    "word": "Nadir",
+    "hint": "Tegenpunt"
+   },
+   {
+    "word": "Azimut",
+    "hint": "Peilhoek"
+   },
+   {
+    "word": "Io",
+    "hint": "Vulkanen"
+   },
+   {
+    "word": "Triton",
+    "hint": "Retrograde"
+   },
+   {
+    "word": "Sojoez",
+    "hint": "Russisch ruimteschip"
+   },
+   {
+    "word": "Vostok",
+    "hint": "Capsule"
+   },
+   {
+    "word": "Gagarin",
+    "hint": "Kosmonaut"
+   },
+   {
+    "word": "Skylab",
+    "hint": "Amerikaans station"
+   },
+   {
+    "word": "Mir",
+    "hint": "Oud station"
+   },
+   {
+    "word": "ISS",
+    "hint": "Boven ons"
+   },
+   {
+    "word": "James Webb",
+    "hint": "Grote spiegel"
+   },
+   {
+    "word": "Juno",
+    "hint": "Gasreuzen"
+   },
+   {
+    "word": "Perseverance",
+    "hint": "Krateronderzoek"
+   },
+   {
+    "word": "Challenger",
+    "hint": "Ramp"
+   },
+   {
+    "word": "Columbia",
+    "hint": "Herinnering"
+   },
+   {
+    "word": "Zonnesonde",
+    "hint": "Hitteschild"
+   },
+   {
+    "word": "Gravitatieslingshot",
+    "hint": "Versnelling"
+   },
+   {
+    "word": "Ruimtelift",
+    "hint": "Kabel"
+   },
+   {
+    "word": "Sterrenstof",
+    "hint": "Kosmisch"
+   },
+   {
+    "word": "Parsec",
+    "hint": "Afstandsmaat"
+   },
+   {
+    "word": "Hemelequator",
+    "hint": "Aardevenaar"
+   },
+   {
+    "word": "Achtergrondstraling",
+    "hint": "Oerstraling"
+   },
+   {
+    "word": "Fermi-paradox",
+    "hint": "Stilte"
+   },
+   {
+    "word": "Drake-vergelijking",
+    "hint": "Buitenaards"
+   },
+   {
+    "word": "Dyson-bol",
+    "hint": "Megastructuur"
+   },
+   {
+    "word": "Zonnevlam",
+    "hint": "Uitbarsting"
+   },
+   {
+    "word": "Big Crunch",
+    "hint": "Ineenstorting"
+   },
+   {
+    "word": "Multiversum",
+    "hint": "Andere heelallen"
+   },
+   {
+    "word": "Snaartheorie",
+    "hint": "Trillende"
+   },
+   {
+    "word": "Witte gat",
+    "hint": "Tegenhanger"
+   },
+   {
+    "word": "Wormgat",
+    "hint": "Shortcut"
+   },
+   {
+    "word": "Ruimtetijd",
+    "hint": "Vier dimensies"
+   },
+   {
+    "word": "Ariane",
+    "hint": "Europese"
+   },
+   {
+    "word": "Falcon",
+    "hint": "Herbruikbaar"
+   }
+  ]
  }
 ]
