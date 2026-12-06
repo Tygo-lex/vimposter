@@ -10,6 +10,7 @@ struct ImposterCategory: Codable, Identifiable, Hashable {
     let name: String
     let emoji: String
     let words: [ImposterWord]
+    var isAdult: Bool { WordData.adultIDs.contains(id) }
 }
 
 struct CharadesCategory: Codable, Identifiable, Hashable {
@@ -18,11 +19,15 @@ struct CharadesCategory: Codable, Identifiable, Hashable {
     let emoji: String
     let color: String
     let words: [String]
+    var isAdult: Bool { WordData.adultIDs.contains(id) }
 }
 
 enum WordData {
+    /// 18+ rubrieken: nooit standaard aan, niet in willekeurig of in de mix.
+    static let adultIDs: Set<String> = ["volwassenen", "ondeugend"]
+
     static let imposterCategories: [ImposterCategory] = {
-        let files = ["imposter_a", "imposter_b", "imposter_c"]
+        let files = ["imposter_a", "imposter_b", "imposter_c", "imposter_d"]
         return files.flatMap { load([ImposterCategory].self, file: $0) ?? [] }
     }()
 
@@ -30,7 +35,7 @@ enum WordData {
 
     static let charadesMix = CharadesCategory(
         id: "mix", name: "Alles door elkaar", emoji: "🎲", color: "#5B3FD9",
-        words: Array(Set(charadesCategories.flatMap(\.words))).sorted()
+        words: Array(Set(charadesCategories.filter { !$0.isAdult }.flatMap(\.words))).sorted()
     )
 
     private static func load<T: Decodable>(_ type: T.Type, file: String) -> T? {

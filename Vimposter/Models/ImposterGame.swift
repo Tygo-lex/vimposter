@@ -94,7 +94,7 @@ struct ImposterConfig: Codable, Equatable {
     var numMrWhite = 0
     var chaosAllowMrWhite = true
     var hint = false
-    var categoryIDs: [String] = WordData.imposterCategories.filter { $0.id != "volwassenen" }.map(\.id)
+    var categoryIDs: [String] = WordData.imposterCategories.filter { !$0.isAdult }.map(\.id)
     var randomPack = false
     var useRounds = true
     var rounds = 10
@@ -230,7 +230,7 @@ final class ImposterMatch {
 
         let pool: [ImposterCategory]
         if config.randomPack {
-            pool = WordData.imposterCategories.filter { $0.id != "volwassenen" }.randomElement().map { [$0] } ?? []
+            pool = WordData.imposterCategories.filter { !$0.isAdult }.randomElement().map { [$0] } ?? []
         } else {
             let selected = WordData.imposterCategories.filter { config.categoryIDs.contains($0.id) }
             pool = selected.isEmpty ? WordData.imposterCategories : selected
