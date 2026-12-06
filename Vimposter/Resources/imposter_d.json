@@ -19083,5 +19083,2280 @@
     "hint": "Letters, rij"
    }
   ]
+ },
+ {
+  "id": "kids",
+  "name": "Kids",
+  "emoji": "🧸",
+  "words": [
+   {
+    "word": "Koe",
+    "hint": "Melk"
+   },
+   {
+    "word": "Varken",
+    "hint": "Modder"
+   },
+   {
+    "word": "Kip",
+    "hint": "Ei"
+   },
+   {
+    "word": "Eend",
+    "hint": "Vijver"
+   },
+   {
+    "word": "Paard",
+    "hint": "Hooi"
+   },
+   {
+    "word": "Schaap",
+    "hint": "Wol"
+   },
+   {
+    "word": "Geit",
+    "hint": "Wei"
+   },
+   {
+    "word": "Konijn",
+    "hint": "Wortel"
+   },
+   {
+    "word": "Haas",
+    "hint": "Oren"
+   },
+   {
+    "word": "Muis",
+    "hint": "Kaas"
+   },
+   {
+    "word": "Hond",
+    "hint": "Blaffen"
+   },
+   {
+    "word": "Kat",
+    "hint": "Miauw"
+   },
+   {
+    "word": "Vis",
+    "hint": "Water"
+   },
+   {
+    "word": "Walvis",
+    "hint": "Zee"
+   },
+   {
+    "word": "Haai",
+    "hint": "Tanden"
+   },
+   {
+    "word": "Dolfijn",
+    "hint": "Springen"
+   },
+   {
+    "word": "Pinguïn",
+    "hint": "Koud"
+   },
+   {
+    "word": "Beer",
+    "hint": "Honing"
+   },
+   {
+    "word": "Vos",
+    "hint": "Staart"
+   },
+   {
+    "word": "Wolf",
+    "hint": "Bos"
+   },
+   {
+    "word": "Uil",
+    "hint": "Nacht"
+   },
+   {
+    "word": "Adelaar",
+    "hint": "Vogel"
+   },
+   {
+    "word": "Mus",
+    "hint": "Tjilpen"
+   },
+   {
+    "word": "Kanarie",
+    "hint": "Kooi"
+   },
+   {
+    "word": "Papegaai",
+    "hint": "Praten"
+   },
+   {
+    "word": "Pauw",
+    "hint": "Kleurig"
+   },
+   {
+    "word": "Kikker",
+    "hint": "Groen"
+   },
+   {
+    "word": "Slak",
+    "hint": "Huisje"
+   },
+   {
+    "word": "Spin",
+    "hint": "Web"
+   },
+   {
+    "word": "Vlinder",
+    "hint": "Bloem"
+   },
+   {
+    "word": "Bij",
+    "hint": "Gonzen"
+   },
+   {
+    "word": "Mier",
+    "hint": "Klein"
+   },
+   {
+    "word": "Kever",
+    "hint": "Pootjes"
+   },
+   {
+    "word": "Krokodil",
+    "hint": "Rivier"
+   },
+   {
+    "word": "Giraf",
+    "hint": "Hoog"
+   },
+   {
+    "word": "Zebra",
+    "hint": "Strepen"
+   },
+   {
+    "word": "Nijlpaard",
+    "hint": "Dik"
+   },
+   {
+    "word": "Neushoorn",
+    "hint": "Grijs"
+   },
+   {
+    "word": "Kangoeroe",
+    "hint": "Buidel"
+   },
+   {
+    "word": "Koala",
+    "hint": "Boom"
+   },
+   {
+    "word": "Panda",
+    "hint": "Bamboe"
+   },
+   {
+    "word": "Aap",
+    "hint": "Klimmen"
+   },
+   {
+    "word": "Gorilla",
+    "hint": "Sterk"
+   },
+   {
+    "word": "Hert",
+    "hint": "Gewei"
+   },
+   {
+    "word": "Ree",
+    "hint": "Bos"
+   },
+   {
+    "word": "Eekhoorn",
+    "hint": "Noten"
+   },
+   {
+    "word": "Egel",
+    "hint": "Stekels"
+   },
+   {
+    "word": "Mol",
+    "hint": "Gangen"
+   },
+   {
+    "word": "Hamster",
+    "hint": "Wiel"
+   },
+   {
+    "word": "Cavia",
+    "hint": "Klein"
+   },
+   {
+    "word": "Ezel",
+    "hint": "Langzaam"
+   },
+   {
+    "word": "Zeehond",
+    "hint": "Strand"
+   },
+   {
+    "word": "Otter",
+    "hint": "Glijden"
+   },
+   {
+    "word": "Stier",
+    "hint": "Boos"
+   },
+   {
+    "word": "Bok",
+    "hint": "Sprong"
+   },
+   {
+    "word": "Kalf",
+    "hint": "Weide"
+   },
+   {
+    "word": "Hengst",
+    "hint": "Ruiter"
+   },
+   {
+    "word": "Schildpad",
+    "hint": "Traag"
+   },
+   {
+    "word": "Krab",
+    "hint": "Zijwaarts"
+   },
+   {
+    "word": "Octopus",
+    "hint": "Inkt"
+   },
+   {
+    "word": "Zeester",
+    "hint": "Vijf"
+   },
+   {
+    "word": "Gans",
+    "hint": "Honken"
+   },
+   {
+    "word": "Kalkoen",
+    "hint": "Feest"
+   },
+   {
+    "word": "Ooievaar",
+    "hint": "Nest"
+   },
+   {
+    "word": "Specht",
+    "hint": "Tikken"
+   },
+   {
+    "word": "Duif",
+    "hint": "Plein"
+   },
+   {
+    "word": "Meeuw",
+    "hint": "Krijsen"
+   },
+   {
+    "word": "Spreeuw",
+    "hint": "Fluiten"
+   },
+   {
+    "word": "Merel",
+    "hint": "Zwart"
+   },
+   {
+    "word": "Kolibrie",
+    "hint": "Snel"
+   },
+   {
+    "word": "Flamingo",
+    "hint": "Roze"
+   },
+   {
+    "word": "Libel",
+    "hint": "Water"
+   },
+   {
+    "word": "Rups",
+    "hint": "Groen"
+   },
+   {
+    "word": "Sprinkhaan",
+    "hint": "Gras"
+   },
+   {
+    "word": "Wesp",
+    "hint": "Prik"
+   },
+   {
+    "word": "Mug",
+    "hint": "Jeuk"
+   },
+   {
+    "word": "Worm",
+    "hint": "Aarde"
+   },
+   {
+    "word": "Hagedis",
+    "hint": "Zon"
+   },
+   {
+    "word": "Slang",
+    "hint": "Glijden"
+   },
+   {
+    "word": "Walrus",
+    "hint": "Noorden"
+   },
+   {
+    "word": "Kameel",
+    "hint": "Zand"
+   },
+   {
+    "word": "Lama",
+    "hint": "Bergen"
+   },
+   {
+    "word": "Ara",
+    "hint": "Vlucht"
+   },
+   {
+    "word": "Hermelijn",
+    "hint": "Wit"
+   },
+   {
+    "word": "Kikkervisje",
+    "hint": "Jong"
+   },
+   {
+    "word": "Nachtegaal",
+    "hint": "Lied"
+   },
+   {
+    "word": "Haan",
+    "hint": "Kraaien"
+   },
+   {
+    "word": "Bever",
+    "hint": "Dam"
+   },
+   {
+    "word": "Das",
+    "hint": "Hol"
+   },
+   {
+    "word": "Zalm",
+    "hint": "Vissen"
+   },
+   {
+    "word": "Zeeleeuw",
+    "hint": "Balanceren"
+   },
+   {
+    "word": "Hyena",
+    "hint": "Lachen"
+   },
+   {
+    "word": "Tijger",
+    "hint": "Gestreept"
+   },
+   {
+    "word": "Luipaard",
+    "hint": "Vlekken"
+   },
+   {
+    "word": "Rendier",
+    "hint": "Sneeuw"
+   },
+   {
+    "word": "Pony",
+    "hint": "Rijden"
+   },
+   {
+    "word": "Wasbeer",
+    "hint": "Handjes"
+   },
+   {
+    "word": "Bizon",
+    "hint": "Groot"
+   },
+   {
+    "word": "Vlieg",
+    "hint": "Zoemen"
+   },
+   {
+    "word": "Eland",
+    "hint": "Savanne"
+   },
+   {
+    "word": "Appel",
+    "hint": "Fruit"
+   },
+   {
+    "word": "Banaan",
+    "hint": "Geel"
+   },
+   {
+    "word": "Druif",
+    "hint": "Tros"
+   },
+   {
+    "word": "Aardbei",
+    "hint": "Rood"
+   },
+   {
+    "word": "Kers",
+    "hint": "Pit"
+   },
+   {
+    "word": "Peer",
+    "hint": "Sap"
+   },
+   {
+    "word": "Sinaasappel",
+    "hint": "Vitamine"
+   },
+   {
+    "word": "Mandarijn",
+    "hint": "Schil"
+   },
+   {
+    "word": "Perzik",
+    "hint": "Zacht"
+   },
+   {
+    "word": "Pruim",
+    "hint": "Donker"
+   },
+   {
+    "word": "Meloen",
+    "hint": "Zomer"
+   },
+   {
+    "word": "Kiwi",
+    "hint": "Bruin"
+   },
+   {
+    "word": "Ananas",
+    "hint": "Stekelig"
+   },
+   {
+    "word": "Framboos",
+    "hint": "Bes"
+   },
+   {
+    "word": "Bosbes",
+    "hint": "Blauw"
+   },
+   {
+    "word": "Citroen",
+    "hint": "Zuur"
+   },
+   {
+    "word": "Tomaat",
+    "hint": "Saus"
+   },
+   {
+    "word": "Komkommer",
+    "hint": "Salade"
+   },
+   {
+    "word": "Aardappel",
+    "hint": "Frieten"
+   },
+   {
+    "word": "Ui",
+    "hint": "Tranen"
+   },
+   {
+    "word": "Paprika",
+    "hint": "Kruiden"
+   },
+   {
+    "word": "Broccoli",
+    "hint": "Boompje"
+   },
+   {
+    "word": "Erwt",
+    "hint": "Doppen"
+   },
+   {
+    "word": "Boon",
+    "hint": "Groente"
+   },
+   {
+    "word": "Brood",
+    "hint": "Bakker"
+   },
+   {
+    "word": "Boterham",
+    "hint": "Beleg"
+   },
+   {
+    "word": "Beschuit",
+    "hint": "Ontbijt"
+   },
+   {
+    "word": "Pannenkoek",
+    "hint": "Stroop"
+   },
+   {
+    "word": "Wafel",
+    "hint": "Vierkant"
+   },
+   {
+    "word": "Soep",
+    "hint": "Lepel"
+   },
+   {
+    "word": "Pasta",
+    "hint": "Italiaans"
+   },
+   {
+    "word": "Rijst",
+    "hint": "Korrels"
+   },
+   {
+    "word": "Hamburger",
+    "hint": "Broodje"
+   },
+   {
+    "word": "Friet",
+    "hint": "Mayonaise"
+   },
+   {
+    "word": "Yoghurt",
+    "hint": "Potje"
+   },
+   {
+    "word": "Chocolade",
+    "hint": "Cacao"
+   },
+   {
+    "word": "Snoep",
+    "hint": "Zoet"
+   },
+   {
+    "word": "Drop",
+    "hint": "Zwart"
+   },
+   {
+    "word": "Lolly",
+    "hint": "Stokje"
+   },
+   {
+    "word": "Koek",
+    "hint": "Trommel"
+   },
+   {
+    "word": "Koekje",
+    "hint": "Doos"
+   },
+   {
+    "word": "Marshmallow",
+    "hint": "Wolkje"
+   },
+   {
+    "word": "Gummi",
+    "hint": "Kauwen"
+   },
+   {
+    "word": "Popcorn",
+    "hint": "Bioscoop"
+   },
+   {
+    "word": "Pepernoot",
+    "hint": "December"
+   },
+   {
+    "word": "Stroopwafel",
+    "hint": "Karamel"
+   },
+   {
+    "word": "Pudding",
+    "hint": "Toetje"
+   },
+   {
+    "word": "Taart",
+    "hint": "Verjaardag"
+   },
+   {
+    "word": "Limonade",
+    "hint": "Bubbels"
+   },
+   {
+    "word": "Chocomel",
+    "hint": "Beker"
+   },
+   {
+    "word": "Cornflakes",
+    "hint": "Kom"
+   },
+   {
+    "word": "Omelet",
+    "hint": "Pan"
+   },
+   {
+    "word": "Worst",
+    "hint": "Barbecue"
+   },
+   {
+    "word": "Hotdog",
+    "hint": "Mosterd"
+   },
+   {
+    "word": "Sandwich",
+    "hint": "Lunch"
+   },
+   {
+    "word": "Lasagne",
+    "hint": "Oven"
+   },
+   {
+    "word": "Bal",
+    "hint": "Trappen"
+   },
+   {
+    "word": "Pop",
+    "hint": "Kleertjes"
+   },
+   {
+    "word": "Knuffel",
+    "hint": "Zacht"
+   },
+   {
+    "word": "Poppenhuis",
+    "hint": "Kamertjes"
+   },
+   {
+    "word": "Blokken",
+    "hint": "Toren"
+   },
+   {
+    "word": "Puzzel",
+    "hint": "Stukjes"
+   },
+   {
+    "word": "Kaartspel",
+    "hint": "Harten"
+   },
+   {
+    "word": "Domino",
+    "hint": "Stenen"
+   },
+   {
+    "word": "Ganzenbord",
+    "hint": "Dobbelen"
+   },
+   {
+    "word": "Dobbelsteen",
+    "hint": "Ogen"
+   },
+   {
+    "word": "Schaakbord",
+    "hint": "Koning"
+   },
+   {
+    "word": "Knikkers",
+    "hint": "Rond"
+   },
+   {
+    "word": "Springtouw",
+    "hint": "Hoepel"
+   },
+   {
+    "word": "Hoelahoep",
+    "hint": "Draaien"
+   },
+   {
+    "word": "Skateboard",
+    "hint": "Wielen"
+   },
+   {
+    "word": "Fiets",
+    "hint": "Pedalen"
+   },
+   {
+    "word": "Trampoline",
+    "hint": "Veer"
+   },
+   {
+    "word": "Glijbaan",
+    "hint": "Speeltuin"
+   },
+   {
+    "word": "Zandbak",
+    "hint": "Kasteel"
+   },
+   {
+    "word": "Schep",
+    "hint": "Zand"
+   },
+   {
+    "word": "Bellenblaas",
+    "hint": "Zeep"
+   },
+   {
+    "word": "Kleurpotlood",
+    "hint": "Tekenen"
+   },
+   {
+    "word": "Verf",
+    "hint": "Penseel"
+   },
+   {
+    "word": "Stift",
+    "hint": "Papier"
+   },
+   {
+    "word": "Lijm",
+    "hint": "Plakken"
+   },
+   {
+    "word": "Klei",
+    "hint": "Vormen"
+   },
+   {
+    "word": "Kralen",
+    "hint": "Ketting"
+   },
+   {
+    "word": "Bouwpakket",
+    "hint": "Blokjes"
+   },
+   {
+    "word": "Teddybeer",
+    "hint": "Slaapmaatje"
+   },
+   {
+    "word": "Vlieger",
+    "hint": "Wind"
+   },
+   {
+    "word": "Frisbee",
+    "hint": "Werpen"
+   },
+   {
+    "word": "Tol",
+    "hint": "Tuimelen"
+   },
+   {
+    "word": "Yoyo",
+    "hint": "Touwtje"
+   },
+   {
+    "word": "Verstoppertje",
+    "hint": "Schuilen"
+   },
+   {
+    "word": "Stoelendans",
+    "hint": "Muziek"
+   },
+   {
+    "word": "Memory",
+    "hint": "Kaarten"
+   },
+   {
+    "word": "Tikkertje",
+    "hint": "Rennen"
+   },
+   {
+    "word": "Schatkist",
+    "hint": "Goud"
+   },
+   {
+    "word": "Trein",
+    "hint": "Spoor"
+   },
+   {
+    "word": "Racebaan",
+    "hint": "Snel"
+   },
+   {
+    "word": "Modelauto",
+    "hint": "Wieltjes"
+   },
+   {
+    "word": "Mikado",
+    "hint": "Voorzichtig"
+   },
+   {
+    "word": "Bordspel",
+    "hint": "Schuiven"
+   },
+   {
+    "word": "Ballon",
+    "hint": "Lucht"
+   },
+   {
+    "word": "Bank",
+    "hint": "Zitten"
+   },
+   {
+    "word": "Tafel",
+    "hint": "Poten"
+   },
+   {
+    "word": "Bed",
+    "hint": "Slapen"
+   },
+   {
+    "word": "Kussen",
+    "hint": "Zacht"
+   },
+   {
+    "word": "Deken",
+    "hint": "Warm"
+   },
+   {
+    "word": "Lamp",
+    "hint": "Licht"
+   },
+   {
+    "word": "Kast",
+    "hint": "Deuren"
+   },
+   {
+    "word": "Ladder",
+    "hint": "Klimmen"
+   },
+   {
+    "word": "Spiegel",
+    "hint": "Glas"
+   },
+   {
+    "word": "Bad",
+    "hint": "Zeep"
+   },
+   {
+    "word": "Handdoek",
+    "hint": "Afdrogen"
+   },
+   {
+    "word": "Toilet",
+    "hint": "Pot"
+   },
+   {
+    "word": "Keuken",
+    "hint": "Koken"
+   },
+   {
+    "word": "Oven",
+    "hint": "Bakken"
+   },
+   {
+    "word": "Vaatwasser",
+    "hint": "Borden"
+   },
+   {
+    "word": "Vork",
+    "hint": "Prikken"
+   },
+   {
+    "word": "Deur",
+    "hint": "Openen"
+   },
+   {
+    "word": "Raam",
+    "hint": "Kijken"
+   },
+   {
+    "word": "Tuin",
+    "hint": "Bloemen"
+   },
+   {
+    "word": "Trap",
+    "hint": "Omhoog"
+   },
+   {
+    "word": "Broek",
+    "hint": "Benen"
+   },
+   {
+    "word": "Jurk",
+    "hint": "Meisje"
+   },
+   {
+    "word": "Rok",
+    "hint": "Dansen"
+   },
+   {
+    "word": "Shirt",
+    "hint": "Mouwen"
+   },
+   {
+    "word": "Trui",
+    "hint": "Breien"
+   },
+   {
+    "word": "Jas",
+    "hint": "Koud"
+   },
+   {
+    "word": "Sokken",
+    "hint": "Voeten"
+   },
+   {
+    "word": "Schoen",
+    "hint": "Voet"
+   },
+   {
+    "word": "Muts",
+    "hint": "Kou"
+   },
+   {
+    "word": "Sjaal",
+    "hint": "Hals"
+   },
+   {
+    "word": "Handschoen",
+    "hint": "Vingers"
+   },
+   {
+    "word": "Pet",
+    "hint": "Zon"
+   },
+   {
+    "word": "Laars",
+    "hint": "Plassen"
+   },
+   {
+    "word": "Pyjama",
+    "hint": "Nacht"
+   },
+   {
+    "word": "Sandaal",
+    "hint": "Vakantie"
+   },
+   {
+    "word": "Rugzak",
+    "hint": "Dragen"
+   },
+   {
+    "word": "Rits",
+    "hint": "Dicht"
+   },
+   {
+    "word": "Knoop",
+    "hint": "Gaatje"
+   },
+   {
+    "word": "Hoed",
+    "hint": "Stro"
+   },
+   {
+    "word": "Blouse",
+    "hint": "Knopen"
+   },
+   {
+    "word": "Hoofd",
+    "hint": "Denken"
+   },
+   {
+    "word": "Hand",
+    "hint": "Grijpen"
+   },
+   {
+    "word": "Voet",
+    "hint": "Tenen"
+   },
+   {
+    "word": "Been",
+    "hint": "Lopen"
+   },
+   {
+    "word": "Arm",
+    "hint": "Schouder"
+   },
+   {
+    "word": "Oog",
+    "hint": "Zien"
+   },
+   {
+    "word": "Oor",
+    "hint": "Horen"
+   },
+   {
+    "word": "Neus",
+    "hint": "Ruiken"
+   },
+   {
+    "word": "Mond",
+    "hint": "Praten"
+   },
+   {
+    "word": "Tand",
+    "hint": "Bijten"
+   },
+   {
+    "word": "Haar",
+    "hint": "Kam"
+   },
+   {
+    "word": "Buik",
+    "hint": "Honger"
+   },
+   {
+    "word": "Vinger",
+    "hint": "Nagel"
+   },
+   {
+    "word": "Knie",
+    "hint": "Buigen"
+   },
+   {
+    "word": "Hart",
+    "hint": "Kloppen"
+   },
+   {
+    "word": "Rood",
+    "hint": "Vuur"
+   },
+   {
+    "word": "Blauw",
+    "hint": "Lucht"
+   },
+   {
+    "word": "Geel",
+    "hint": "Zon"
+   },
+   {
+    "word": "Groen",
+    "hint": "Gras"
+   },
+   {
+    "word": "Oranje",
+    "hint": "Vruchten"
+   },
+   {
+    "word": "Paars",
+    "hint": "Viooltje"
+   },
+   {
+    "word": "Roze",
+    "hint": "Prinses"
+   },
+   {
+    "word": "Bruin",
+    "hint": "Chocola"
+   },
+   {
+    "word": "Zwart",
+    "hint": "Inkt"
+   },
+   {
+    "word": "Wit",
+    "hint": "Papier"
+   },
+   {
+    "word": "Grijs",
+    "hint": "Wolken"
+   },
+   {
+    "word": "Cirkel",
+    "hint": "Rond"
+   },
+   {
+    "word": "Vierkant",
+    "hint": "Doos"
+   },
+   {
+    "word": "Driehoek",
+    "hint": "Punt"
+   },
+   {
+    "word": "Ster",
+    "hint": "Hemel"
+   },
+   {
+    "word": "Ovaal",
+    "hint": "Ei"
+   },
+   {
+    "word": "Rechthoek",
+    "hint": "Lang"
+   },
+   {
+    "word": "Ruit",
+    "hint": "Raam"
+   },
+   {
+    "word": "Streep",
+    "hint": "Lijn"
+   },
+   {
+    "word": "Krul",
+    "hint": "Haar"
+   },
+   {
+    "word": "Vlak",
+    "hint": "Plat"
+   },
+   {
+    "word": "Bol",
+    "hint": "Ballen"
+   },
+   {
+    "word": "Piramide",
+    "hint": "Hoek"
+   },
+   {
+    "word": "Regen",
+    "hint": "Wolken"
+   },
+   {
+    "word": "Sneeuw",
+    "hint": "Vlokken"
+   },
+   {
+    "word": "Wind",
+    "hint": "Waaien"
+   },
+   {
+    "word": "Zon",
+    "hint": "Warm"
+   },
+   {
+    "word": "Wolk",
+    "hint": "Lucht"
+   },
+   {
+    "word": "Donder",
+    "hint": "Bliksem"
+   },
+   {
+    "word": "Bliksem",
+    "hint": "Donder"
+   },
+   {
+    "word": "Storm",
+    "hint": "Woest"
+   },
+   {
+    "word": "Mist",
+    "hint": "Grijs"
+   },
+   {
+    "word": "Hagel",
+    "hint": "Korrels"
+   },
+   {
+    "word": "Zomer",
+    "hint": "Warm"
+   },
+   {
+    "word": "Winter",
+    "hint": "Kou"
+   },
+   {
+    "word": "Lente",
+    "hint": "Bloemen"
+   },
+   {
+    "word": "Herfst",
+    "hint": "Bladeren"
+   },
+   {
+    "word": "Blad",
+    "hint": "Groen"
+   },
+   {
+    "word": "Bloem",
+    "hint": "Geur"
+   },
+   {
+    "word": "Gras",
+    "hint": "Veld"
+   },
+   {
+    "word": "Heuvel",
+    "hint": "Berg"
+   },
+   {
+    "word": "Meer",
+    "hint": "Water"
+   },
+   {
+    "word": "Rivier",
+    "hint": "Stroom"
+   },
+   {
+    "word": "Zee",
+    "hint": "Golven"
+   },
+   {
+    "word": "Strand",
+    "hint": "Zand"
+   },
+   {
+    "word": "Woud",
+    "hint": "Bomen"
+   },
+   {
+    "word": "Steen",
+    "hint": "Hard"
+   },
+   {
+    "word": "Sneeuwpop",
+    "hint": "Wortel"
+   },
+   {
+    "word": "Schoolbord",
+    "hint": "Krijt"
+   },
+   {
+    "word": "Potlood",
+    "hint": "Gum"
+   },
+   {
+    "word": "Schrift",
+    "hint": "Lijnen"
+   },
+   {
+    "word": "Juf",
+    "hint": "Klas"
+   },
+   {
+    "word": "Meester",
+    "hint": "Les"
+   },
+   {
+    "word": "Pauze",
+    "hint": "Bel"
+   },
+   {
+    "word": "Gymles",
+    "hint": "Sport"
+   },
+   {
+    "word": "Liniaal",
+    "hint": "Recht"
+   },
+   {
+    "word": "Schooltas",
+    "hint": "Boeken"
+   },
+   {
+    "word": "Huiswerk",
+    "hint": "Thuis"
+   },
+   {
+    "word": "Schoolplein",
+    "hint": "Spelen"
+   },
+   {
+    "word": "Klassenfoto",
+    "hint": "Camera"
+   },
+   {
+    "word": "Vakantie",
+    "hint": "Zon"
+   },
+   {
+    "word": "Brooddoos",
+    "hint": "Boterham"
+   },
+   {
+    "word": "Rekenen",
+    "hint": "Cijfers"
+   },
+   {
+    "word": "Lezen",
+    "hint": "Boek"
+   },
+   {
+    "word": "Schoolreisje",
+    "hint": "Bus"
+   },
+   {
+    "word": "Gymzaal",
+    "hint": "Ballen"
+   },
+   {
+    "word": "Tekenles",
+    "hint": "Verf"
+   },
+   {
+    "word": "Dictee",
+    "hint": "Schrijven"
+   },
+   {
+    "word": "Kleuterschool",
+    "hint": "Peuter"
+   },
+   {
+    "word": "Pennenbak",
+    "hint": "Stiften"
+   },
+   {
+    "word": "Schoolplaat",
+    "hint": "Poster"
+   },
+   {
+    "word": "Wip",
+    "hint": "Zitten"
+   },
+   {
+    "word": "Klimrek",
+    "hint": "Hoog"
+   },
+   {
+    "word": "Draaimolen",
+    "hint": "Rond"
+   },
+   {
+    "word": "Tunnel",
+    "hint": "Buis"
+   },
+   {
+    "word": "Voetbal",
+    "hint": "Doel"
+   },
+   {
+    "word": "Stoepkrijt",
+    "hint": "Straat"
+   },
+   {
+    "word": "Hinkelen",
+    "hint": "Stoep"
+   },
+   {
+    "word": "Zandkasteel",
+    "hint": "Emmer"
+   },
+   {
+    "word": "Bankje",
+    "hint": "Park"
+   },
+   {
+    "word": "Fontein",
+    "hint": "Water"
+   },
+   {
+    "word": "Kiekeboe",
+    "hint": "Handen"
+   },
+   {
+    "word": "Speelhuisje",
+    "hint": "Dak"
+   },
+   {
+    "word": "Touwtrekken",
+    "hint": "Sterk"
+   },
+   {
+    "word": "Sneeuwbal",
+    "hint": "Koud"
+   },
+   {
+    "word": "Schaatsen",
+    "hint": "IJs"
+   },
+   {
+    "word": "Skeeleren",
+    "hint": "Voeten"
+   },
+   {
+    "word": "Bus",
+    "hint": "Groot"
+   },
+   {
+    "word": "Auto",
+    "hint": "Wielen"
+   },
+   {
+    "word": "Vrachtwagen",
+    "hint": "Zwaar"
+   },
+   {
+    "word": "Tractor",
+    "hint": "Akker"
+   },
+   {
+    "word": "Vliegtuig",
+    "hint": "Lucht"
+   },
+   {
+    "word": "Helikopter",
+    "hint": "Vliegen"
+   },
+   {
+    "word": "Boot",
+    "hint": "Water"
+   },
+   {
+    "word": "Ambulance",
+    "hint": "Sirene"
+   },
+   {
+    "word": "Brandweerauto",
+    "hint": "Vuur"
+   },
+   {
+    "word": "Politieauto",
+    "hint": "Agent"
+   },
+   {
+    "word": "Scooter",
+    "hint": "Stuur"
+   },
+   {
+    "word": "Kruiwagen",
+    "hint": "Tuin"
+   },
+   {
+    "word": "Taxi",
+    "hint": "Geel"
+   },
+   {
+    "word": "Tram",
+    "hint": "Stad"
+   },
+   {
+    "word": "Metro",
+    "hint": "Diep"
+   },
+   {
+    "word": "Bakfiets",
+    "hint": "Kisten"
+   },
+   {
+    "word": "Motor",
+    "hint": "Snel"
+   },
+   {
+    "word": "Vrachtschip",
+    "hint": "Haven"
+   },
+   {
+    "word": "Kano",
+    "hint": "Peddel"
+   },
+   {
+    "word": "Luchtballon",
+    "hint": "Mand"
+   },
+   {
+    "word": "Ruimteschip",
+    "hint": "Sterren"
+   },
+   {
+    "word": "Koets",
+    "hint": "Paard"
+   },
+   {
+    "word": "Brandweerman",
+    "hint": "Helm"
+   },
+   {
+    "word": "Politieagent",
+    "hint": "Uniform"
+   },
+   {
+    "word": "Dokter",
+    "hint": "Pleister"
+   },
+   {
+    "word": "Verpleegster",
+    "hint": "Ziekenhuis"
+   },
+   {
+    "word": "Kok",
+    "hint": "Keuken"
+   },
+   {
+    "word": "Bakker",
+    "hint": "Oven"
+   },
+   {
+    "word": "Slager",
+    "hint": "Worst"
+   },
+   {
+    "word": "Timmerman",
+    "hint": "Hout"
+   },
+   {
+    "word": "Piloot",
+    "hint": "Wolken"
+   },
+   {
+    "word": "Kapper",
+    "hint": "Haar"
+   },
+   {
+    "word": "Tandarts",
+    "hint": "Glimlach"
+   },
+   {
+    "word": "Boer",
+    "hint": "Stal"
+   },
+   {
+    "word": "Postbode",
+    "hint": "Brief"
+   },
+   {
+    "word": "Muzikant",
+    "hint": "Noten"
+   },
+   {
+    "word": "Zanger",
+    "hint": "Microfoon"
+   },
+   {
+    "word": "Dierenarts",
+    "hint": "Hond"
+   },
+   {
+    "word": "Schilder",
+    "hint": "Verf"
+   },
+   {
+    "word": "Vuilnisman",
+    "hint": "Bak"
+   },
+   {
+    "word": "Astronaut",
+    "hint": "Raket"
+   },
+   {
+    "word": "Ballerina",
+    "hint": "Dansen"
+   },
+   {
+    "word": "Clown",
+    "hint": "Circus"
+   },
+   {
+    "word": "Bouwer",
+    "hint": "Gereedschap"
+   },
+   {
+    "word": "Kassière",
+    "hint": "Geld"
+   },
+   {
+    "word": "Verkoper",
+    "hint": "Winkel"
+   },
+   {
+    "word": "Chauffeur",
+    "hint": "Stuur"
+   },
+   {
+    "word": "Sneeuwwitje",
+    "hint": "Appel"
+   },
+   {
+    "word": "Assepoester",
+    "hint": "Schoen"
+   },
+   {
+    "word": "Roodkapje",
+    "hint": "Mand"
+   },
+   {
+    "word": "Doornroosje",
+    "hint": "Slaap"
+   },
+   {
+    "word": "Repelsteeltje",
+    "hint": "Goud"
+   },
+   {
+    "word": "Peperkoek",
+    "hint": "Snoep"
+   },
+   {
+    "word": "Kikkerkoning",
+    "hint": "Prins"
+   },
+   {
+    "word": "Pinocchio",
+    "hint": "Pop"
+   },
+   {
+    "word": "Goudlokje",
+    "hint": "Beren"
+   },
+   {
+    "word": "Reus",
+    "hint": "Groot"
+   },
+   {
+    "word": "Tovenaar",
+    "hint": "Hoed"
+   },
+   {
+    "word": "Fee",
+    "hint": "Vleugels"
+   },
+   {
+    "word": "Draak",
+    "hint": "Staart"
+   },
+   {
+    "word": "Eenhoorn",
+    "hint": "Paard"
+   },
+   {
+    "word": "Prinses",
+    "hint": "Jurk"
+   },
+   {
+    "word": "Prins",
+    "hint": "Kasteel"
+   },
+   {
+    "word": "Kasteel",
+    "hint": "Toren"
+   },
+   {
+    "word": "Ridder",
+    "hint": "Zwaard"
+   },
+   {
+    "word": "Koning",
+    "hint": "Kroon"
+   },
+   {
+    "word": "Kabouter",
+    "hint": "Bos"
+   },
+   {
+    "word": "Elf",
+    "hint": "Klein"
+   },
+   {
+    "word": "Zeemeermin",
+    "hint": "Vissen"
+   },
+   {
+    "word": "Sprookje",
+    "hint": "Verhaal"
+   },
+   {
+    "word": "Toverdrank",
+    "hint": "Flesje"
+   },
+   {
+    "word": "Spiegeltje",
+    "hint": "Glas"
+   },
+   {
+    "word": "Fabeldier",
+    "hint": "Sprookje"
+   },
+   {
+    "word": "Toverkunst",
+    "hint": "Truc"
+   },
+   {
+    "word": "Sprookjesbos",
+    "hint": "Bomen"
+   },
+   {
+    "word": "Wensput",
+    "hint": "Munt"
+   },
+   {
+    "word": "Kroonprins",
+    "hint": "Koning"
+   },
+   {
+    "word": "Zwaard",
+    "hint": "Ridder"
+   },
+   {
+    "word": "Mickey Mouse",
+    "hint": "Disney"
+   },
+   {
+    "word": "Donald Duck",
+    "hint": "Kwaak"
+   },
+   {
+    "word": "Bassie",
+    "hint": "Adriaan"
+   },
+   {
+    "word": "Adriaan",
+    "hint": "Bassie"
+   },
+   {
+    "word": "Pipi Langkous",
+    "hint": "Sterk"
+   },
+   {
+    "word": "Dora",
+    "hint": "Rugzak"
+   },
+   {
+    "word": "Peppa",
+    "hint": "Roze"
+   },
+   {
+    "word": "Spongebob",
+    "hint": "Zee"
+   },
+   {
+    "word": "Pikachu",
+    "hint": "Geel"
+   },
+   {
+    "word": "Paw Patrol",
+    "hint": "Honden"
+   },
+   {
+    "word": "Tweety",
+    "hint": "Kanarie"
+   },
+   {
+    "word": "Bugs Bunny",
+    "hint": "Hazen"
+   },
+   {
+    "word": "Tom",
+    "hint": "Poes"
+   },
+   {
+    "word": "Jerry",
+    "hint": "Kaas"
+   },
+   {
+    "word": "Heidi",
+    "hint": "Bergen"
+   },
+   {
+    "word": "Nijntje",
+    "hint": "Knuffel"
+   },
+   {
+    "word": "Dikkie Dik",
+    "hint": "Blaffen"
+   },
+   {
+    "word": "Shrek",
+    "hint": "Moeras"
+   },
+   {
+    "word": "Elsa",
+    "hint": "Sneeuw"
+   },
+   {
+    "word": "Olaf",
+    "hint": "Neus"
+   },
+   {
+    "word": "Minions",
+    "hint": "Bananen"
+   },
+   {
+    "word": "Bambi",
+    "hint": "Bos"
+   },
+   {
+    "word": "Woody",
+    "hint": "Cowboy"
+   },
+   {
+    "word": "Buzz Lightyear",
+    "hint": "Ruimte"
+   },
+   {
+    "word": "Hello Kitty",
+    "hint": "Strik"
+   },
+   {
+    "word": "Lego",
+    "hint": "Blokjes"
+   },
+   {
+    "word": "Asterix",
+    "hint": "Helm"
+   },
+   {
+    "word": "Obelix",
+    "hint": "Steen"
+   },
+   {
+    "word": "Garfield",
+    "hint": "Kat"
+   },
+   {
+    "word": "Scooby-Doo",
+    "hint": "Hond"
+   },
+   {
+    "word": "Mowgli",
+    "hint": "Jungle"
+   },
+   {
+    "word": "Piet",
+    "hint": "Pepernoten"
+   },
+   {
+    "word": "Pepernoten",
+    "hint": "Strooien"
+   },
+   {
+    "word": "Kerstboom",
+    "hint": "Lichtjes"
+   },
+   {
+    "word": "Kerstman",
+    "hint": "Baard"
+   },
+   {
+    "word": "Kerstmis",
+    "hint": "Sneeuw"
+   },
+   {
+    "word": "Slee",
+    "hint": "Rodelen"
+   },
+   {
+    "word": "Pasen",
+    "hint": "Lente"
+   },
+   {
+    "word": "Paasei",
+    "hint": "Kleuren"
+   },
+   {
+    "word": "Paashaas",
+    "hint": "Chocolade"
+   },
+   {
+    "word": "Oudjaar",
+    "hint": "Klokken"
+   },
+   {
+    "word": "Vuurwerk",
+    "hint": "Knallen"
+   },
+   {
+    "word": "Carnaval",
+    "hint": "Confetti"
+   },
+   {
+    "word": "Verkleedpartij",
+    "hint": "Kostuum"
+   },
+   {
+    "word": "Masker",
+    "hint": "Gezicht"
+   },
+   {
+    "word": "Verjaardag",
+    "hint": "Taart"
+   },
+   {
+    "word": "Kaarsjes",
+    "hint": "Blazen"
+   },
+   {
+    "word": "Cadeau",
+    "hint": "Verrassing"
+   },
+   {
+    "word": "Ballonnen",
+    "hint": "Feestje"
+   },
+   {
+    "word": "Feestmuts",
+    "hint": "Papier"
+   },
+   {
+    "word": "Slingers",
+    "hint": "Kleurig"
+   },
+   {
+    "word": "Lampion",
+    "hint": "Licht"
+   },
+   {
+    "word": "Sint Maarten",
+    "hint": "Lantaarn"
+   },
+   {
+    "word": "Moederdag",
+    "hint": "Bloemen"
+   },
+   {
+    "word": "Vaderdag",
+    "hint": "Pappa"
+   },
+   {
+    "word": "Koningsdag",
+    "hint": "Oranje"
+   },
+   {
+    "word": "Feestdag",
+    "hint": "Vrij"
+   },
+   {
+    "word": "Nieuwjaar",
+    "hint": "Oliebol"
+   },
+   {
+    "word": "Kerstlied",
+    "hint": "Zingen"
+   },
+   {
+    "word": "Kerstkaart",
+    "hint": "Post"
+   },
+   {
+    "word": "Paasvuur",
+    "hint": "Vlammen"
+   },
+   {
+    "word": "Pinksteren",
+    "hint": "Groen"
+   },
+   {
+    "word": "Pompoen",
+    "hint": "Oranje"
+   },
+   {
+    "word": "Hockey",
+    "hint": "Stick"
+   },
+   {
+    "word": "Zwemmen",
+    "hint": "Badpak"
+   },
+   {
+    "word": "Tennis",
+    "hint": "Racket"
+   },
+   {
+    "word": "Basketbal",
+    "hint": "Ring"
+   },
+   {
+    "word": "Judo",
+    "hint": "Matten"
+   },
+   {
+    "word": "Turnen",
+    "hint": "Spring"
+   },
+   {
+    "word": "Handbal",
+    "hint": "Gooien"
+   },
+   {
+    "word": "Atletiek",
+    "hint": "Medaille"
+   },
+   {
+    "word": "Hardlopen",
+    "hint": "Snelheid"
+   },
+   {
+    "word": "Fietsen",
+    "hint": "Trappen"
+   },
+   {
+    "word": "Zwemles",
+    "hint": "Badmuts"
+   },
+   {
+    "word": "Keeper",
+    "hint": "Handschoen"
+   },
+   {
+    "word": "Scheidsrechter",
+    "hint": "Fluitje"
+   },
+   {
+    "word": "Dansen",
+    "hint": "Muziek"
+   },
+   {
+    "word": "Tekenen",
+    "hint": "Potlood"
+   },
+   {
+    "word": "Knutselen",
+    "hint": "Papier"
+   },
+   {
+    "word": "Piano",
+    "hint": "Toetsen"
+   },
+   {
+    "word": "Gitaar",
+    "hint": "Snaren"
+   },
+   {
+    "word": "Viool",
+    "hint": "Klassiek"
+   },
+   {
+    "word": "Trommel",
+    "hint": "Stokjes"
+   },
+   {
+    "word": "Blokfluit",
+    "hint": "Gaatjes"
+   },
+   {
+    "word": "Zingen",
+    "hint": "Toon"
+   },
+   {
+    "word": "Dammen",
+    "hint": "Schijfjes"
+   },
+   {
+    "word": "Puzzelen",
+    "hint": "Plaatje"
+   },
+   {
+    "word": "Kleien",
+    "hint": "Vingers"
+   },
+   {
+    "word": "Skaten",
+    "hint": "Planken"
+   },
+   {
+    "word": "Zeilen",
+    "hint": "Mast"
+   },
+   {
+    "word": "Surfen",
+    "hint": "Golven"
+   },
+   {
+    "word": "Paardrijden",
+    "hint": "Zadel"
+   },
+   {
+    "word": "Golf",
+    "hint": "Bal"
+   },
+   {
+    "word": "Roeien",
+    "hint": "Meer"
+   },
+   {
+    "word": "Bowlen",
+    "hint": "Kegels"
+   },
+   {
+    "word": "Tafeltennis",
+    "hint": "Bat"
+   },
+   {
+    "word": "Badminton",
+    "hint": "Veer"
+   },
+   {
+    "word": "Skiën",
+    "hint": "Berg"
+   },
+   {
+    "word": "Snowboarden",
+    "hint": "Helling"
+   },
+   {
+    "word": "Ijshockey",
+    "hint": "Puck"
+   },
+   {
+    "word": "Duiken",
+    "hint": "Bubbels"
+   },
+   {
+    "word": "Vissen",
+    "hint": "Hengel"
+   },
+   {
+    "word": "Schermen",
+    "hint": "Degen"
+   },
+   {
+    "word": "Kickbal",
+    "hint": "Trappen"
+   },
+   {
+    "word": "Honkbal",
+    "hint": "Knuppel"
+   },
+   {
+    "word": "Pingpong",
+    "hint": "Tafel"
+   },
+   {
+    "word": "Klimmen",
+    "hint": "Muur"
+   },
+   {
+    "word": "Boogschieten",
+    "hint": "Pijltjes"
+   },
+   {
+    "word": "Schaken",
+    "hint": "Vakjes"
+   },
+   {
+    "word": "Fotograferen",
+    "hint": "Plaatjes"
+   },
+   {
+    "word": "Boksen",
+    "hint": "Vuisten"
+   },
+   {
+    "word": "Gymnastiek",
+    "hint": "Soepel"
+   },
+   {
+    "word": "Leeuw",
+    "hint": "Manen"
+   },
+   {
+    "word": "Zwembad",
+    "hint": "Glijbaan"
+   },
+   {
+    "word": "Zwembril",
+    "hint": "Oogjes"
+   },
+   {
+    "word": "Zwemvleugels",
+    "hint": "Drijven"
+   },
+   {
+    "word": "Douche",
+    "hint": "Nat"
+   },
+   {
+    "word": "Peuterbad",
+    "hint": "Ondiep"
+   },
+   {
+    "word": "Springplank",
+    "hint": "Duiken"
+   },
+   {
+    "word": "Zwemdiploma",
+    "hint": "Medaille"
+   },
+   {
+    "word": "Bikini",
+    "hint": "Badpak"
+   },
+   {
+    "word": "Badlaken",
+    "hint": "Handdoek"
+   },
+   {
+    "word": "Zwemvest",
+    "hint": "Veilig"
+   },
+   {
+    "word": "Zonnebrand",
+    "hint": "Crème"
+   },
+   {
+    "word": "Parasol",
+    "hint": "Schaduw"
+   },
+   {
+    "word": "Schelp",
+    "hint": "Zee"
+   },
+   {
+    "word": "Strandbal",
+    "hint": "Zomer"
+   },
+   {
+    "word": "IJsje",
+    "hint": "Lekker"
+   },
+   {
+    "word": "Zwemband",
+    "hint": "Arm"
+   },
+   {
+    "word": "Zonnebril",
+    "hint": "Warm"
+   },
+   {
+    "word": "Golven",
+    "hint": "Wind"
+   },
+   {
+    "word": "Strandstoel",
+    "hint": "Rust"
+   },
+   {
+    "word": "Vuurtoren",
+    "hint": "Schip"
+   },
+   {
+    "word": "Waterpistool",
+    "hint": "Spuiten"
+   },
+   {
+    "word": "Pretpark",
+    "hint": "Ritjes"
+   },
+   {
+    "word": "Achtbaan",
+    "hint": "Bochten"
+   },
+   {
+    "word": "Reuzenrad",
+    "hint": "Hoog"
+   },
+   {
+    "word": "Botsauto",
+    "hint": "Rijden"
+   },
+   {
+    "word": "Schietkraam",
+    "hint": "Doelwit"
+   },
+   {
+    "word": "Suikerspin",
+    "hint": "Snoep"
+   },
+   {
+    "word": "Kermis",
+    "hint": "Kramen"
+   },
+   {
+    "word": "Ballenbak",
+    "hint": "Plezier"
+   },
+   {
+    "word": "Carrousel",
+    "hint": "Paarden"
+   },
+   {
+    "word": "Kaartje",
+    "hint": "Toegang"
+   },
+   {
+    "word": "Zweefmolen",
+    "hint": "Zitjes"
+   },
+   {
+    "word": "Lachspiegel",
+    "hint": "Vreemd"
+   },
+   {
+    "word": "Minitrein",
+    "hint": "Rails"
+   }
+  ]
  }
 ]
